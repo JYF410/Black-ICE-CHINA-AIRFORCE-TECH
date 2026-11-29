@@ -13009,12 +13009,12 @@ guiTypes = {
 				name = "Background"
 				quadTextureSprite = "GFX_tiled_window_2b_border"
 			}
-
+			#中华民国空军科技科研树画布大小
 			containerWindowType = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
 				size = {
-					width = 5200 height = 2500
+					width = 5200 height = 2400
 					min = { width = 100% height = 100% }
 				}
 				clipping = no
@@ -13030,10 +13030,23 @@ guiTypes = {
 					position = { x = 0 y = 0 }
 					allwaystransparent = yes
 				}
-
+				#中华民国空军年份列
+				instantTextBoxType = {
+					name = "china_air_year_1930"
+					position = { x = 5 y = 140 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1930"
+					maxWidth = 220
+					maxHeight = 140
+					vertical_alignment = centre
+					format = left
+					orientation = "UPPER_LEFT"
+				}
 				instantTextBoxType = {
 					name = "china_air_year_1935"
-					position = { x = 5 y = 140 }
+					position = { x = 5 y = 280 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13046,7 +13059,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1936"
-					position = { x = 5 y = 280 }
+					position = { x = 5 y = 420 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13059,7 +13072,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1937"
-					position = { x = 5 y = 420 }
+					position = { x = 5 y = 560 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13072,7 +13085,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1938"
-					position = { x = 5 y = 560 }
+					position = { x = 5 y = 700 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13085,7 +13098,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1939"
-					position = { x = 5 y = 700 }
+					position = { x = 5 y = 840 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13098,7 +13111,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1940"
-					position = { x = 5 y = 840 }
+					position = { x = 5 y = 980 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13111,7 +13124,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1941"
-					position = { x = 5 y = 980 }
+					position = { x = 5 y = 1120 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13124,7 +13137,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1942"
-					position = { x = 5 y = 1120 }
+					position = { x = 5 y = 1260 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13137,7 +13150,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1943"
-					position = { x = 5 y = 1260 }
+					position = { x = 5 y = 1400 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13150,7 +13163,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1944"
-					position = { x = 5 y = 1400 }
+					position = { x = 5 y = 1540 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13163,7 +13176,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1945"
-					position = { x = 5 y = 1540 }
+					position = { x = 5 y = 1680 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13176,7 +13189,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1946"
-					position = { x = 5 y = 1680 }
+					position = { x = 5 y = 1820 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13189,7 +13202,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_1947"
-					position = { x = 5 y = 1820 }
+					position = { x = 5 y = 1960 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13201,8 +13214,47 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
+					name = "china_air_year_1948"
+					position = { x = 5 y = 2100 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1948"
+					maxWidth = 220
+					maxHeight = 140
+					vertical_alignment = centre
+					format = left
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_air_year_1949"
+					position = { x = 5 y = 2240 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1949"
+					maxWidth = 220
+					maxHeight = 140
+					vertical_alignment = centre
+					format = left
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_air_year_r_1930"
+					position = { x = 4500 y = 140 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1930"
+					maxWidth = 220
+					maxHeight = 140
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
 					name = "china_air_year_r_1935"
-					position = { x = 5000 y = 140 }
+					position = { x = 4500 y = 280 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13215,7 +13267,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1936"
-					position = { x = 5000 y = 280 }
+					position = { x = 4500 y = 420 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13228,7 +13280,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1937"
-					position = { x = 5000 y = 420 }
+					position = { x = 4500 y = 560 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13241,7 +13293,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1938"
-					position = { x = 5000 y = 560 }
+					position = { x = 4500 y = 700 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13254,7 +13306,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1939"
-					position = { x = 5000 y = 700 }
+					position = { x = 4500 y = 840 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13267,7 +13319,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1940"
-					position = { x = 5000 y = 840 }
+					position = { x = 4500 y = 980 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13280,7 +13332,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1941"
-					position = { x = 5000 y = 980 }
+					position = { x = 4500 y = 1120 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13293,7 +13345,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1942"
-					position = { x = 5000 y = 1120 }
+					position = { x = 4500 y = 1260 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13306,7 +13358,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1943"
-					position = { x = 5000 y = 1260 }
+					position = { x = 4500 y = 1400 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13319,7 +13371,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1944"
-					position = { x = 5000 y = 1400 }
+					position = { x = 4500 y = 1540 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13332,7 +13384,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1945"
-					position = { x = 5000 y = 1540 }
+					position = { x = 4500 y = 1680 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13345,7 +13397,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1946"
-					position = { x = 5000 y = 1680 }
+					position = { x = 4500 y = 1820 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13358,7 +13410,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1947"
-					position = { x = 5000 y = 1820 }
+					position = { x = 4500 y = 1960 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13370,8 +13422,35 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
+					name = "china_air_year_r_1948"
+					position = { x = 4500 y = 2100 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1948"
+					maxWidth = 220
+					maxHeight = 140
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_air_year_r_1949"
+					position = { x = 4500 y = 2240 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1949"
+					maxWidth = 220
+					maxHeight = 140
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				#中华民国空军科技树顶部标题
+				instantTextBoxType = {
 					name = "china_air_col_ftr"
-					position = { x = 405 y = 55 }
+					position = { x = 1000 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13382,8 +13461,32 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
+					name = "china_air_col_mr_ftr"
+					position = { x = 1400 y = 55 }
+					textureFile = ""
+					font = "hoi_18mbs"
+					borderSize = { x = 0 y = 2 }
+					text = "CHI_air_col_mr_ftr"
+					maxWidth = 240
+					maxHeight = 40
+					format = centre
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_air_col_lit_ftr"
+					position = { x = 1800 y = 55 }
+					textureFile = ""
+					font = "hoi_18mbs"
+					borderSize = { x = 0 y = 2 }
+					text = "CHI_air_col_lit_ftr"
+					maxWidth = 240
+					maxHeight = 40
+					format = centre
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
 					name = "china_air_col_hvy_ftr"
-					position = { x = 825 y = 55 }
+					position = { x = 2200 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13395,7 +13498,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_cv_ftr"
-					position = { x = 1105 y = 55 }
+					position = { x = 2600 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13407,7 +13510,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_cas"
-					position = { x = 1385 y = 55 }
+					position = { x = 3000 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13419,7 +13522,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_l_bomber"
-					position = { x = 1665 y = 55 }
+					position = { x = 3400 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13431,7 +13534,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_tac_bomber"
-					position = { x = 1945 y = 55 }
+					position = { x = 3800 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13443,7 +13546,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_strat_bomber"
-					position = { x = 2225 y = 55 }
+					position = { x = 4200 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13455,7 +13558,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_fly_bts"
-					position = { x = 2505 y = 55 }
+					position = { x = 4600 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13467,7 +13570,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_recon"
-					position = { x = 2785 y = 55 }
+					position = { x = 5000 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13479,7 +13582,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_col_trpt"
-					position = { x = 3065 y = 55 }
+					position = { x = 5400 y = 55 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13494,194 +13597,146 @@ guiTypes = {
 			# gridbox 必须是 folder 容器的直接子节点（与 BIAD 国家空军树一致），
 			# 放进 techtree_stripes 里引擎会找不到，报 "Found no grid box for tech"。
 			gridboxtype = {
+				name = "tech_chi_aircraft_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			gridboxtype = {
 				name = "ad_chi_tech_hawk3_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "ad_chi_tech_gladiator_tree"
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_hawk75m_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_p40b_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_p40e_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_p47d_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_p51d_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
-				name = "ad_chi_tech_la9_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_p80a_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_mig9_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_ki45_tree"
-				position = { x = 172 y = 172 }
+				name = "ad_chi_tech_CXP1001_tree"
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_a5m_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_a6m2_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_a6m3_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_hs123_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_v11_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_v12d_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_mosquito_fb26_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_sb2m_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_br20_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_he111a_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_db3_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_b25c_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_tu2_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_g4m2_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_martin139_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_db3h_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_b24j_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_pby5_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_ki15_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_f5_tree"
-				position = { x = 172 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
-				name = "ad_chi_tech_mosquito_pr_tree"
-				position = { x = 172 y = 172 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-			gridboxtype = {
-				name = "ad_chi_tech_c47_tree"
-				position = { x = 172 y = 172 }
+				name = "ad_chi_tech_c46_tree"
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}

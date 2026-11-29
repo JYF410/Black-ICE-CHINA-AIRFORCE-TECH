@@ -1,0 +1,53 @@
+#飞机配件设置
+equipment_modules = {
+	#20mm西斯帕诺HS404机炮×1
+	ad_chi_cannon_hispano_1_1x = {
+		category = ad_chi_cannon_hispano_1_1x
+		gui_category = ad_cannon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			air_agility = -0.52
+			air_attack = 6.46
+			air_ground_attack = 1.8
+			build_cost_ic = 0.86314
+			maximum_speed = -0.5
+			reliability = -0.01
+			weight = 3
+		}
+		multiply_stats = {
+			air_agility = -0.004
+			build_cost_ic = 0.028
+			fuel_consumption = 0.008
+			maximum_speed = -0.008
+		}
+		build_cost_resources = {
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#7.5mm赖贝尔MAC31机枪×2
+	ad_chi_mg_MAC31_2x = {
+		category = ad_chi_mg_MAC31_2x
+		gui_category = ad_machinegun
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			air_agility = -0.208
+			air_attack = 7.351081
+			air_ground_attack = 0
+			build_cost_ic = 0.34524
+			maximum_speed = -0.26
+			weight = 2
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.00528
+			fuel_consumption = 0.008
+			maximum_speed = -0.008
+		}
+		build_cost_resources = {
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+}

@@ -47,12 +47,48 @@ spriteTypes = {
 
 
 	### 科技图标：直接引用原版 / 黑冰 / BIAD 已有的机种与配件图标
+	#中华民国空军
+	spriteType = {
+		name = "GFX_tech_chi_aircraft_medium"
+		textureFile = "gfx/interface/technologies/ROCAF_roundel.tga"
+	}
+	spriteType = {
+		name = "GFX_tech_chi_aircraft"
+		textureFile = "gfx/interface/technologies/ROCAF_roundel.tga"
+	}
+	#菲亚特C.R.32轻型战斗机
+	spriteType = {
+		name = "GFX_ad_chi_cr_32_fighter_equipment_medium"
+		textureFile = "gfx/interface/technologies/air/ITA/ITA_fighter_cr32.dds"
+	}
+	spriteType = {
+		name = "GFX_ad_chi_cr_32_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/ITA/ITA_fighter_cr32.dds"
+	}
+	#德瓦蒂纳D.510C截击机
+	spriteType = {
+		name = "GFX_ad_chi_D510C_fighter_equipment_medium"
+		textureFile = "gfx/interface/technologies/air/FRA/FRA_fighter_d500.dds"
+	}
+	spriteType = {
+		name = "GFX_ad_chi_D510C_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/FRA/FRA_fighter_d500.dds"
+	}
+	#
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk3_medium"
 		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
 	}
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk3"
+		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
+	}
+	spriteType = {
+		name = "GFX_ad_chi_tech_gladiator_medium"
+		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
+	}
+	spriteType = {
+		name = "GFX_ad_chi_tech_gladiator"
 		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
 	}
 	spriteType = {
@@ -96,36 +132,12 @@ spriteTypes = {
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p51d_mustang.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_la9_medium"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_fighter_la9.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_la9"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_fighter_la9.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_p80a_medium"
+		name = "GFX_ad_chi_tech_CXP1001_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p80_shooting_star.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_p80a"
+		name = "GFX_ad_chi_tech_CXP1001"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p80_shooting_star.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_mig9_medium"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_jet_fighter_mig9.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_mig9"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_jet_fighter_mig9.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_ki45_medium"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_fighter_ki45.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_ki45"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_fighter_ki45.dds"
 	}
 	spriteType = {
 		name = "GFX_ad_chi_tech_a5m_medium"
@@ -176,30 +188,6 @@ spriteTypes = {
 		textureFile = "gfx/interface/technologies/air/USA/USA_cas_a31_vengeance.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_mosquito_fb26_medium"
-		textureFile = "gfx/interface/technologies/air/ENG/ENG_fast_bomber_mosquito.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_mosquito_fb26"
-		textureFile = "gfx/interface/technologies/air/ENG/ENG_fast_bomber_mosquito.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_sb2m_medium"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_light_bomber_sb2m100.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_sb2m"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_light_bomber_sb2m100.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_br20_medium"
-		textureFile = "gfx/interface/technologies/air/ITA/ita_bomber_medium_br20.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_br20"
-		textureFile = "gfx/interface/technologies/air/ITA/ita_bomber_medium_br20.dds"
-	}
-	spriteType = {
 		name = "GFX_ad_chi_tech_he111a_medium"
 		textureFile = "gfx/interface/technologies/air/GER/GER_med_bomber_he111_a.dds"
 	}
@@ -208,28 +196,12 @@ spriteTypes = {
 		textureFile = "gfx/interface/technologies/air/GER/GER_med_bomber_he111_a.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_db3_medium"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_med_bomber_db3.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_db3"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_med_bomber_db3.dds"
-	}
-	spriteType = {
 		name = "GFX_ad_chi_tech_b25c_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b25c_mitchell.dds"
 	}
 	spriteType = {
 		name = "GFX_ad_chi_tech_b25c"
 		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b25c_mitchell.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_tu2_medium"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_med_bomber_tu2.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_tu2"
-		textureFile = "gfx/interface/technologies/air/SOV/sov_med_bomber_tu2.dds"
 	}
 	spriteType = {
 		name = "GFX_ad_chi_tech_g4m2_medium"
@@ -246,14 +218,6 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_ad_chi_tech_martin139"
 		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b10.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_db3h_medium"
-		textureFile = "gfx/interface/technologies/air/SOV/SOV_medium_bomber_db3m.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_db3h"
-		textureFile = "gfx/interface/technologies/air/SOV/SOV_medium_bomber_db3m.dds"
 	}
 	spriteType = {
 		name = "GFX_ad_chi_tech_b24j_medium"
@@ -288,19 +252,11 @@ spriteTypes = {
 		textureFile = "gfx/interface/technologies/air/USA/USA_recon_plane_f5g.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_mosquito_pr_medium"
-		textureFile = "gfx/interface/technologies/air/ENG/ENG_recon_plane_mosquito_pr_mk9.dds"
+		name = "GFX_ad_chi_tech_c46_medium"
+		textureFile = "gfx/interface/technologies/air/USA/USA_transport_c46d5_commando.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_mosquito_pr"
-		textureFile = "gfx/interface/technologies/air/ENG/ENG_recon_plane_mosquito_pr_mk9.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_c47_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_transport_plane_c47_skytrain.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_c47"
-		textureFile = "gfx/interface/technologies/air/USA/USA_transport_plane_c47_skytrain.dds"
+		name = "GFX_ad_chi_tech_c46"
+		textureFile = "gfx/interface/technologies/air/USA/USA_transport_c46d5_commando.dds"
 	}
 }

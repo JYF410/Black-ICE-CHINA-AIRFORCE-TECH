@@ -1,0 +1,33 @@
+#机身框架配置模块
+equipment_modules = {
+	#菲亚特C.R.32轻型战斗机机身
+	ad_frame_config_CR32_fighter_equipment_1 = {
+		category = ad_frame_config_CR32_fighter_equipment_1
+		gui_category = ad_frame_config
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			air_attack = 4.84
+			maximum_speed = -8.89
+		}
+		multiply_stats = {
+			air_attack = 0.082
+			maximum_speed = 0.026
+		}
+		xp_cost = 0
+	}
+	#德瓦蒂纳D.510C截击机机身
+	ad_frame_config_D510C_fighter_equipment_1 = {
+		category = ad_frame_config_D510C_fighter_equipment_1
+		gui_category = ad_frame_config
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			build_cost_ic = 5.16
+			maximum_speed = -9.11
+		}
+		multiply_stats = {
+			air_attack = 0.097
+			maximum_speed = 0.034
+		}
+		xp_cost = 0
+	}
+}

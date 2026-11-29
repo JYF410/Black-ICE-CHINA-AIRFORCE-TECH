@@ -1,0 +1,27 @@
+equipment_modules = {
+	#西斯帕罗-苏扎12Xbrs发动机
+	ad_chi_engine_12Xbrs_1x = {
+		category = ad_engine_chi_type
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.39618
+			maximum_speed = 394
+			supply_consumption = 0.0965
+			thrust = 52
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+}

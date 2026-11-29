@@ -1,0 +1,15 @@
+#飞机机身类型图标
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_EMI_ad_frame_config_CR32_fighter_equipment_1"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_LF.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_frame_config_D510C_fighter_equipment_1"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+}

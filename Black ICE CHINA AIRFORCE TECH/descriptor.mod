@@ -1,4 +1,4 @@
-version="0.9.6"
+version="1.0.0"
 tags={
 	"Technologies"
 	"Military"
