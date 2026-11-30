@@ -8,7 +8,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_frame_config_D510C_fighter_equipment_1"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
 		legacy_lazy_load = no
 	}
 

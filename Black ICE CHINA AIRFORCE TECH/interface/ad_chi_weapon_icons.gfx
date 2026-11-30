@@ -1,6 +1,5 @@
-#飞机武器图标
+#飞机武器装备图标
 spriteTypes = {
-
 	spriteType = {
 		name = "GFX_EMI_ad_chi_cannon_hispano_1_1x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
@@ -9,5 +8,4 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_mg_MAC31_2x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
 	}
-
 }

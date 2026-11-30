@@ -205,7 +205,7 @@ equipments = {
 			ad_airforce_motorkanone = { #发动机轴与机头前射武器
 				required = no
 				allowed_module_categories = {
-					ad_chi_cannon_hispano_1_1x #20mm西斯帕诺HS404机炮×1
+					ad_chi_cannon_hispano_1_1x #20mm西斯帕诺HS.404机炮×1
 				}
 			}
 			ad_airforce_hardpoints = { #挂架
@@ -224,7 +224,7 @@ equipments = {
 			ad_airforce_powerplant = { #引擎
 				required = yes
 				allowed_module_categories = {
-					ad_engine_chi_type
+					ad_engine_chi_type #西斯帕罗-苏扎12Xbrs发动机
 				}
 			}
 			ad_airforce_fuel_system = inherit #燃油系统

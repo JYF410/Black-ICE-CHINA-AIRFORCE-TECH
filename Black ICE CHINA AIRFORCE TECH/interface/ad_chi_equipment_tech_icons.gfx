@@ -1,0 +1,15 @@
+#飞机武器科技图标
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_12Xbrs_1x_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs_1x.png"
+	}
+	spriteType = {
+		name = "GFX_ad_tech_chi_cannon_hispano_1_1x_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
+	}
+	spriteType = {
+		name = "GFX_ad_tech_chi_mg_MAC31_2x_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+	}
+}

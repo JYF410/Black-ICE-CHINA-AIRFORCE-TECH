@@ -1,6 +1,6 @@
 #飞机配件设置
 equipment_modules = {
-	#20mm西斯帕诺HS404机炮×1
+	#20mm西斯帕诺HS.404机炮×1
 	ad_chi_cannon_hispano_1_1x = {
 		category = ad_chi_cannon_hispano_1_1x
 		gui_category = ad_cannon

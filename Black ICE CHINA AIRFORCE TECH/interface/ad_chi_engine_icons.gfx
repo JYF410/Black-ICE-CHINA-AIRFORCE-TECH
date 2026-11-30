@@ -1,9 +1,7 @@
 #飞机引擎图标
 spriteTypes = {
-
 	spriteType = {
 		name = "GFX_EMI_ad_chi_engine_12Xbrs_1x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs_1x.png"
 	}
-
 }

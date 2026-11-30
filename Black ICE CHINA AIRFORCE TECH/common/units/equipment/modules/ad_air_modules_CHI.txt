@@ -5,9 +5,9 @@ equipment_modules = {
 		gui_category = ad_engine_inline
 		sfx = sfx_ui_sd_module_engine
 		add_stats = {
-			build_cost_ic = 2.39618
-			maximum_speed = 394
-			supply_consumption = 0.0965
+			build_cost_ic = 2.39
+			maximum_speed = 412
+			supply_consumption = 0.096
 			thrust = 52
 			weight = 0
 		}

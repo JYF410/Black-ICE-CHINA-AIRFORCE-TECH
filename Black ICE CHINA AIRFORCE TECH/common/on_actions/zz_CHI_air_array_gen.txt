@@ -5,6 +5,22 @@ on_actions = {
 				limit = { NOT = { has_global_flag = CHI_air_arrays_done } }
 				set_global_flag = CHI_air_arrays_done
 
+				add_to_array = { global.chinaair_folder = token:ad_chi_tech_D510C }
+				set_variable = { global.tech_x@ad_chi_tech_D510C = 600 }
+				set_variable = { global.tech_y@ad_chi_tech_D510C = 165 }
+				set_variable = { global.tech_cost@ad_chi_tech_D510C = 105 }
+				set_variable = { global.tech_date@ad_chi_tech_D510C = 1935 }
+				add_to_array = { global.tech_unlocks@ad_chi_tech_D510C = token:ad_chi_D510C_fighter_equipment }
+
+				add_to_array = { global.chinaair_folder = token:ad_chi_tech_gladiator }
+				set_variable = { global.tech_x@ad_chi_tech_gladiator = 600 }
+				set_variable = { global.tech_y@ad_chi_tech_gladiator = 165 }
+				set_variable = { global.tech_cost@ad_chi_tech_gladiator = 105 }
+				set_variable = { global.tech_date@ad_chi_tech_gladiator = 1935 }
+				add_to_array = { global.tech_unlocks@ad_chi_tech_gladiator = token:ad_gladiator_fighter_equipment_1 }
+				if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_D510C = token:ad_chi_tech_gladiator } } } 
+				add_to_array = { global.tech_dependents@ad_chi_tech_D510C = token:ad_chi_tech_gladiator } }
+
 				add_to_array = { global.chinaair_folder = token:ad_chi_tech_hawk3 }
 				set_variable = { global.tech_x@ad_chi_tech_hawk3 = 600 }
 				set_variable = { global.tech_y@ad_chi_tech_hawk3 = 165 }
@@ -18,15 +34,6 @@ on_actions = {
 				set_variable = { global.tech_cost@ad_chi_tech_hawk75m = 105 }
 				set_variable = { global.tech_date@ad_chi_tech_hawk75m = 1937 }
 				add_to_array = { global.tech_unlocks@ad_chi_tech_hawk75m = token:ad_curtiss_p36_equipment_1 }
-				if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_gladiator = token:ad_chi_tech_hawk75m } } } 
-				add_to_array = { global.tech_dependents@ad_chi_tech_gladiator = token:ad_chi_tech_hawk75m } }
-			
-				add_to_array = { global.chinaair_folder = token:ad_chi_tech_gladiator }
-				set_variable = { global.tech_x@ad_chi_tech_gladiator = 600 }
-				set_variable = { global.tech_y@ad_chi_tech_gladiator = 165 }
-				set_variable = { global.tech_cost@ad_chi_tech_gladiator = 105 }
-				set_variable = { global.tech_date@ad_chi_tech_gladiator = 1935 }
-				add_to_array = { global.tech_unlocks@ad_chi_tech_gladiator = token:ad_gladiator_fighter_equipment_1 }
 
 				add_to_array = { global.chinaair_folder = token:ad_chi_tech_p40b }
 				set_variable = { global.tech_x@ad_chi_tech_p40b = 600 }

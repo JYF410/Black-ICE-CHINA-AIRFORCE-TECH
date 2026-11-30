@@ -67,22 +67,14 @@ spriteTypes = {
 	}
 	#德瓦蒂纳D.510C截击机
 	spriteType = {
-		name = "GFX_ad_chi_D510C_fighter_equipment_medium"
+		name = "GFX_ad_chi_tech_D510C_medium"
 		textureFile = "gfx/interface/technologies/air/FRA/FRA_fighter_d500.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_D510C_fighter_equipment"
+		name = "GFX_ad_chi_tech_D510C_equipment"
 		textureFile = "gfx/interface/technologies/air/FRA/FRA_fighter_d500.dds"
 	}
-	#
-	spriteType = {
-		name = "GFX_ad_chi_tech_hawk3_medium"
-		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_hawk3"
-		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
-	}
+	#角斗士 MKI
 	spriteType = {
 		name = "GFX_ad_chi_tech_gladiator_medium"
 		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
@@ -91,10 +83,21 @@ spriteTypes = {
 		name = "GFX_ad_chi_tech_gladiator"
 		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
 	}
+	#霍克-3
+	spriteType = {
+		name = "GFX_ad_chi_tech_hawk3_medium"
+		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
+	}
+	spriteType = {
+		name = "GFX_ad_chi_tech_hawk3"
+		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
+	}
+	#霍克-75M
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk75m_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p36_hawk.dds"
 	}
+	#
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk75m"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p36_hawk.dds"
