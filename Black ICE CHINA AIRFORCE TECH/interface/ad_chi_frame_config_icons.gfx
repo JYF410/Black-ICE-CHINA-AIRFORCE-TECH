@@ -1,13 +1,27 @@
 #飞机机身类型图标
 spriteTypes = {
 
+	#菲亚特C.R.32轻型战斗机机身
 	spriteType = {
-		name = "GFX_EMI_ad_frame_config_CR32_fighter_equipment_1"
+		name = "GFX_EMI_ad_chi_frame_config_CR32_fighter_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_LF.png"
 		legacy_lazy_load = no
 	}
+	#沃特O2U-1D近距支援机机身
 	spriteType = {
-		name = "GFX_EMI_ad_frame_config_D510C_fighter_equipment_1"
+		name = "GFX_EMI_ad_chi_frame_config_vought_o2u_export_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_C.png"
+		legacy_lazy_load = no
+	}
+	#德瓦蒂纳D.510C截击机机身
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_D510C_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
+		legacy_lazy_load = no
+	}
+	#角斗士Mk.I截击机机身
+    spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_gladiator_fighter_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
 		legacy_lazy_load = no
 	}

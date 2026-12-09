@@ -1,7 +1,13 @@
 #飞机引擎图标
 spriteTypes = {
+	#12Xbrs发动机
 	spriteType = {
-		name = "GFX_EMI_ad_chi_engine_12Xbrs_1x"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs_1x.png"
+		name = "GFX_EMI_ad_chi_engine_12Xbrs"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs.png"
+	}
+	#布里斯托水星IX发动机
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_mercury_IX"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
 	}
 }

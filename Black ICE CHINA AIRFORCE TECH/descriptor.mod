@@ -1,4 +1,4 @@
-version="1.0.1"
+﻿version="1.0.3"
 tags={
 	"Technologies"
 	"Military"
@@ -12,3 +12,4 @@ dependencies={
 	"黑冰：中国国民革命军坦克科技 Black ICE CHINA TANK TECH"
 }
 supported_version="1.20.*"
+remote_file_id="3846728804"

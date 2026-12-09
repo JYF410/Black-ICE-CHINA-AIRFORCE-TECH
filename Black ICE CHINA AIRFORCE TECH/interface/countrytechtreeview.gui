@@ -7161,6 +7161,12 @@ guiTypes = {
 				format = "UP"
 			}
 			gridboxtype = {
+				name = "tech_he_59_bomber_equipment_1_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			gridboxtype = {
 				name = "tech_ar_95_bomber_equipment_1_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
@@ -7270,6 +7276,12 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "tech_me_262_fighter_equipment_1_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "tech_hs_132_cas_equipment_1_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -9159,7 +9171,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "airtech_subtitle_strat"
-					position = { x = 4385 y = 100 }
+					position = { x = 3195 y = 100 }
 					font = "hoi_36header"
 					text = "HEAVY BOMBER"
 					maxWidth = 300
@@ -9247,7 +9259,7 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_jet_ftr"
-					position = { x = 1540 y = 2235 }
+					position = { x = 350 y = 2235 }
 					size = { width = 945 height = 410 }
 					clipping = no
 				
@@ -12993,7 +13005,6 @@ guiTypes = {
 				format = "UP"
 			}
 		}
-
 		containerWindowType = {
 			name = "chinaair_folder"
 			position = { x=@TECH_X_OFFSET y=47 }
@@ -13724,7 +13735,7 @@ guiTypes = {
 			#中华民国空军科技树-科技图标（小）
 			#西斯帕罗-苏扎12Xbrs发动机
 			gridboxtype = {
-				name = "ad_tech_chi_engine_12Xbrs_1x_tree"
+				name = "ad_tech_chi_engine_12Xbrs_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -13744,7 +13755,6 @@ guiTypes = {
 				format = "UP"
 			}
 		}
-
 		containerWindowType = {
 			name = "frenchair_folder"
 			position = { x=@TECH_X_OFFSET y=47 }
@@ -16429,7 +16439,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_2"
-					position = { x = 10 y = 120 }
+					position = { x = 10 y = 140 }
 					font = "hoi_36header"
 					text = "1938"
 					maxWidth = 2490
@@ -16441,7 +16451,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_3"
-					position = { x = 10 y = 240 }
+					position = { x = 10 y = 280 }
 					font = "hoi_36header"
 					text = "1940"
 					maxWidth = 2490
@@ -16453,7 +16463,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_4"
-					position = { x = 10 y = 360 }
+					position = { x = 10 y = 420 }
 					font = "hoi_36header"
 					text = "1941"
 					maxWidth = 2490
@@ -16465,7 +16475,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_5"
-					position = { x = 10 y = 480 }
+					position = { x = 10 y = 560 }
 					font = "hoi_36header"
 					text = "1942"
 					maxWidth = 2490
@@ -16477,7 +16487,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_6"
-					position = { x = 10 y = 600 }
+					position = { x = 10 y = 700 }
 					font = "hoi_36header"
 					text = "1943"
 					maxWidth = 2490
@@ -16489,7 +16499,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_7"
-					position = { x = 10 y = 720 }
+					position = { x = 10 y = 840 }
 					font = "hoi_36header"
 					text = "1944"
 					maxWidth = 2490
@@ -16502,7 +16512,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "defensive_years"
-				position = { x = 0 y = 1118 }
+				position = { x = 0 y = 1218 }
 				Orientation = UPPER_LEFT
 				
 				instantTextBoxType = {
@@ -16519,7 +16529,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_2"
-					position = { x = 10 y = 120 }
+					position = { x = 10 y = 140 }
 					font = "hoi_36header"
 					text = "1938"
 					maxWidth = 2010
@@ -16531,7 +16541,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_3"
-					position = { x = 10 y = 240 }
+					position = { x = 10 y = 280 }
 					font = "hoi_36header"
 					text = "1940"
 					maxWidth = 2010
@@ -16543,7 +16553,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_4"
-					position = { x = 10 y = 360 }
+					position = { x = 10 y = 420 }
 					font = "hoi_36header"
 					text = "1942"
 					maxWidth = 2010
@@ -16555,7 +16565,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "doctrine_year_5"
-					position = { x = 10 y = 480 }
+					position = { x = 10 y = 560 }
 					font = "hoi_36header"
 					text = "1944"
 					maxWidth = 2010
@@ -16768,7 +16778,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "command_doctrine"
-				position = { x = 2505 y = 500 }
+				position = { x = 2505 y = 600 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -16832,7 +16842,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "defence_in_depth_doctrine"
-				position = { x = 100 y = 1000 }
+				position = { x = 100 y = 1100 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -16864,7 +16874,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "prepared_defense_doctrine"
-				position = { x = 585 y = 1000 }
+				position = { x = 585 y = 1100 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -16896,7 +16906,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "elastic_defence_doctrine"
-				position = { x = 1065 y = 1000 }
+				position = { x = 1065 y = 1100 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -16928,7 +16938,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "attritional_containment_doctrine"
-				position = { x = 1545 y = 1000 }
+				position = { x = 1545 y = 1100 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -16960,7 +16970,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "operational_support_doctrine"
-				position = { x = 2025 y = 1000 }
+				position = { x = 2025 y = 1100 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -16991,7 +17001,7 @@ guiTypes = {
 			}
 			containerWindowType = {
 				name = "brigade_doctrine"
-				position = { x = 2595 y = 1000 }
+				position = { x = 2595 y = 1100 }
 				Orientation = UPPER_LEFT
 				
 				iconType = {
@@ -17024,7 +17034,7 @@ guiTypes = {
 			containerWindowType = {
 				name = "blitzkrieg_bg"
 				position = { x = 105 y = 155 }
-				size = { width = 480 height = 1000 }
+				size = { width = 480 height = 1100 }
 
 				background = {
 					name = "Background"
@@ -17035,14 +17045,14 @@ guiTypes = {
 			gridboxtype = {
 				name = "blitzkrieg_tree"
 				position = { x = 345 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "superior_firepower_bg"
 				position = { x = 585 y = 155 }
-				size = { width = 480 height = 1000 }
+				size = { width = 480 height = 1100 }
 
 				background = {
 					name = "Background"
@@ -17053,14 +17063,14 @@ guiTypes = {
 			gridboxtype = {
 				name = "superior_firepower_tree"
 				position = { x = 825 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "methodical_battle_bg"
 				position = { x = 1065 y = 155 }
-				size = { width = 480 height = 1000 }
+				size = { width = 480 height = 1100 }
 
 				background = {
 					name = "Background"
@@ -17071,14 +17081,14 @@ guiTypes = {
 			gridboxtype = {
 				name = "methodical_battle_tree"
 				position = { x = 1305 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "mass_assault_bg"
 				position = { x = 1545 y = 155 }
-				size = { width = 480 height = 1000 }
+				size = { width = 480 height = 1100 }
 
 				background = {
 					name = "Background"
@@ -17089,14 +17099,14 @@ guiTypes = {
 			gridboxtype = {
 				name = "mass_assault_tree"
 				position = { x = 1785 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "assault_operations_bg"
 				position = { x = 2025 y = 155 }
-				size = { width = 480 height = 1000 }
+				size = { width = 480 height = 1100 }
 
 				background = {
 					name = "Background"
@@ -17107,14 +17117,14 @@ guiTypes = {
 			gridboxtype = {
 				name = "assault_operations_tree"
 				position = { x = 2265 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "guerilla_warfare_bg"
 				position = { x = 2505 y = 155 }
-				size = { width = 480 height = 500 }
+				size = { width = 480 height = 600 }
 
 				background = {
 					name = "Background"
@@ -17125,13 +17135,13 @@ guiTypes = {
 			gridboxtype = {
 				name = "guerilla_warfare_tree"
 				position = { x = 2745 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "interservice_hq_bg"
-				position = { x = 2505 y = 655 }
+				position = { x = 2505 y = 755 }
 				size = { width = 480 height = 500 }
 
 				background = {
@@ -17142,15 +17152,15 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "interservice_hq_tree"
-				position = { x = 2745 y = 655 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 2745 y = 735 }
+				slotsize = { width = 60 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "tech_special_forces_bg"
 				position = { x = 2985 y = 155 }
-				size = { width = 450 height = 1000 }
+				size = { width = 450 height = 1100 }
 
 				background = {
 					name = "Background"
@@ -17161,15 +17171,15 @@ guiTypes = {
 			gridboxtype = {
 				name = "tech_special_forces_tree"
 				position = { x = 3210 y = 155 }
-				slotsize = { width = 60 height = 60 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 
 			containerWindowType = {
 				name = "defence_in_depth_bg"
-				position = { x = 105 y = 1155 }
-				size = { width = 480 height = 750 }
+				position = { x = 105 y = 1255 }
+				size = { width = 480 height = 850 }
 
 				background = {
 					name = "Background"
@@ -17179,15 +17189,15 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "defence_in_depth_tree"
-				position = { x = 345 y = 1155 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 345 y = 1255 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "prepared_defense_bg"
-				position = { x = 585 y = 1155 }
-				size = { width = 480 height = 750 }
+				position = { x = 585 y = 1255 }
+				size = { width = 480 height = 850 }
 
 				background = {
 					name = "Background"
@@ -17197,15 +17207,15 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "prepared_defense_tree"
-				position = { x = 825 y = 1155 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 825 y = 1255 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "elastic_defence_bg"
-				position = { x = 1065 y = 1155 }
-				size = { width = 480 height = 750 }
+				position = { x = 1065 y = 1255 }
+				size = { width = 480 height = 850 }
 
 				background = {
 					name = "Background"
@@ -17215,15 +17225,15 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "elastic_defence_tree"
-				position = { x = 1305 y = 1155 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 1305 y = 1255 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "attritional_containment_bg"
-				position = { x = 1545 y = 1155 }
-				size = { width = 480 height = 750 }
+				position = { x = 1545 y = 1255 }
+				size = { width = 480 height = 850 }
 
 				background = {
 					name = "Background"
@@ -17233,44 +17243,44 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "attritional_containment_tree"
-				position = { x = 1785 y = 1155 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 1785 y = 1255 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "operational_support_bg"
-				position = { x = 2025 y = 1205 }
-				size = { width = 570 height = 750 }
+				position = { x = 2025 y = 1255 }
+				size = { width = 570 height = 850 }
 
 				background = {
 					name = "Background"
 					quadTextureSprite = "GFX_fullborder_tiled"
-					position = { x=0 y=-200 }
+					position = { x=0 y=-150 }
 				}
 			}
 			gridboxtype = {
 				name = "operational_support_tree"
-				position = { x = 2310 y = 1205 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 2310 y = 1315 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
 			containerWindowType = {
 				name = "brigade_doctrine_bg"
-				position = { x = 2595 y = 1205 }
-				size = { width = 660 height = 750 }
+				position = { x = 2595 y = 1255 }
+				size = { width = 660 height = 850 }
 
 				background = {
 					name = "Background"
 					quadTextureSprite = "GFX_fullborder_tiled"
-					position = { x=0 y=-200 }
+					position = { x=0 y=-150 }
 				}
 			}
 			gridboxtype = {
 				name = "brigade_doctrine_tree"
-				position = { x = 2925 y = 1205 }
-				slotsize = { width = 60 height = 60 }
+				position = { x = 2925 y = 1315 }
+				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
@@ -17295,7 +17305,7 @@ guiTypes = {
 				name = "size_filler"
 				position = { x=0 y=0 }
 				size = {
-					width = 2445 height = 1660
+					width = 2445 height = 1960
 					min = { width= 100%% height = 100%% }
 				}
 				
@@ -17309,127 +17319,151 @@ guiTypes = {
 			
 			containerWindowType = {
 				name = "naval_doctrine_year_left"
-				position = { x=10 y=23 }
+				position = { x=10 y=250 }
 				size = { width = 130 height = 100% }
 				orientation = upper_left
 			
 				instantTextBoxType = {
 					name = "naval_doctrine_year1"
-					position = { x = 0 y = 70 }
+					position = { x = 0 y = -210 }
 					font = "hoi_36header"
 					text = "1890"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1890
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year2"
-					position = { x = 0 y = 190 }
+					position = { x = 0 y = -70 }
 					font = "hoi_36header"
 					text = "1900"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1900
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year3"
-					position = { x = 0 y = 370 }
+					position = { x = 0 y = 140 }
 					font = "hoi_36header"
 					text = "1905"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1905
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year4"
-					position = { x = 0 y = 490 }
+					position = { x = 0 y = 280 }
 					font = "hoi_36header"
 					text = "1910"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1910
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year5"
-					position = { x = 0 y = 610 }
+					position = { x = 0 y = 420 }
 					font = "hoi_36header"
 					text = "1915"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1915
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year6"
-					position = { x = 0 y = 730 }
+					position = { x = 0 y = 560 }
 					font = "hoi_36header"
 					text = "1920"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1920
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year7"
-					position = { x = 0 y = 850 }
+					position = { x = 0 y = 700 }
 					font = "hoi_36header"
 					text = "1930"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1930
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year9"
-					position = { x = 0 y = 970 }
+					position = { x = 0 y = 840 }
 					font = "hoi_36header"
 					text = "1936"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1936
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year11"
-					position = { x = 0 y = 1090 }
+					position = { x = 0 y = 980 }
 					font = "hoi_36header"
 					text = "1938"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1938
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year13"
-					position = { x = 0 y = 1210 }
+					position = { x = 0 y = 1120 }
 					font = "hoi_36header"
 					text = "1940"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1940
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year15"
-					position = { x = 0 y = 1330 }
+					position = { x = 0 y = 1260 }
 					font = "hoi_36header"
 					text = "1942"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1942
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_year17"
-					position = { x = 0 y = 1450 }
+					position = { x = 0 y = 1400 }
 					font = "hoi_36header"
 					text = "1944"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 2540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1944
 					format = left
 					orientation = "UPPER_LEFT"
 				}
@@ -17454,7 +17488,7 @@ guiTypes = {
 				containerWindowType = {
 					name = "tiled_research_bg_capital"
 					position = { x = 535 y = 297 }
-					size = { width = 300 height = 530 }
+					size = { width = 300 height = 650 }
 					clipping = no
 					
 					background = {
@@ -17465,7 +17499,7 @@ guiTypes = {
 				containerWindowType = {
 					name = "tiled_research_bg_cruiser"
 					position = { x = 835 y = 297 }
-					size = { width = 300 height = 530 }
+					size = { width = 300 height = 650 }
 					clipping = no
 					
 					background = {
@@ -17476,7 +17510,7 @@ guiTypes = {
 				containerWindowType = {
 					name = "tiled_research_bg_mine"
 					position = { x = 1135 y = 297 }
-					size = { width = 300 height = 530 }
+					size = { width = 300 height = 650 }
 					clipping = no
 					
 					background = {
@@ -17486,8 +17520,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_fleet_train"
-					position = { x = 475 y = 837 }
-					size = { width = 180 height = 710 }
+					position = { x = 475 y = 957 }
+					size = { width = 180 height = 830 }
 					clipping = no
 					
 					background = {
@@ -17497,8 +17531,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_core"
-					position = { x = 650 y = 832 }
-					size = { width = 912 height = 782 }
+					position = { x = 650 y = 950 }
+					size = { width = 912 height = 904 }
 					clipping = no
 					
 					background = {
@@ -17508,8 +17542,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_decisive_battle"
-					position = { x = 655 y = 837 }
-					size = { width = 300 height = 770 }
+					position = { x = 655 y = 957 }
+					size = { width = 300 height = 890 }
 					clipping = no
 					
 					background = {
@@ -17519,8 +17553,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_fleet_in_being"
-					position = { x = 955 y = 837 }
-					size = { width = 300 height = 770 }
+					position = { x = 955 y = 957 }
+					size = { width = 300 height = 890 }
 					clipping = no
 					
 					background = {
@@ -17530,8 +17564,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_trade_interdiction"
-					position = { x = 1255 y = 837 }
-					size = { width = 300 height = 770 }
+					position = { x = 1255 y = 957 }
+					size = { width = 300 height = 890 }
 					clipping = no
 					
 					background = {
@@ -17541,8 +17575,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_carrier"
-					position = { x = 25 y = 537 }
-					size = { width = 450 height = 1010 }
+					position = { x = 25 y = 657 }
+					size = { width = 450 height = 1130 }
 					clipping = no
 					
 					background = {
@@ -17553,7 +17587,7 @@ guiTypes = {
 				containerWindowType = {
 					name = "tiled_research_bg_destroyer"
 					position = { x = 1555 y = 297 }
-					size = { width = 300 height = 1250 }
+					size = { width = 300 height = 1490 }
 					clipping = no
 					
 					background = {
@@ -17563,8 +17597,8 @@ guiTypes = {
 				}
 				containerWindowType = {
 					name = "tiled_research_bg_convoy"
-					position = { x = 1855 y = 417 }
-					size = { width = 180 height = 1130 }
+					position = { x = 1855 y = 437 }
+					size = { width = 180 height = 1350 }
 					clipping = no
 					
 					background = {
@@ -17575,7 +17609,7 @@ guiTypes = {
 				containerWindowType = {
 					name = "tiled_research_bg_submarine"
 					position = { x = 2035 y = 117 }
-					size = { width = 300 height = 1430 }
+					size = { width = 300 height = 1670 }
 					clipping = no
 					
 					background = {
@@ -17588,31 +17622,31 @@ guiTypes = {
 			gridboxtype = {
 				name = "nrm_pre_ww1_naval_doctrine_tree"
 				position = { x=479 y=77 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=60 height= 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "nrm_fleet_train_tree"
 				position = { x=453 y=77 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=60 height= 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "nrm_decisive_battle_tree"
 				position = { x=479 y=77 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=60 height= 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "nrm_fleet_in_being_tree"
 				position = { x=479 y=77 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=60 height= 70 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "nrm_trade_interdiction_tree"
 				position = { x=479 y=77 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=60 height= 70 }
 				format = "UP"
 			}
 			
@@ -17623,58 +17657,58 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_capital"
-					position = { x = 545 y = 295 }
+					position = { x = 545 y = 325 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_CAPITAL_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_cruiser"
-					position = { x = 845 y = 295 }
+					position = { x = 845 y = 325 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_CRUISER_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_mine"
-					position = { x = 1145 y = 295 }
+					position = { x = 1145 y = 325 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_MINE_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_destroyer"
-					position = { x = 1565 y = 295 }
+					position = { x = 1565 y = 325 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_DESTROYER_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_convoy"
-					position = { x = 1865 y = 415 }
+					position = { x = 1865 y = 455 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_CONVOY_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				
@@ -17686,63 +17720,63 @@ guiTypes = {
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_carrier"
-					position = { x = 35 y = 535 }
+					position = { x = 35 y = 655 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_CARRIER_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_fleet_train"
-					position = { x = 485 y = 835 }
+					position = { x = 485 y = 955 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_FLEET_TRAIN_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_decisive_battle"
-					position = { x = 665 y = 835 }
+					position = { x = 665 y = 955 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_DECISIVE_BATTLE_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_fleet_in_being"
-					position = { x = 965 y = 835 }
+					position = { x = 965 y = 955 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_FLEET_IN_BEING_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "naval_doctrine_subtitle_trade_interdiction"
-					position = { x = 1265 y = 835 }
+					position = { x = 1265 y = 955 }
 					font = "hoi_36header"
 					text = "NRM_DOCTRINE_TRADE_INTERDICTION_LABEL"
 					maxWidth = 300
 					maxHeight = 62
 					format = left
-					alwaystransparent = no
+					alwaystransparent = yes
 					Orientation = "UPPER_LEFT"
 				}
 			}
@@ -17767,114 +17801,134 @@ guiTypes = {
 				name = "size_filler"
 				position = { x=0 y=0 }
 				size = {
-					width = 1440 height = 1400
+					width = 1440 height = 1700
 					min = { width= 100%% height = 100%% }
 				}
 			}
 			
 			containerWindowType = {
 				name = "air_doctrine_year_left"
-				position = { x=10 y=118 }
+				position = { x=10 y=135 }
 				size = { width = 130 height = 100% }
 				orientation = upper_left
 			
 				instantTextBoxType = {
 					name = "air_doctrine_year1"
-					position = { x = 0 y = 70 }
+					position = { x = 0 y = 0 }
 					font = "hoi_36header"
 					text = "1936"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1936
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year2"
-					position = { x = 0 y = 190 }
+					position = { x = 0 y = 140 }
 					font = "hoi_36header"
 					text = "1937"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1937
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year3"
-					position = { x = 0 y = 310 }
+					position = { x = 0 y = 280 }
 					font = "hoi_36header"
 					text = "1938"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1938
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year4"
-					position = { x = 0 y = 430 }
+					position = { x = 0 y = 420 }
 					font = "hoi_36header"
 					text = "1939"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1939
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year5"
-					position = { x = 0 y = 550 }
+					position = { x = 0 y = 560 }
 					font = "hoi_36header"
 					text = "1940"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1940
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year6"
-					position = { x = 0 y = 670 }
+					position = { x = 0 y = 700 }
 					font = "hoi_36header"
 					text = "1941"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1941
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year7"
-					position = { x = 0 y = 790 }
+					position = { x = 0 y = 840 }
 					font = "hoi_36header"
 					text = "1942"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1942
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year8"
-					position = { x = 0 y = 910 }
+					position = { x = 0 y = 980 }
 					font = "hoi_36header"
 					text = "1943"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1943
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year9"
-					position = { x = 0 y = 1030 }
+					position = { x = 0 y = 1120 }
 					font = "hoi_36header"
 					text = "1944"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1944
 					format = left
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
 					name = "air_doctrine_year10"
-					position = { x = 0 y = 1150 }
+					position = { x = 0 y = 1260 }
 					font = "hoi_36header"
 					text = "1945"
-					maxWidth = 130
-					maxHeight = 32
+					maxWidth = 1540
+					maxHeight = 145
+					vertical_alignment = centre
+					pdx_tooltip = YEAR_1945
 					format = left
 					orientation = "UPPER_LEFT"
 				}
@@ -17883,7 +17937,7 @@ guiTypes = {
 			containerWindowType = {
 				name = "air_superiority"
 				position = { x = 95 y = 26 }
-				size = { width = 440 height = 1362 }
+				size = { width = 440 height = 1502 }
 				clipping = no
 			
 				background = {
@@ -17894,7 +17948,7 @@ guiTypes = {
 			containerWindowType = {
 				name = "battlefield_support"
 				position = { x = 610 y = 26 }
-				size = { width = 440 height = 1362 }
+				size = { width = 440 height = 1502 }
 				clipping = no
 			
 				background = {
@@ -17905,7 +17959,7 @@ guiTypes = {
 			containerWindowType = {
 				name = "operational_integrity"
 				position = { x = 1115 y = 26 }
-				size = { width = 440 height = 1362 }
+				size = { width = 440 height = 1502 }
 				clipping = no
 			
 				background = {
@@ -17938,6 +17992,7 @@ guiTypes = {
 				maxHeight = 122
 				format = center
 				orientation = "UPPER_LEFT"
+				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "strategic_destruction_desc"
@@ -17948,6 +18003,7 @@ guiTypes = {
 				maxHeight = 122
 				format = center
 				orientation = "UPPER_LEFT"
+				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "battlefield_support_title"
@@ -17958,6 +18014,7 @@ guiTypes = {
 				maxHeight = 122
 				format = center
 				orientation = "UPPER_LEFT"
+				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "battlefield_support_desc"
@@ -17968,6 +18025,7 @@ guiTypes = {
 				maxHeight = 122
 				format = center
 				orientation = "UPPER_LEFT"
+				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "operational_integrity_title"
@@ -17978,6 +18036,7 @@ guiTypes = {
 				maxHeight = 122
 				format = center
 				orientation = "UPPER_LEFT"
+				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "operational_integrity_desc"
@@ -17988,28 +18047,47 @@ guiTypes = {
 				maxHeight = 122
 				format = center
 				orientation = "UPPER_LEFT"
+				alwaystransparent = yes
 			}
 
 			gridboxtype = {
+				#strategic_destruction_tree Needs to be named after first tech (air_superiority)
 				name = "air_superiority_tree"
 				position = { x=300 y=172 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=70 height= 70 }
 				format = "UP"
 
+				#background = {
+					#name = "Background"
+					#quadTextureSprite ="GFX_fullborder_tiled"
+					#position = { x=0 y=-150 }					
+				#}
 			}
 			gridboxtype = {
+				#battlefield_support_tree Needs to be named after first tech (formation_flying)
 				name = "formation_flying_tree"
 				position = { x=820 y=172 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=70 height= 70 }
 				format = "UP"
 
+				#background = {
+					#name = "Background"
+					#quadTextureSprite ="GFX_fullborder_tiled"
+					#position = { x=0 y=-150 }					
+				#}
 			}
 			gridboxtype = {
+				#operational_integrity_tree Needs to be named after first tech (force_rotation)
 				name = "force_rotation_tree"
 				position = { x=1320 y=172 }
-				slotsize = { width=60 height= 60 }
+				slotsize = { width=70 height= 70 }
 				format = "UP"
 
+				#background = {
+					#name = "Background"
+					#quadTextureSprite ="GFX_fullborder_tiled"
+					#position = { x=0 y=-150 }					
+				#}
 			}
 		}
 		containerWindowType = {
@@ -18426,7 +18504,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "experimental_rockets_subtitle"
-					position = { x = 1170 y = 500 }
+					position = { x = 1250 y = 500 }
 					font = "hoi_36header"
 					text = "TITLE_EXP_ROCKETS_SUBTITLE"
 					maxWidth = 200
@@ -18436,7 +18514,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "jet_research_subtitle" 
-					position = { x = 1605 y = 500 }
+					position = { x = 1675 y = 500 }
 					font = "hoi_36header"
 					text = "Jets & Aircraft Engines"
 					maxWidth = 250
@@ -18495,7 +18573,7 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "atomic_research_tree"
-				position = { x=365 y=172 }
+				position = { x=295 y=172 }
 				slotsize = { width=70 height= 70 }
 				format = "UP"
 			}
@@ -23878,16 +23956,18 @@ guiTypes = {
 				clicksound = click_default
 			}
 			buttonType = {
-				position = { x=340 y = 0 }
-				name = "trm_armour_chi_folder_tab" #对应00_technology.txt的“trm_armour_chi_folder”
-				quadTextureSprite = "GFX_chi_tank_folder_tab" #对应GFX文件第2094行
+				position = { x=880 y = 0 }
+				name = "chinaair_folder_tab"
+				quadTextureSprite = "GFX_chinaair_folder_tab"
 				frame = 1
 				clicksound = click_default
 			}
 			buttonType = {
-				position = { x=880 y = 0 }
-				name = "chinaair_folder_tab"
-				quadTextureSprite = "GFX_chinaair_folder_tab"
+				# 中国坦克页签放回 340 格（多国装甲共用格）
+				# 没树时这里显示黑冰的“+”按钮，选完树后页签出现在同一格
+				position = { x=340 y = 0 }
+				name = "trm_armour_chi_folder_tab" #对应00_technology.txt的“trm_armour_chi_folder”
+				quadTextureSprite = "GFX_chi_tank_folder_tab" #对应GFX文件第2094行
 				frame = 1
 				clicksound = click_default
 			}
@@ -23916,7 +23996,8 @@ guiTypes = {
 			size = { x = 1 y = 1 }
 			shortcut = "ctrl+shift+TAB"
 		}
-		containerWindowType = { #新增中国国民革命军坦克科技树文件夹
+		#新增中华民国坦克科技树文件夹
+		containerWindowType = {
 			name = "trm_armour_chi_folder" #对应GFX文件2094
 			position = { x=@TECH_X_OFFSET y=47 }
 			size = { width = 100%% height = 100%% }
@@ -23930,50 +24011,29 @@ guiTypes = {
 				name = "Background"
 				quadTextureSprite ="GFX_tiled_window_2b_border"
 			}
-			#中国国民革命军坦克科技树年份坐标
+			#中华民国坦克科技科研树-画布背景大小
 			containerWindowType = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
-				size = { 
-					width = 100%% height = 1820
+				size = {
+					width = 2800 height = 1800
 					min = { width = 100% height = 100% }
 				}
 				clipping = no
 				background = {
 					name = "Background"
-					quadTextureSprite ="GFX_techtree_stripes"
+					quadTextureSprite = "GFX_techtree_stripes"
 				}
 				iconType = {
-					name ="armortech_bg"
+					name = "china_armortech_bg"
 					spriteType = "GFX_armortech_bg"
-					scale = 1.5
-					position = { x=0 y=0 }
+					position = { x = 0 y = 0 }
 					allwaystransparent = yes
 				}
-				#中国国民革命军坦克科技树左侧年份坐标
-				#中国国民革命军坦克科技树右侧年份坐标
-			}
-			containerWindowType = {
-				name = "chi_year_col"
-				position = { x = 1840 y = 50 }
-				size = { width = 220 height = 1820 }
-				orientation = upper_left
+				#中华民国坦克科技树-年份列(左)
 				instantTextBoxType = {
-					name = "chi_year1"
-					position = { x = 0 y = 280 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = { x = 0 y = 0 }
-					text = "1935"
-					maxWidth = 220
-					maxHeight = 145
-					vertical_alignment = centre
-					format = right
-					orientation = "UPPER_LEFT"
-				}
-				instantTextBoxType = {
-					name = "chi_year2"
-					position = { x = 0 y = 420 }
+					name = "china_tank_year_l_1936"
+					position = { x = -100 y = 140 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23985,8 +24045,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year3"
-					position = { x = 0 y = 560 }
+					name = "china_tank_year_l_1937"
+					position = { x = -100 y = 280 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23998,8 +24058,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year4"
-					position = { x = 0 y = 700 }
+					name = "china_tank_year_l_1938"
+					position = { x = -100 y = 420 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24011,8 +24071,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year5"
-					position = { x = 0 y = 840 }
+					name = "china_tank_year_l_1939"
+					position = { x = -100 y = 560 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24024,8 +24084,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year6"
-					position = { x = 0 y = 980 }
+					name = "china_tank_year_l_1940"
+					position = { x = -100 y = 700 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24037,8 +24097,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year7"
-					position = { x = 0 y = 1120 }
+					name = "china_tank_year_l_1941"
+					position = { x = -100 y = 840 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24050,8 +24110,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year8"
-					position = { x = 0 y = 1260 }
+					name = "china_tank_year_l_1942"
+					position = { x = -100 y = 980 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24063,8 +24123,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year9"
-					position = { x = 0 y = 1400 }
+					name = "china_tank_year_l_1943"
+					position = { x = -100 y = 1120 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24076,8 +24136,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year10"
-					position = { x = 0 y = 1540 }
+					name = "china_tank_year_l_1944"
+					position = { x = -100 y = 1260 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24089,8 +24149,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year11"
-					position = { x = 0 y = 1680 }
+					name = "china_tank_year_l_1945"
+					position = { x = -100 y = 1400 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24102,8 +24162,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year12"
-					position = { x = 0 y = 1820 }
+					name = "china_tank_year_l_1946"
+					position = { x = -100 y = 1540 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -24114,37 +24174,177 @@ guiTypes = {
 					format = right
 					orientation = "UPPER_LEFT"
 				}
-			}
-			#中国国民革命军坦克科技树抬头标题
-			containerWindowType = {
-				name = "us_subtitles"
-				position = { x = 0 y = 172 }			
-				orientation = upper_left
+				#中华民国坦克科技树-年份列(右)
+				instantTextBoxType = {
+					name = "china_tank_year_r_1936"
+					position = { x = 2500 y = 140 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1936"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1937"
+					position = { x = 2500 y = 280 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1937"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1938"
+					position = { x = 2500 y = 420 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1938"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1939"
+					position = { x = 2500 y = 560 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1939"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1940"
+					position = { x = 2500 y = 700 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1940"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1941"
+					position = { x = 2500 y = 840 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1941"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1942"
+					position = { x = 2500 y = 980 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1942"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1943"
+					position = { x = 2500 y = 1120 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1943"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1944"
+					position = { x = 2500 y = 1260 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1944"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1945"
+					position = { x = 2500 y = 1400 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1945"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1946"
+					position = { x = 2500 y = 1540 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1946"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				#中华民国坦克科技树-顶部标题
 				instantTextBoxType = {
 					name = "chi_subtitle_panzer"
 					position = { x = 1275 y = -120  }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "中国国民革命军坦克科技树"
+					text = "CHI_tank_chassis"
 					maxWidth = 500
 					maxHeight = 62
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "us_subtitles"
-					position = { x = 210 y = -100 }
+					name = "chi_subtitle_panzer"
+					position = { x = 0 y = -100 }
 					textureFile = "" 
 					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "坦克改装配件"
+					borderSize = {x = 0 y = 5}
+					text = "CHI_tank_weapons"
 					maxWidth = 500
 					maxHeight = 62
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
 			}
+			#中华民国坦克科技树-科技图标（大）
 			gridboxtype = {
 				name = "tech_trm_tankette_tank_chassis_chi_cv33_tree"
 				position = { x = 190 y = 172 }
@@ -24235,10 +24435,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			
-			# Chassis
-
-			# Weapons 新增中国国民革命军坦克武器科技树分支
+			#中华民国坦克科技树-科技图标（小）
 			#哈奇开斯M1914型8mm重机枪
 			gridboxtype = {
 				name = "tech_trm_weapon_mg_chi_02_hotchkiss_tree"
@@ -24421,22 +24618,20 @@ guiTypes = {
 
 		}
 	}
+	#新增中华民国坦克科技树-科技图标（小）窗口
 	containerWindowType = {
 		name = "techtree_trm_armour_chi_folder_small_item"
 		position = { x=0 y=0 }
 		size = { width = 72 height = 72 }
 		clipping = no
-
 		background = {
 			name = "Background"
 			quadTextureSprite ="GFX_technology_unavailable_item_bg"
 		}
-
 		gridboxtype = {
 			# contains special_project_specialization
 			name = "special_project_specialization_list"
 		}
-		
 		iconType = {
 			name = "Icon"
 			position = { x=3 y=3 }
@@ -24444,7 +24639,6 @@ guiTypes = {
 			allwaystransparent = yes
 			scale = 0.9
 		}
-		
 		iconType = {
 			name = "bonus_icon"
 			position = { x=-78 y=-22 }
@@ -24460,7 +24654,6 @@ guiTypes = {
 			format = right
 			orientation = UPPER_RIGHT
 		}
-
 		iconType = {
 			name = "can_assign_design_team_icon"
 			position = { x=1 y=-23 }
@@ -24468,8 +24661,107 @@ guiTypes = {
 			orientation = LOWER_LEFT
 		}
 	}
+containerWindowType = {
+		name = "techtree_chinaair_folder_small_item"
+		position = { x=0 y=0 }
+		size = { width = 72 height = 72 }
+		clipping = no
+
+		background = {
+			name = "Background"
+			quadTextureSprite ="GFX_technology_unavailable_item_bg"
+		}
+		
+		gridboxtype = {
+			name = "special_project_specialization_list"
+		}
+
+		iconType = {
+			name = "Icon"
+			position = { x=36 y=36 }
+			spriteType = "GFX_technology_medium"
+			centerposition = yes
+			allwaystransparent = yes
+		}
+		iconType = {
+			name = "bonus_icon"
+			position = { x=-78 y=-22 }
+			spriteType = "GFX_tech_bonus"
+			orientation = UPPER_RIGHT
+		}
+		instantTextBoxType = {
+			name = "bonus"
+			position = { x = -80 y = -18 }
+			font = "hoi_16mbs"
+			maxWidth = 77
+			maxHeight = 20
+			format = right
+			orientation = UPPER_RIGHT
+		}
+		
+		iconType = {
+			name = "can_assign_design_team_icon"
+			position = { x=1 y=-23 }
+			spriteType = "GFX_design_team_icon_tech"
+			orientation = LOWER_LEFT
+		}
+
+	}
+	#新增中华民国坦克科技树-科技图标（大）窗口
 	containerWindowType = {
 		name = "techtree_trm_armour_chi_folder_item"
+		position = { x=-66 y=-7 }
+		size = { width = 203 height = 84 }
+		clipping = no
+		background = {
+			name = "Background"
+			quadTextureSprite ="GFX_technology_unavailable_item_bg"
+		}
+		gridboxtype = {
+			# contains special_project_specialization
+			name = "special_project_specialization_list"
+		}
+		iconType = {
+			name = "Icon"
+			position = { x=101 y=50 }
+			spriteType = "GFX_technology_medium"
+			centerposition = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "Name"
+			position = { x = 6 y = 0 }
+			font = "hoi_20bs"
+			text = "Happy-Go-Lucky-Tank"
+			maxWidth = 190
+			maxHeight = 20
+			fixedsize = yes
+			format = left
+		}
+		iconType = {
+			name = "bonus_icon"
+			position = { x=-78 y=-22 }
+			spriteType = "GFX_tech_bonus"
+			orientation = UPPER_RIGHT
+		}
+		instantTextBoxType = {
+			name = "bonus"
+			position = { x = -80 y = -18 }
+			font = "hoi_16mbs"
+			maxWidth = 77
+			maxHeight = 20
+			format = right
+			orientation = UPPER_RIGHT
+		}
+		iconType = {
+			name = "can_assign_design_team_icon"
+			position = { x=4 y=-23 }
+			spriteType = "GFX_design_team_icon_tech"
+			orientation = LOWER_LEFT
+		}
+	}
+containerWindowType = {
+		name = "techtree_chinaair_folder_item"
 		position = { x=-66 y=-7 }
 		size = { width = 203 height = 84 }
 		clipping = no
@@ -24478,9 +24770,8 @@ guiTypes = {
 			name = "Background"
 			quadTextureSprite ="GFX_technology_unavailable_item_bg"
 		}
-
+		
 		gridboxtype = {
-			# contains special_project_specialization
 			name = "special_project_specialization_list"
 		}
 
@@ -24491,7 +24782,7 @@ guiTypes = {
 			centerposition = yes
 			alwaystransparent = yes
 		}
-		
+
 		instantTextBoxType = {
 			name = "Name"
 			position = { x = 6 y = 0 }
@@ -24518,12 +24809,13 @@ guiTypes = {
 			format = right
 			orientation = UPPER_RIGHT
 		}
-		
+
 		iconType = {
 			name = "can_assign_design_team_icon"
 			position = { x=4 y=-23 }
 			spriteType = "GFX_design_team_icon_tech"
 			orientation = LOWER_LEFT
+			alwaystransparent = yes
 		}
 	}
 
@@ -24740,22 +25032,22 @@ guiTypes = {
 		iconType = {
 			name = "research_progressbar"
 			spriteType = "GFX_techtree_details_progress_bar"
-			position = { x=160 y=61 }
+			position = { x=260 y=-200 }
 		}
 		iconType = {
 			name = "research_progressbar_frame"
-			spriteType = "GFX_techtree_details_progress_bar_frame"
-			position = { x=158 y=59 }
+			spriteType = "GFX_topbar_research_speed"
+			position = { x=458 y=16 }
 		}
 		instantTextboxType = {
 			name = "researchtime_label"
-			position = { x = 160 y = 62 }
+			position = { x = 458 y = 16 }
 			font = "hoi_20b"
 			borderSize = {x = 0 y = 0}
 			text = ""
-			maxWidth = 218
+			maxWidth = 29
 			maxHeight = 30
-			format = center
+			format = left
 		}
 		
 		containerWindowType = {
@@ -25000,6 +25292,7 @@ guiTypes = {
 		}
 
 	}	
+
 	containerWindowType = {
 		name = "techtree_tank_techs_folder_item"
 		position = { x=-66 y=-7 }
@@ -28905,109 +29198,4 @@ guiTypes = {
 		position = { x=0 y=0 }
 		size = { width=1 height=1 }
 	}	
-containerWindowType = {
-		name = "techtree_chinaair_folder_item"
-		position = { x=-66 y=-7 }
-		size = { width = 203 height = 84 }
-		clipping = no
-
-		background = {
-			name = "Background"
-			quadTextureSprite ="GFX_technology_unavailable_item_bg"
-		}
-		
-		gridboxtype = {
-			name = "special_project_specialization_list"
-		}
-
-		iconType = {
-			name = "Icon"
-			position = { x=101 y=50 }
-			spriteType = "GFX_technology_medium"
-			centerposition = yes
-			alwaystransparent = yes
-		}
-
-		instantTextBoxType = {
-			name = "Name"
-			position = { x = 6 y = 0 }
-			font = "hoi_20bs"
-			text = "Happy-Go-Lucky-Tank"
-			maxWidth = 190
-			maxHeight = 20
-			fixedsize = yes
-			format = left
-		}
-
-		iconType = {
-			name = "bonus_icon"
-			position = { x=-78 y=-22 }
-			spriteType = "GFX_tech_bonus"
-			orientation = UPPER_RIGHT
-		}
-		instantTextBoxType = {
-			name = "bonus"
-			position = { x = -80 y = -18 }
-			font = "hoi_16mbs"
-			maxWidth = 77
-			maxHeight = 20
-			format = right
-			orientation = UPPER_RIGHT
-		}
-
-		iconType = {
-			name = "can_assign_design_team_icon"
-			position = { x=4 y=-23 }
-			spriteType = "GFX_design_team_icon_tech"
-			orientation = LOWER_LEFT
-			alwaystransparent = yes
-		}
-	}
-
-containerWindowType = {
-		name = "techtree_chinaair_folder_small_item"
-		position = { x=0 y=0 }
-		size = { width = 72 height = 72 }
-		clipping = no
-
-		background = {
-			name = "Background"
-			quadTextureSprite ="GFX_technology_unavailable_item_bg"
-		}
-		
-		gridboxtype = {
-			name = "special_project_specialization_list"
-		}
-
-		iconType = {
-			name = "Icon"
-			position = { x=36 y=36 }
-			spriteType = "GFX_technology_medium"
-			centerposition = yes
-			allwaystransparent = yes
-		}
-		iconType = {
-			name = "bonus_icon"
-			position = { x=-78 y=-22 }
-			spriteType = "GFX_tech_bonus"
-			orientation = UPPER_RIGHT
-		}
-		instantTextBoxType = {
-			name = "bonus"
-			position = { x = -80 y = -18 }
-			font = "hoi_16mbs"
-			maxWidth = 77
-			maxHeight = 20
-			format = right
-			orientation = UPPER_RIGHT
-		}
-		
-		iconType = {
-			name = "can_assign_design_team_icon"
-			position = { x=1 y=-23 }
-			spriteType = "GFX_design_team_icon_tech"
-			orientation = LOWER_LEFT
-		}
-
-	}
 }

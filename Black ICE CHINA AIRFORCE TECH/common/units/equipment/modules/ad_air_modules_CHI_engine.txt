@@ -1,0 +1,52 @@
+equipment_modules = {
+
+	#西斯帕罗-苏扎12Xbrs发动机
+	ad_chi_engine_12Xbrs = {
+		category = ad_chi_engine_12Xbrs
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.39
+			maximum_speed = 412
+			supply_consumption = 0.096
+			thrust = 52
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#布里斯托水星IX发动机
+	ad_chi_engine_mercury_IX = {
+		category = ad_chi_engine_mercury_IX
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.62324
+			maximum_speed = 435
+			supply_consumption = 0.0825
+			thrust = 52
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+}

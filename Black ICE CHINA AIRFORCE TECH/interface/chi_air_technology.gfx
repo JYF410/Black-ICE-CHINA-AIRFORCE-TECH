@@ -59,29 +59,38 @@ spriteTypes = {
 	#菲亚特C.R.32轻型战斗机
 	spriteType = {
 		name = "GFX_ad_chi_cr_32_fighter_equipment_medium"
-		textureFile = "gfx/interface/technologies/air/ITA/ITA_fighter_cr32.dds"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_CR32.dds"
 	}
 	spriteType = {
 		name = "GFX_ad_chi_cr_32_fighter_equipment"
-		textureFile = "gfx/interface/technologies/air/ITA/ITA_fighter_cr32.dds"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_CR32.dds"
+	}
+	#沃特O2U-1D近距支援机
+	spriteType = {
+		name = "GFX_ad_chi_o2u1d_cas_equipment_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_O2U_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ad_chi_o2u1d_cas_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_O2U_1.dds"
 	}
 	#德瓦蒂纳D.510C截击机
 	spriteType = {
 		name = "GFX_ad_chi_tech_D510C_medium"
-		textureFile = "gfx/interface/technologies/air/FRA/FRA_fighter_d500.dds"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_DC510C.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_D510C_equipment"
-		textureFile = "gfx/interface/technologies/air/FRA/FRA_fighter_d500.dds"
+		name = "GFX_ad_chi_D510C_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_DC510C.dds"
 	}
 	#角斗士 MKI
 	spriteType = {
-		name = "GFX_ad_chi_tech_gladiator_medium"
-		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
+		name = "GFX_ad_chi_tech_gladiatorr_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_gladiator_MKI.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_tech_gladiator"
-		textureFile = "gfx/interface/technologies/USA_early_fighter.dds"
+		name = "GFX_ad_chi_gladiator_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_gladiator_MKI.dds"
 	}
 	#霍克-3
 	spriteType = {

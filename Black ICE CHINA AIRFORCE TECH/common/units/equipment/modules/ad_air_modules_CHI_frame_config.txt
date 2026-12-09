@@ -1,8 +1,8 @@
 #机身框架配置模块
 equipment_modules = {
 	#菲亚特C.R.32轻型战斗机机身
-	ad_frame_config_CR32_fighter_equipment_1 = {
-		category = ad_frame_config_CR32_fighter_equipment_1
+	ad_chi_frame_config_CR32_fighter_equipment = {
+		category = ad_chi_frame_config_CR32_fighter_equipment
 		gui_category = ad_frame_config
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
@@ -15,9 +15,9 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
-	#德瓦蒂纳D.510C截击机机身
-	ad_frame_config_D510C_fighter_equipment_1 = {
-		category = ad_frame_config_D510C_fighter_equipment_1
+	#沃特O2U-1D近距支援机机身
+	ad_chi_frame_config_vought_o2u_export_equipment = {
+		category = ad_chi_frame_config_vought_o2u_export_equipment
 		gui_category = ad_frame_config
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
@@ -27,6 +27,35 @@ equipment_modules = {
 		multiply_stats = {
 			air_attack = 0.097
 			maximum_speed = 0.034
+		}
+		xp_cost = 0
+	}
+	#德瓦蒂纳D.510C截击机机身
+	ad_chi_frame_config_D510C_fighter_equipment = {
+		category = ad_chi_frame_config_D510C_fighter_equipment
+		gui_category = ad_frame_config
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			build_cost_ic = 5.16
+			maximum_speed = -9.11
+		}
+		multiply_stats = {
+			air_attack = 0.097
+			maximum_speed = 0.034
+		}
+		xp_cost = 0
+	}
+    #角斗士Mk.I截击机机身
+    ad_chi_frame_config_gladiator_fighter_equipment = {
+		category = ad_chi_frame_config_gladiator_fighter_equipment
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			air_attack = -1.082692
+			maximum_speed = -6.75
+		}
+		multiply_stats = {
+			air_attack = 0.142774
+			maximum_speed = -0.042465
 		}
 		xp_cost = 0
 	}

@@ -1,15 +1,29 @@
-#飞机武器科技图标
+#科技树配件图标
 spriteTypes = {
+	#12Xbrs发动机
 	spriteType = {
-		name = "GFX_ad_tech_chi_engine_12Xbrs_1x_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs_1x.png"
+		name = "GFX_ad_tech_chi_engine_12Xbrs_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs.png"
 	}
+	#20mm西斯帕诺HS.404机炮×1
 	spriteType = {
 		name = "GFX_ad_tech_chi_cannon_hispano_1_1x_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
 	}
+	#MAC31机枪×2
 	spriteType = {
 		name = "GFX_ad_tech_chi_mg_MAC31_2x_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
 	}
+	#布里斯托水星IX发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_mercury_IX_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	#7.7mm布朗宁机枪
+	spriteType = {
+		name = "GFX_ad_tech_chi_mg_browning_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+	}
+
 }

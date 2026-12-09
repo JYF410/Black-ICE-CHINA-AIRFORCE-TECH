@@ -1,10 +1,18 @@
 # 中系飞机科技树 / Chinese Aircraft Tech Tree
-# 解锁不再由 on_startup 自动授予：玩家需在「+」请求页提交申请并满足条件，
-# 由 common/scripted_guis/CHI_air_request.txt 授予 CHI_air。
-# 这里只留一条日志方便确认模组已加载。
+# 与坦克 mod 不同：飞机科技树没有「+」请求面板，开局直接对 CHI / PRC 授予 CHI_air，
+# 让 chinaair_folder 直接显示（见 common/technology_tags/zz_CHI_air_technology.txt 的 available）。
 on_actions = {
 	on_startup = {
 		effect = {
+			# 科技坐标/费用/依赖数组生成（照坦克 mod 的写法：on_startup -> load_oob -> history/units 里的 instant_effect）
+			# 缺少这一段时 tech_x/tech_y 全为空，黑冰科技界面里的箭头、天数、气泡会错位或消失
+			if = {
+				limit = { NOT = { has_global_flag = CHI_air_arrays_done } }
+				set_global_flag = CHI_air_arrays_done
+				CHI = {
+					load_oob = ad_research_array_CHI
+				}
+			}
 			every_country = {
 				limit = {
 					OR = {
@@ -13,7 +21,11 @@ on_actions = {
 					}
 				}
 				set_country_flag = CHI_air
-				set_country_flag = CHI_armor
+				# 注意：这里绝不能写 set_country_flag = CHI_armor！
+				# CHI_armor 由坦克 mod 的「+」七选一面板在玩家点旗后授予；
+				# 飞机 mod 一旦提前置位 CHI_armor，坦克面板会因“已解锁”而隐藏。
+				# 照坦克 mod：旗子变化后立刻刷新科技树布局，避免“要存档读档才出现”
+				mark_technology_tree_layout_dirty = yes
 				log = "CHI_AIR_TREE v0.9.5: China air tree loaded for [THIS.GetTag]"
 			}
 			# 一次性提示：装甲科技页首次打开可能缺图标/连线，需存档读档一次

@@ -1,0 +1,34 @@
+# 中系飞机科技树 / Chinese Aircraft Tech Tree
+# 供其它模组、事件、AI 复用的触发器（AUTO-GENERATED）
+scripted_triggers = {
+	# 这个国家是否算"中系"（含内战分裂政权，用 original_tag）
+	CHI_is_chinese_country = {
+		OR = {
+			original_tag = CHI
+			original_tag = PRC
+		}
+	}
+
+	# 这个国家是否拥有中国空军科技页
+	CHI_has_chinese_air_tree = {
+		OR = {
+			has_country_flag = CHI_air
+			CHI_is_chinese_country = yes
+		}
+	}
+
+	# 天数(dx/dy)位置：用「有无解锁装备」区分大小格，与黑冰自己的判定一致。
+	# 箭头(add_to_queue)无法用变量覆盖，只能靠 PIXEL_ORIGIN_X/Y 整体平移。
+	CHI_air_time_estimate = {
+		if = {
+			limit = { check_variable = { global.tech_unlocks@var:v^num > 0 } }
+			set_temp_variable = { dx = { value = global.tech_x@var:v  add = -170 } }
+			set_temp_variable = { dy = { value = global.tech_y@var:v  add = 4 } }
+		}
+		else = {
+			set_temp_variable = { dx = { value = global.tech_x@var:v  add = -40 } }
+			set_temp_variable = { dy = { value = global.tech_y@var:v  add = 4 } }
+		}
+	}
+
+}
