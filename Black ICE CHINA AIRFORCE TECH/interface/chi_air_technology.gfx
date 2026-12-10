@@ -67,12 +67,12 @@ spriteTypes = {
 	}
 	#沃特O2U-1D近距支援机
 	spriteType = {
-		name = "GFX_ad_chi_o2u1d_cas_equipment_medium"
-		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_O2U_1.dds"
+		name = "GFX_ad_chi_vought_o2u_export_equipment_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_O2U_1.dds"
 	}
 	spriteType = {
-		name = "GFX_ad_chi_o2u1d_cas_equipment"
-		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_O2U_1.dds"
+		name = "GFX_ad_chi_vought_o2u_export_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_O2U_1.dds"
 	}
 	#德瓦蒂纳D.510C截击机
 	spriteType = {

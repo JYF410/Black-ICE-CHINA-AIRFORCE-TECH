@@ -17,9 +17,9 @@
 
  tech_chi_aircraft_desc:0 "1928年11月，南京国民政府军政部航空署成立，下设航空第一队、第二队，拥有飞机24架和上海航空工厂一所，标志着中国空军开始走向统一和正规化建设。此后，国民政府不断扩编空军，1929年和1930年持续扩大规模，1931年又改建为军政部航空学校。到全面抗战前夕的1937年，国民政府的航空部队正式独立于陆军总司令部，成为独立军种。\n\n在抗日战争期间，中国空军在中美混合联队的协助下，装备了大量的美国战斗机和轰炸机。中国空军在战争中发挥了重要作用，尤其是在防御日本空袭和支援地面部队方面。尽管面临装备落后和训练不足的挑战，中国空军仍然展现出顽强的战斗力，为中国的抗战胜利做出了贡献。"
 
- ad_vought_o2u_equipment_1:0 "沃特O2U-1D(V-65C)近距支援机"
- ad_vought_o2u_equipment_1_short:0 "沃特O2U-1D近距支援机"
- ad_vought_o2u_equipment_1_desc:0 "美国钱斯·沃特公司出品，原本是为海军设计的侦察机，编号“O2U-1”，出口到民国政府的型号为V62C，后续版本更改为V92C，在1938年前与日军对抗中损失殆尽。"
+ ad_chi_vought_o2u_export_equipment:0 "沃特O2U-1D(V-65C)近距支援机"
+ ad_chi_vought_o2u_export_equipment_short:0 "沃特O2U-1D近距支援机"
+ ad_chi_vought_o2u_export_equipment_desc:0 "美国钱斯·沃特公司出品，原本是为海军设计的侦察机，编号“O2U-1”，出口到民国政府的型号为V62C，后续版本更改为V92C，在1938年前与日军对抗中损失殆尽。"
  ad_chi_frame_config_vought_o2u_export_equipment:0 "沃特O2U-1D(V-65C)近距支援机机身构型"
 
  ad_chi_cr_32_fighter_equipment:0 "菲亚特C.R.32轻型战斗机"

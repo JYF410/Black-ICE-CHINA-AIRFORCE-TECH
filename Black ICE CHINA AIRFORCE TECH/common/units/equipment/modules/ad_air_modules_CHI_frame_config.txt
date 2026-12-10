@@ -21,12 +21,13 @@ equipment_modules = {
 		gui_category = ad_frame_config
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
-			build_cost_ic = 5.16
-			maximum_speed = -9.11
+			air_attack = 4.756066
+			maximum_speed = -18.9
 		}
 		multiply_stats = {
-			air_attack = 0.097
-			maximum_speed = 0.034
+			air_attack = -0.014898
+			air_ground_attack = -0.206434
+			maximum_speed = -0.135048
 		}
 		xp_cost = 0
 	}
