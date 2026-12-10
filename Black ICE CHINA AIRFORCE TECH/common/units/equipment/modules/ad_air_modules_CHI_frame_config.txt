@@ -60,4 +60,20 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+	#霍克III多用途战斗机机身
+	ad_chi_frame_config_hawk3_mr_equipment = {
+		category = ad_chi_frame_config_hawk3_mr_equipment
+		gui_category = ad_frame_config
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			air_attack = 6.382219
+			maximum_speed = -3.07
+		}
+		multiply_stats = {
+			air_attack = -0.014898
+			air_ground_attack = -0.206434
+			maximum_speed = 0.031736
+		}
+		xp_cost = 0
+	}
 }

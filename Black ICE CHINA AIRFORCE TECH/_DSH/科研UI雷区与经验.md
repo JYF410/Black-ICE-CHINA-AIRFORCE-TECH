@@ -261,6 +261,76 @@ Token ad_chi_tech_xxx is a dynamic token, this can cause OOS ...
 ```
 BIAD 自己会刷几千条，忽略即可，和界面问题无关。
 
+### R16 装备设计器的模块图标是 `GFX_EMI_<module>`，不是 `GFX_<module>`
+
+设计器（装备设计器 / 飞机设计器）里每个**模块**（机身、引擎、机枪、炸弹……）的图标精灵名固定为：
+
+```
+GFX_EMI_<module_id>
+```
+
+只写 `GFX_<module_id>` **不会**被模块卡使用，结果就是模块图标空白/问号。
+现成写法见 `interface/ad_chi_frame_config_icons.gfx`：
+
+```text
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
+		legacy_lazy_load = no
+	}
+}
+```
+
+注意区分两套：
+
+| 用途 | 精灵名 | 谁引用 |
+|---|---|---|
+| **模块图标**（设计器里的插槽卡片） | `GFX_EMI_<module>` | 模块 id（引擎自动找） |
+| **机体图**（设计器蓝图卡 / 部队列表） | `GFX_<airframe>` | 机体的 `picture = <airframe>` 字段 |
+| **科技树图标** | `GFX_<tech>_medium` | 科技 id |
+
+三者互相独立，少任意一个都是"某处空白"，但不会报错、只会在 UI 上露馅。
+
+### R17 本地化的三个硬性坑
+
+新增装备/模块/科技时，**不写本地化不会报错**，只会在 UI 里直接显示原始 id
+（例如设计器里出现 `ad_chi_frame_config_hawk3_mr_equipment`）。必须写：
+
+```yaml
+ <airframe>:0 "<装备名>"
+ <airframe>_short:0 "<短名>"
+ <airframe>_desc:0 "<简介>"
+ <frame_config>:0 "<机身构型名>"
+ <tech>:0 "<科技名>"
+ <tech>_desc:0 "<科技简介>"
+```
+
+三个坑（2026-12-10 霍克III 实测踩过）：
+
+1. **简介里的英文双引号 `"` 会截断字符串**
+   `...的"献机祝寿"运动...` 一行出现 4 个 `"`，key 直接解析失败，简介变空。
+   → 内层引号一律用中文全角 `“”`。
+2. **同一文件不能重复定义同一个 key**（重复 key 报 duplicate，后定义的生效）。
+3. **本地化文件必须 UTF-8 带 BOM + LF**（与 `.gui` 的「无 BOM」相反，别顺手删 BOM）。
+
+自检（两项都必须无输出）：
+
+```powershell
+$f="$m\localisation\simp_chinese\chi_air_l_simp_chinese.yml"
+$i=0
+Get-Content $f -Encoding UTF8 | ForEach-Object {
+  $i++
+  if($_ -match '^\s*[A-Za-z0-9_.]+:\d*\s*"'){
+    $q=($_ -split '"').Count - 1
+    if($q -ne 2){ "quote-bad line ${i} (quotes=$q): $($_.Substring(0,[Math]::Min(60,$_.Length)))" }
+  }
+}
+Get-Content $f -Encoding UTF8 | ForEach-Object { if($_ -match '^\s*([A-Za-z0-9_.]+):\d*\s*"'){ $Matches[1] } } | Group-Object | Where-Object Count -gt 1 | ForEach-Object { "duplicate key: $($_.Name) x$($_.Count)" }
+```
+
+完整的「新增一架飞机要做哪些文件」清单见 `_DSH/新增飞机ID清单.md`（10 项）。
+
 ---
 
 ## 2. 常见报错对照
@@ -274,6 +344,9 @@ BIAD 自己会刷几千条，忽略即可，和界面问题无关。
 | 界面闪一下 / 打不开但**日志干净** | 文件夹可用性中途翻转 | 见 R1 |
 | 页面只剩数字和箭头 | 覆盖了别的模组的文件夹注册 | 见 R7 |
 | `Invalid trigger` / `Unknown trigger-type` | 作用域不对（如 `has_ideology` 写进国家） | 见 R13 |
+| 设计器里模块图标空白/问号，**日志干净** | 缺 `GFX_EMI_<module>` 精灵 | 见 R16 |
+| UI 里显示 `ad_chi_xxx` 这种原始 id | 缺本地化 | 见 R17 |
+| 某条科技简介空白、或加载时 YAML 相关报错 | 简介里有英文双引号截断了字符串 | 见 R17 |
 
 ---
 

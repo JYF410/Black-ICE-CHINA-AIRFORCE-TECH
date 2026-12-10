@@ -10,4 +10,9 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_engine_mercury_IX"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
 	}
+	#莱特旋风R-1820-F53
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_Cyclone_R_1820_F53"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
 }

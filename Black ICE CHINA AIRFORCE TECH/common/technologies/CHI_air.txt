@@ -24,11 +24,16 @@ technologies = {
 	@IT_4 = 4
 	@IT_5 = 5
 	@IT_6 = 6
-	@MR_1 = 12
-	@MR_2 = 13
-	@MR_3 = 14
-	@MR_4 = 15
-	@MR_5 = 16
+	@MR_1 = 7
+	@MR_2 = 8
+	@MR_3 = 9
+	@MR_4 = 10
+	@MR_5 = 11
+	@MR_6 = 12
+	@MR_7 = 13
+	@MR_8 = 14
+	@MR_9 = 15
+	@MR_10 = 16
 	@F_1 = 17
 	@F_2 = 18
 	@F_3 = 19
@@ -197,32 +202,39 @@ technologies = {
 	####################################################################
 	##  多用途战斗机
 	####################################################################
-	#霍克-3
+	#霍克III
 	ad_chi_tech_hawk3 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_curtiss_hawk3_mr_equipment_1
+			ad_chi_hawk3_mr_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_curtiss_hawk3_mr_equipment_1
+			ad_chi_frame_config_hawk3_mr_equipment #霍克III 多用途战斗机机身
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_p47d
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_R1820_F53
+			research_cost_coeff = 1
+		}
 		research_cost = 1.05
-		start_year = 1935
+		start_year = 1936
 		folder = {
 			name = chinaair_folder
-			position = { x = 11 y = @1936 }
+			position = { x = @MR_6 y = @1936 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
+			set_temp_variable = { steal_category = token:light_fighter }
 			set_temp_variable = { tech = token:ad_chi_tech_hawk3 }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
@@ -259,7 +271,7 @@ technologies = {
 		start_year = 1943
 		folder = {
 			name = chinaair_folder
-			position = { x = 11 y = @1943 }
+			position = { x = @MR_6 y = @1943 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -297,7 +309,7 @@ technologies = {
 		start_year = 1946
 		folder = {
 			name = chinaair_folder
-			position = { x = 11 y = @1946 }
+			position = { x = @MR_6 y = @1946 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -1087,7 +1099,7 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
-    #角斗士发动机
+    #布里斯托水星IX发动机
     ad_tech_chi_engine_mercury_IX = {
 		enable_equipment_modules = {
 			ad_chi_engine_mercury_IX
@@ -1111,8 +1123,30 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
-    #霍克3发动机
-
+    #莱特旋风R-1820-F53
+	ad_tech_chi_engine_R1820_F53 = {
+		enable_equipment_modules = {
+			ad_chi_engine_Cyclone_R_1820_F53
+		}
+		research_cost = 1.09
+		start_year = 1936
+		folder = {
+			name = chinaair_folder
+			position = { x = @MR_4 y = @1936 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_R1820_F53 }
+			on_air_tech_research_complete = yes
+		}
+	}
 	####################################################################
 	##  航空枪炮
 	####################################################################

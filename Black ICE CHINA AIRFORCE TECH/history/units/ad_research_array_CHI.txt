@@ -17,133 +17,133 @@ instant_effect = {
 	set_variable = { global.tech_date@ad_chi_tech_gladiator = 1937 }
 	set_variable = { global.tech_small@ad_chi_tech_gladiator = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_gladiator } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_gladiator } }
-	set_variable = { global.tech_x@ad_chi_tech_hawk3 = 1167 }
+	set_variable = { global.tech_x@ad_chi_tech_hawk3 = 1097 }
 	set_variable = { global.tech_y@ad_chi_tech_hawk3 = 445 }
 	set_variable = { global.tech_cost@ad_chi_tech_hawk3 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_hawk3 = 1935 }
 	set_variable = { global.tech_small@ad_chi_tech_hawk3 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_hawk3 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_hawk3 } }
-	set_variable = { global.tech_x@ad_chi_tech_p47d = 1167 }
+	set_variable = { global.tech_x@ad_chi_tech_p47d = 1097 }
 	set_variable = { global.tech_y@ad_chi_tech_p47d = 1425 }
 	set_variable = { global.tech_cost@ad_chi_tech_p47d = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_p47d = 1943 }
 	set_variable = { global.tech_small@ad_chi_tech_p47d = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_p47d } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_p47d } }
-	set_variable = { global.tech_x@ad_chi_tech_CXP1001 = 1167 }
+	set_variable = { global.tech_x@ad_chi_tech_CXP1001 = 1097 }
 	set_variable = { global.tech_y@ad_chi_tech_CXP1001 = 1845 }
 	set_variable = { global.tech_cost@ad_chi_tech_CXP1001 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_CXP1001 = 1946 }
 	set_variable = { global.tech_small@ad_chi_tech_CXP1001 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_CXP1001 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_CXP1001 } }
-	set_variable = { global.tech_x@ad_chi_tech_hawk75m = 1517 }
+	set_variable = { global.tech_x@ad_chi_tech_hawk75m = 1657 }
 	set_variable = { global.tech_y@ad_chi_tech_hawk75m = 585 }
 	set_variable = { global.tech_cost@ad_chi_tech_hawk75m = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_hawk75m = 1937 }
 	set_variable = { global.tech_small@ad_chi_tech_hawk75m = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_hawk75m } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_hawk75m } }
-	set_variable = { global.tech_x@ad_chi_tech_p40b = 1517 }
+	set_variable = { global.tech_x@ad_chi_tech_p40b = 1657 }
 	set_variable = { global.tech_y@ad_chi_tech_p40b = 1145 }
 	set_variable = { global.tech_cost@ad_chi_tech_p40b = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_p40b = 1941 }
 	set_variable = { global.tech_small@ad_chi_tech_p40b = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_p40b } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_p40b } }
-	set_variable = { global.tech_x@ad_chi_tech_p40e = 1517 }
+	set_variable = { global.tech_x@ad_chi_tech_p40e = 1657 }
 	set_variable = { global.tech_y@ad_chi_tech_p40e = 1285 }
 	set_variable = { global.tech_cost@ad_chi_tech_p40e = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_p40e = 1942 }
 	set_variable = { global.tech_small@ad_chi_tech_p40e = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_p40e } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_p40e } }
-	set_variable = { global.tech_x@ad_chi_tech_p51d = 1517 }
+	set_variable = { global.tech_x@ad_chi_tech_p51d = 1657 }
 	set_variable = { global.tech_y@ad_chi_tech_p51d = 1565 }
 	set_variable = { global.tech_cost@ad_chi_tech_p51d = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_p51d = 1944 }
 	set_variable = { global.tech_small@ad_chi_tech_p51d = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_p51d } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_p51d } }
-	set_variable = { global.tech_x@ad_chi_tech_a5m = 1797 }
+	set_variable = { global.tech_x@ad_chi_tech_a5m = 2217 }
 	set_variable = { global.tech_y@ad_chi_tech_a5m = 585 }
 	set_variable = { global.tech_cost@ad_chi_tech_a5m = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_a5m = 1937 }
 	set_variable = { global.tech_small@ad_chi_tech_a5m = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_a5m } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_a5m } }
-	set_variable = { global.tech_x@ad_chi_tech_a6m2 = 1797 }
+	set_variable = { global.tech_x@ad_chi_tech_a6m2 = 2217 }
 	set_variable = { global.tech_y@ad_chi_tech_a6m2 = 1145 }
 	set_variable = { global.tech_cost@ad_chi_tech_a6m2 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_a6m2 = 1941 }
 	set_variable = { global.tech_small@ad_chi_tech_a6m2 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_a6m2 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_a6m2 } }
-	set_variable = { global.tech_x@ad_chi_tech_a6m3 = 1797 }
+	set_variable = { global.tech_x@ad_chi_tech_a6m3 = 2217 }
 	set_variable = { global.tech_y@ad_chi_tech_a6m3 = 1705 }
 	set_variable = { global.tech_cost@ad_chi_tech_a6m3 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_a6m3 = 1945 }
 	set_variable = { global.tech_small@ad_chi_tech_a6m3 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_a6m3 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_a6m3 } }
-	set_variable = { global.tech_x@ad_chi_tech_hs123 = 2217 }
+	set_variable = { global.tech_x@ad_chi_tech_hs123 = 2777 }
 	set_variable = { global.tech_y@ad_chi_tech_hs123 = 305 }
 	set_variable = { global.tech_cost@ad_chi_tech_hs123 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_hs123 = 1935 }
 	set_variable = { global.tech_small@ad_chi_tech_hs123 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_hs123 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_hs123 } }
-	set_variable = { global.tech_x@ad_chi_tech_v11 = 2217 }
+	set_variable = { global.tech_x@ad_chi_tech_v11 = 2777 }
 	set_variable = { global.tech_y@ad_chi_tech_v11 = 585 }
 	set_variable = { global.tech_cost@ad_chi_tech_v11 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_v11 = 1937 }
 	set_variable = { global.tech_small@ad_chi_tech_v11 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_v11 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_v11 } }
-	set_variable = { global.tech_x@ad_chi_tech_v12d = 2217 }
+	set_variable = { global.tech_x@ad_chi_tech_v12d = 2777 }
 	set_variable = { global.tech_y@ad_chi_tech_v12d = 725 }
 	set_variable = { global.tech_cost@ad_chi_tech_v12d = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_v12d = 1938 }
 	set_variable = { global.tech_small@ad_chi_tech_v12d = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_v12d } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_v12d } }
-	set_variable = { global.tech_x@ad_chi_tech_martin139 = 2567 }
+	set_variable = { global.tech_x@ad_chi_tech_martin139 = 3337 }
 	set_variable = { global.tech_y@ad_chi_tech_martin139 = 445 }
 	set_variable = { global.tech_cost@ad_chi_tech_martin139 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_martin139 = 1936 }
 	set_variable = { global.tech_small@ad_chi_tech_martin139 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_martin139 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_martin139 } }
-	set_variable = { global.tech_x@ad_chi_tech_b25c = 2567 }
+	set_variable = { global.tech_x@ad_chi_tech_b25c = 3337 }
 	set_variable = { global.tech_y@ad_chi_tech_b25c = 1285 }
 	set_variable = { global.tech_cost@ad_chi_tech_b25c = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_b25c = 1942 }
 	set_variable = { global.tech_small@ad_chi_tech_b25c = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_b25c } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_b25c } }
-	set_variable = { global.tech_x@ad_chi_tech_he111a = 2847 }
+	set_variable = { global.tech_x@ad_chi_tech_he111a = 3617 }
 	set_variable = { global.tech_y@ad_chi_tech_he111a = 445 }
 	set_variable = { global.tech_cost@ad_chi_tech_he111a = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_he111a = 1936 }
 	set_variable = { global.tech_small@ad_chi_tech_he111a = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_he111a } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_he111a } }
-	set_variable = { global.tech_x@ad_chi_tech_g4m2 = 2847 }
+	set_variable = { global.tech_x@ad_chi_tech_g4m2 = 3617 }
 	set_variable = { global.tech_y@ad_chi_tech_g4m2 = 1705 }
 	set_variable = { global.tech_cost@ad_chi_tech_g4m2 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_g4m2 = 1945 }
 	set_variable = { global.tech_small@ad_chi_tech_g4m2 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_g4m2 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_g4m2 } }
-	set_variable = { global.tech_x@ad_chi_tech_b24j = 3127 }
+	set_variable = { global.tech_x@ad_chi_tech_b24j = 3897 }
 	set_variable = { global.tech_y@ad_chi_tech_b24j = 1565 }
 	set_variable = { global.tech_cost@ad_chi_tech_b24j = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_b24j = 1944 }
 	set_variable = { global.tech_small@ad_chi_tech_b24j = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_b24j } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_b24j } }
-	set_variable = { global.tech_x@ad_chi_tech_pby5 = 3827 }
+	set_variable = { global.tech_x@ad_chi_tech_pby5 = 4107 }
 	set_variable = { global.tech_y@ad_chi_tech_pby5 = 1285 }
 	set_variable = { global.tech_cost@ad_chi_tech_pby5 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_pby5 = 1942 }
 	set_variable = { global.tech_small@ad_chi_tech_pby5 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_pby5 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_pby5 } }
-	set_variable = { global.tech_x@ad_chi_tech_ki15 = 3967 }
+	set_variable = { global.tech_x@ad_chi_tech_ki15 = 4247 }
 	set_variable = { global.tech_y@ad_chi_tech_ki15 = 585 }
 	set_variable = { global.tech_cost@ad_chi_tech_ki15 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_ki15 = 1937 }
 	set_variable = { global.tech_small@ad_chi_tech_ki15 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_ki15 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_ki15 } }
-	set_variable = { global.tech_x@ad_chi_tech_f5 = 3967 }
+	set_variable = { global.tech_x@ad_chi_tech_f5 = 4247 }
 	set_variable = { global.tech_y@ad_chi_tech_f5 = 1425 }
 	set_variable = { global.tech_cost@ad_chi_tech_f5 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_f5 = 1943 }
 	set_variable = { global.tech_small@ad_chi_tech_f5 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_f5 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_f5 } }
-	set_variable = { global.tech_x@ad_chi_tech_c46 = 4107 }
+	set_variable = { global.tech_x@ad_chi_tech_c46 = 4387 }
 	set_variable = { global.tech_y@ad_chi_tech_c46 = 1285 }
 	set_variable = { global.tech_cost@ad_chi_tech_c46 = 105 }
 	set_variable = { global.tech_date@ad_chi_tech_c46 = 1942 }

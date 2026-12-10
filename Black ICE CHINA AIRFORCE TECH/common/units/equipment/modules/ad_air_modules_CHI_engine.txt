@@ -48,5 +48,29 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
+	#莱特旋风R-1820-F53
+	ad_chi_engine_Cyclone_R_1820_F53 = {
+		category = ad_chi_engine_Cyclone_R_1820_F53
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.60795
+			maximum_speed = 410
+			supply_consumption = 0.11
+			thrust = 60
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
 
 }
