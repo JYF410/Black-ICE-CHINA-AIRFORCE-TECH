@@ -1,4 +1,4 @@
-# 中系飞机科技树 — AI 工作规范
+# Black ICE CHINA AIRFORCE TECH — AI 工作规范
 
 ## GUI（interface/countrytechtreeview.gui）维护铁律
 
@@ -13,11 +13,11 @@
 
 3. **不要搬**：`chi_year_col` / `chi_year1..12`（旧版坦克年份列，已被 `china_tank_year_l/r_*` 取代）。
 
-4. **每次校验**：`trm_armour_chi_folder` 与坦克逐字一致、括号配平、坦克格 64 个、空军格 27 个、`chinaair_folder` 存在、无 `chi_year_col`、UTF-8 无 BOM / LF。
+4. **每次校验**：`trm_armour_chi_folder` 与坦克逐字一致、括号配平、坦克格 64 个、空军格 28 个（25 架飞机 + 起始科技 `tech_chi_aircraft` + 3 个配件科技）、`chinaair_folder` 存在、无 `chi_year_col`、UTF-8 无 BOM / LF。
 
 ## 发布
 
-- **工作区 `中系飞机科技树` = 最终源**；改完由用户手动覆盖到 `3846728804`。
+- **工作区 `Black ICE CHINA AIRFORCE TECH` = 最终源**；改完由用户手动覆盖到 `3846728804`。
 - 坦克 mod（`3463196432`）只含黑冰 + AD + 坦克，永远不含空军内容。
 
 详细规范见 `_DSH/GUI维护规范.md`。

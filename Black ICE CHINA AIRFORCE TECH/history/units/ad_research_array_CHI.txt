@@ -191,4 +191,22 @@ instant_effect = {
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_f5 = token:ad_chi_tech_ki15 } } } add_to_array = { global.tech_dependents@ad_chi_tech_f5 = token:ad_chi_tech_ki15 } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_ki15 = token:ad_chi_tech_f5 } } } add_to_array = { global.tech_dependents@ad_chi_tech_ki15 = token:ad_chi_tech_f5 } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_tech_chi_cannon_hispano_1_1x = token:ad_tech_chi_mg_MAC31_2x } } } add_to_array = { global.tech_dependents@ad_tech_chi_cannon_hispano_1_1x = token:ad_tech_chi_mg_MAC31_2x } }
+	set_variable = { global.tech_x@ad_tech_chi_engine_mercury_IX = 397 }
+	set_variable = { global.tech_y@ad_tech_chi_engine_mercury_IX = 585 }
+	set_variable = { global.tech_cost@ad_tech_chi_engine_mercury_IX = 109 }
+	set_variable = { global.tech_date@ad_tech_chi_engine_mercury_IX = 1937 }
+	set_variable = { global.tech_small@ad_tech_chi_engine_mercury_IX = 1 }
+	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_engine_mercury_IX } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_engine_mercury_IX } }
+	set_variable = { global.tech_x@ad_tech_chi_engine_R1820_F53 = 1377 }
+	set_variable = { global.tech_y@ad_tech_chi_engine_R1820_F53 = 445 }
+	set_variable = { global.tech_cost@ad_tech_chi_engine_R1820_F53 = 109 }
+	set_variable = { global.tech_date@ad_tech_chi_engine_R1820_F53 = 1936 }
+	set_variable = { global.tech_small@ad_tech_chi_engine_R1820_F53 = 1 }
+	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_engine_R1820_F53 } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_engine_R1820_F53 } }
+	set_variable = { global.tech_x@ad_tech_chi_mg_browning = 677 }
+	set_variable = { global.tech_y@ad_tech_chi_mg_browning = 585 }
+	set_variable = { global.tech_cost@ad_tech_chi_mg_browning = 27 }
+	set_variable = { global.tech_date@ad_tech_chi_mg_browning = 1937 }
+	set_variable = { global.tech_small@ad_tech_chi_mg_browning = 1 }
+	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_mg_browning } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_mg_browning } }
 }

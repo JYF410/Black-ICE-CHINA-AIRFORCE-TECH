@@ -49,7 +49,7 @@ D:\Steam\steamapps\workshop\content\394360\3463196432\interface\countrytechtreev
 
 ## 三、工作区与发布
 
-- **工作区 `中系飞机科技树` = 最终源**。改完由用户手动覆盖到 `3846728804`。
+- **工作区 `Black ICE CHINA AIRFORCE TECH` = 最终源**。改完由用户手动覆盖到 `3846728804`。
 - 坦克 mod（`3463196432` / 工作区 `中系坦克科技树`）永远不含空军内容，保持独立。
 
 ## 四、为什么这么做（背景）

@@ -245,14 +245,15 @@ any_character = {
 }
 ```
 
-### R14 压缩包解压不会删除旧文件
+### R14 覆盖/发布后旧文件残留
 
-游戏加载的是工坊副本（`3844078670`），我们通过 zip 覆盖更新。
-**删掉的文件不会因为解压而消失**，旧版本留下的覆盖文件会继续生效，导致"明明改了却没效果"。
+游戏加载的是工坊副本（`3846728804`，见 `descriptor.mod` 的 `remote_file_id`）。
+现在手改工作区文件后，靠启动器重新发布或手动覆盖目录来同步；**删掉的文件不会自动从副本消失**，
+旧版本留下的文件会继续生效，导致"明明改了却没效果"。
 
 **规则**：
-- 退役的覆盖文件不要"删除"，改成写一个空的 `scripted_gui = { }` 占位文件（`emit_legacy_stubs()` 就是干这个的）；
-- 每次更新后确认副本 `build_info.txt` 的版本与时间戳。
+- 删掉某个文件后，确认工坊副本里对应的旧文件也一并清掉（不要只删工作区）；
+- 发布后核对副本里 `descriptor.mod` 的 `version` 与时间戳。
 
 ### R15 动态 token 警告是噪音
 
@@ -270,17 +271,26 @@ GFX_EMI_<module_id>
 ```
 
 只写 `GFX_<module_id>` **不会**被模块卡使用，结果就是模块图标空白/问号。
-现成写法见 `interface/ad_chi_frame_config_icons.gfx`：
+按类别分两个 gfx 文件注册：
+
+| 类别 | 文件 |
+|---|---|
+| 机身配置（frame_config） | `interface/ad_chi_air_technology.gfx` |
+| 引擎 / 机炮 / 机枪 | `interface/ad_chi_equipment_icons.gfx` |
+
+现成写法（机身配置，`ad_chi_air_technology.gfx`）：
 
 ```text
 spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
-		legacy_lazy_load = no
 	}
 }
 ```
+
+> `ad_chi_equipment_icons.gfx` 里每类配件**成对注册**：`GFX_<配件科技>_medium`（科技树图标）
+> + `GFX_EMI_<module>`（设计器图标），指向同一张 png。
 
 注意区分两套：
 

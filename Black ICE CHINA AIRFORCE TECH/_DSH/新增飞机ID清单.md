@@ -14,16 +14,23 @@
 | 3 | `<frame_config>` 机身配置 id | `common/units/equipment/modules/ad_air_modules_CHI_frame_config.txt` | 设计器里的「机身」模块 |
 | 4 | `<engine>` 引擎模块 id | `ad_air_modules_CHI_engine.txt` 或复用 BIAD | 引擎槽必需，否则造不出来 |
 | 5 | `<weapon>` 武器模块 id | `ad_air_modules_CHI_weapons.txt` 或复用 BIAD | 武器槽 |
-| 6 | `GFX_<tech>_medium` | `interface/chi_air_technology.gfx` + 对应 dds | 科技树图标 |
+| 6 | `GFX_<tech>_medium` | `interface/ad_chi_air_technology.gfx` + 对应 dds | 科技树图标 |
 | 7 | `<tech>_tree` gridbox | `interface/countrytechtreeview.gui`（`chinaair_folder` 容器内） | 缺了报 `Found no grid box` |
 | 8 | 研究数组条目 | `history/units/ad_research_array_CHI.txt` | 6 行，见下 |
-| 9 | **`GFX_EMI_<module>`** | `interface/ad_chi_frame_config_icons.gfx`（或新建 gfx） | **机身模块在设计器里的图标**；漏了机身槽显示空白/问号 |
+| 9 | **`GFX_EMI_<module>`** | `interface/ad_chi_air_technology.gfx`（机身配置）/ `interface/ad_chi_equipment_icons.gfx`（引擎、武器） | **模块在设计器里的图标**；漏了对应插槽显示空白/问号 |
 | 10 | **本地化三件套 + 模块名** | `localisation/simp_chinese/chi_air_l_simp_chinese.yml` | 漏了设计器里直接显示原始 id |
 
 ### 第 9 项：机身 / 模块设计器图标（`GFX_EMI_`）
 
 设计器里每个**模块**的图标精灵名固定为 `GFX_EMI_<module_id>`（EMI = Equipment Module Icon），
-不是 `GFX_<id>`。现成写法见 `interface/ad_chi_frame_config_icons.gfx`：
+不是 `GFX_<id>`。按类别分两个 gfx 文件放：
+
+| 类别 | 文件 | 精灵名 |
+|---|---|---|
+| **机身配置**（frame_config） | `interface/ad_chi_air_technology.gfx` | `GFX_EMI_ad_chi_frame_config_<x>` |
+| **引擎 / 机炮 / 机枪** | `interface/ad_chi_equipment_icons.gfx` | `GFX_EMI_ad_chi_engine_<x>` / `GFX_EMI_ad_chi_mg_<x>` 等 |
+
+现成写法（机身配置，`ad_chi_air_technology.gfx`）：
 
 ```text
 spriteTypes = {
@@ -31,15 +38,17 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
-		legacy_lazy_load = no
 	}
 }
 ```
 
+> `ad_chi_equipment_icons.gfx` 里每类配件通常**成对注册**：`GFX_<配件科技>_medium`（科技树图标）
+> 和 `GFX_EMI_<module>`（设计器图标），指向同一张 png。
+
 - 现成可复用的图：`gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/`
   下的 `ad_frame_config_LF.png`（轻型战斗机）、`_CAS.png`（近距支援）、`_IT.png`（截击）、`_MR.png`（多用途）
 - **机体本体的图**（设计器蓝图卡 / 部队列表）走机体 `picture = <airframe>` →
-  需要 `GFX_<airframe>`，注册在 `interface/chi_air_technology.gfx`；
+  需要 `GFX_<airframe>`，注册在 `interface/ad_chi_air_technology.gfx`；
   想用专属立绘就放自己的 dds，例如 `gfx/interface/technologies/air/CHI/CHI_mr_hawk3_1.dds`。
 
 ### 第 10 项：本地化（三件套 + 模块名 + 科技名）
@@ -140,11 +149,11 @@ ad_chi_tech_wip_xxx = {
 ③ ad_air_modules_CHI_frame_config.txt  ad_chi_frame_config_hawk3_mr_equipment
 ④ 引擎模块（可复用）                    ad_engine_usa_r1690_1x
 ⑤ 武器模块（可复用）                    ad_mg_m1919_1x / ad_mg_m2_1x
-⑥ chi_air_technology.gfx               GFX_ad_chi_tech_hawk3_medium
+⑥ ad_chi_air_technology.gfx           GFX_ad_chi_tech_hawk3_medium
                                        + GFX_ad_chi_hawk3_mr_equipment（机体图，机体 picture 引用它）
 ⑦ countrytechtreeview.gui              ad_chi_tech_hawk3_tree
 ⑧ ad_research_array_CHI.txt            6 行数组条目（用上面公式算坐标）
-⑨ ad_chi_frame_config_icons.gfx        GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment
+⑨ ad_chi_air_technology.gfx            GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment（机身配置 EMI）
 ⑩ chi_air_l_simp_chinese.yml           机体 名称/短名/简介 + 机身模块名 + 科技名/简介
 ```
 

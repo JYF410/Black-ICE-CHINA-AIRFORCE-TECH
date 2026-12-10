@@ -46,68 +46,104 @@ spriteTypes = {
 	}
 
 
-	### 科技树图标+装备栏图标（图标图片相对储存位置：gfx\interface\technologies\air\CHI）
-	#中华民国空军初始图标（科技树图标）
+	### 科技树图标+装备栏图标+机身框架图标（图标图片相对储存位置：gfx\interface\technologies\air\CHI）
+	##中华民国空军#############################################################################################
+	#科技树图标
 	spriteType = {
 		name = "GFX_tech_chi_aircraft_medium"
 		textureFile = "gfx/interface/technologies/ROCAF_roundel.tga"
 	}
-	#中华民国空军初始图标（装备栏图标）
+	#装备栏图标
 	spriteType = {
 		name = "GFX_tech_chi_aircraft"
 		textureFile = "gfx/interface/technologies/ROCAF_roundel.tga"
 	}
-	#菲亚特C.R.32轻型战斗机（科技树图标）
+	##菲亚特C.R.32轻型战斗机###################################################################################
+	#科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_cr_32_fighter_equipment_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_CR32.dds"
 	}
-	#菲亚特C.R.32轻型战斗机（装备栏图标）
+	#装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_cr_32_fighter_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_CR32.dds"
 	}
-	#沃特O2U-1D近距支援机（科技树图标）
+	#机身框架图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_CR32_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_LF.png"
+		legacy_lazy_load = no
+	}
+	##沃特O2U-1D近距支援机########################################################################################
+	#科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_vought_o2u_export_equipment_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_O2U_1.dds"
 	}
-	#沃特O2U-1D近距支援机（装备栏图标）
+	#装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_vought_o2u_export_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_O2U_1.dds"
 	}
-	#德瓦蒂纳D.510C截击机（科技树图标）
+	#沃机身框架图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_vought_o2u_export_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_CAS.png"
+		legacy_lazy_load = no
+	}
+	##德瓦蒂纳D.510C截击机########################################################################################
+	#科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_D510C_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_DC510C.dds"
 	}
-	#德瓦蒂纳D.510C截击机（装备栏图标）
+	#装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_D510C_fighter_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_DC510C.dds"
 	}
-	#角斗士MKI（科技树图标）
+	#机身框架图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_gladiatorr_medium"
+		name = "GFX_EMI_ad_chi_frame_config_D510C_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
+		legacy_lazy_load = no
+	}
+	##角斗士MKI#####################################################################################################
+	#科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_gladiator_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_gladiator_MKI.dds"
 	}
-	#角斗士MKI（装备栏图标）
+	#装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_gladiator_fighter_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_gladiator_MKI.dds"
 	}
-	#霍克III（科技树图标）
+	#机身框架图标
+    spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_gladiator_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
+		legacy_lazy_load = no
+	}
+	##霍克III########################################################################################################
+	#科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk3_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_mr_hawk3_1.dds"
 	}
-	#霍克III（装备栏图标）
+	#装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_hawk3_mr_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_mr_hawk3_1.dds"
 	}
-	#WIP########################################################################################################
+	#机身框架图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
+		legacy_lazy_load = no
+	}
+	#WIP##############################################################################################################
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk75m_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p36_hawk.dds"
