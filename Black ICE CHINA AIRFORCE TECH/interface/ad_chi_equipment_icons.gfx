@@ -50,7 +50,7 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_mg_browning_77_2x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/ad_mg81_2x.png"
 	}
-	#莱特旋风R-1820-F53
+	#莱特旋风R-1820-F53发动机
 	spriteType = {
 		name = "GFX_ad_tech_chi_engine_R1820_F53_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
@@ -58,6 +58,15 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_ad_chi_engine_Cyclone_R_1820_F53"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	#艾里逊V-1710-33发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_v1710_33_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1710_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_v1710_33"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1710_1x.png"
 	}
 	#7.62mm布朗宁机枪
 	spriteType = {
@@ -70,6 +79,23 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_mg_browning_762_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/ad_mg81_2x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_mg_browning_762_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/USA/mg/ad_mg_m1919_4x.png"
+	}
+	#12.7mm布朗宁机枪
+	spriteType = {
+		name = "GFX_ad_tech_chi_mg_browning_127_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_mg_browning_127_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/ad_mg81z_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_mg_browning_127_2x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/ad_mg81_2x.png"
 	}
 	##航空炸弹#####################################################################################################
@@ -99,5 +125,14 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_ad_chi_bomb_100lb_1x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/baybombs/USA/ad_baybomb_anm30_1x.png"
+	}
+	#500磅航空炸弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_bomb_500lb_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_500lb_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
 	}
 }

@@ -484,4 +484,103 @@ equipments = {
 		module_count_limit = { module = ad_rocket_ffar5_4x count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
+	#霍克H-81A-2多用途战斗机（P-40C 中国型）
+	ad_chi_h81a2_mr_equipment = {
+		year = 1940
+		archetype = mr_fighter_equipment #多用途战斗机
+		priority = 8042
+		picture = ad_chi_h81a2_mr_equipment
+		air_range = 885.462555
+		maximum_speed = 0
+		air_agility = 60.297507
+		air_attack = 0
+		air_defence = 24.5
+		air_superiority = 2.81
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 10.1
+		surface_detection = 14.851485
+		sub_detection = 2.475248
+		reliability = 0.565208
+		fuel_consumption = 0.092241
+		supply_consumption = 0.01
+		weight = 61
+		build_cost_ic = 5.203665
+		manpower = 21
+		resources = {
+			air_production = 6
+			aluminium = 2
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机头武器：12.7mm M2 勃朗宁 ×2
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：7.62mm M1919 ×4
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_762_4x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：500 磅 AN-M64A1 炸弹 ×1
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：艾利逊 V-1710
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_v1710_33
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_h81a2_mr_equipment #H-81A-2 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_762_1x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_762_2x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_762_4x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
 }

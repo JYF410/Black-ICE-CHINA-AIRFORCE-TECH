@@ -13783,7 +13783,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#莱特旋风R-1820-F53
+			#莱特旋风R-1820-F53发动机
 			gridboxtype = {
 				name = "ad_tech_chi_engine_R1820_F53_tree"
 				position = { x = 190 y = 172 }
@@ -13793,6 +13793,13 @@ guiTypes = {
 			#7.62mm布朗宁机枪
 			gridboxtype = {
 				name = "ad_tech_chi_mg_browning_762_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#12.7mm布朗宁机枪
+			gridboxtype = {
+				name = "ad_tech_chi_mg_browning_127_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -13807,6 +13814,27 @@ guiTypes = {
 			#100磅航空炸弹
 			gridboxtype = {
 				name = "ad_tech_chi_bomb_100lb_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#500磅航空炸弹
+			gridboxtype = {
+				name = "ad_tech_chi_bomb_500lb_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#霍克H-81A-2多用途战斗机
+			gridboxtype = {
+				name = "ad_chi_tech_h81a2_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#艾里逊V-1710-33发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_v1710_33_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"

@@ -143,6 +143,23 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
 		legacy_lazy_load = no
 	}
+	#霍克H-81A-2多用途战斗机
+	#科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_h81a2_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_H_81A_2.dds"
+	}
+	#装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_h81a2_mr_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_H_81A_2.dds"
+	}
+	#机身框架图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_h81a2_mr_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
+		legacy_lazy_load = no
+	}
 	#WIP##############################################################################################################
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk75m_medium"

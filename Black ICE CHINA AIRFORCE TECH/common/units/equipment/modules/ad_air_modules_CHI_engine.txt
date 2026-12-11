@@ -48,13 +48,13 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#莱特旋风R-1820-F53
+	#莱特旋风R-1820-F53发动机
 	ad_chi_engine_Cyclone_R_1820_F53 = {
 		category = ad_chi_engine_Cyclone_R_1820_F53
 		gui_category = ad_engine_radial
 		sfx = sfx_ui_sd_module_engine
 		add_stats = {
-			build_cost_ic = 2.60795
+			build_cost_ic = 2.6
 			maximum_speed = 410
 			supply_consumption = 0.11
 			thrust = 60
@@ -65,6 +65,30 @@ equipment_modules = {
 			build_cost_ic = 0.065
 			fuel_consumption = 0.03
 			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#艾里逊V-1710-33发动机
+	ad_chi_engine_v1710_33 = {
+		category = ad_chi_engine_v1710_33
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.9
+			maximum_speed = 580
+			reliability = -0.01
+			supply_consumption = 0.16
+			thrust = 90
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.021
+			build_cost_ic = 0.065
+			fuel_consumption = 0.02
 		}
 		build_cost_resources = {
 			engine_production = 2
