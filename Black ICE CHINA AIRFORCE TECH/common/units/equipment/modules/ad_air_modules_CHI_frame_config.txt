@@ -21,7 +21,7 @@ equipment_modules = {
 		gui_category = ad_frame_config
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
-			air_attack = 4.756066
+			air_attack = 4.55
 			maximum_speed = -18.9
 		}
 		multiply_stats = {
@@ -37,7 +37,7 @@ equipment_modules = {
 		gui_category = ad_frame_config
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
-			build_cost_ic = 5.16
+			air_attack = 5.16
 			maximum_speed = -9.11
 		}
 		multiply_stats = {
@@ -51,7 +51,7 @@ equipment_modules = {
 		category = ad_chi_frame_config_gladiator_fighter_equipment
 		sfx = sfx_ui_sd_module_engine
 		add_stats = {
-			air_attack = -1.082692
+			air_attack = 5.27
 			maximum_speed = -6.75
 		}
 		multiply_stats = {
@@ -66,7 +66,7 @@ equipment_modules = {
 		gui_category = ad_frame_config
 		sfx = sfx_ui_sd_module_engine
 		add_stats = {
-			air_attack = 6.382219
+			air_attack = 6.38
 			maximum_speed = -3.07
 		}
 		multiply_stats = {

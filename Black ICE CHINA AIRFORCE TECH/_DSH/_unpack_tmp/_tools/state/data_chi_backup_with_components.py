@@ -476,7 +476,7 @@ ORDNANCE = [
          desc_zh="500 公斤重型炸弹，用于攻击港口与铁路枢纽。"),
     dict(key="anm30", x=20, year=1942, mfr="north_american_air",
          en="AN-M30 100 lb Bomb", zh="AN-M30 100 磅炸弹",
-         modules=["ad_bomb_anm30_1x", "ad_bomb_anm30_2x", "ad_bomb_anm30_4x",
+         modules=["ad_chi_bomb_100lb_1x", "ad_bomb_anm30_2x", "ad_bomb_anm30_4x",
                   "ad_baybomb_anm30_1x", "ad_baybomb_anm30_2x", "ad_baybomb_anm30_4x"], prev="fab500",
          desc_en="American 100 lb general-purpose bombs for lend-lease aircraft.",
          desc_zh="美制 100 磅通用炸弹，供租借法案机型使用。"),

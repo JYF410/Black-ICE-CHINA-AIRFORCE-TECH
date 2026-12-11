@@ -8,8 +8,8 @@
   slot ad_airforce_wing_weapon: ['ad_mg_m1919_1x']
      [ad_mg_m1919_1x] ad_mg_m1919_1x(.30 cal M1919 Browning Machine Gun)
   slot ad_airforce_motorkanone: (inherit)
-  slot ad_airforce_hardpoints: ['ad_bomb_anm30_1x', 'ad_bomb_anm30_2x', 'ad_droptank_150l', 'ad_droptank_300l', 'ad_droptank_900l', 'ad_droptank_900l_2x']
-     [ad_bomb_anm30_1x] ad_bomb_anm30_1x(AN-M30A1 100 lb GP Bomb)
+  slot ad_airforce_hardpoints: ['ad_chi_bomb_100lb_1x', 'ad_bomb_anm30_2x', 'ad_droptank_150l', 'ad_droptank_300l', 'ad_droptank_900l', 'ad_droptank_900l_2x']
+     [ad_chi_bomb_100lb_1x] ad_chi_bomb_100lb_1x(AN-M30A1 100 lb GP Bomb)
      [ad_bomb_anm30_2x] ad_bomb_anm30_2x(AN-M30A1 100 lb GP Bomb ×2)
      [ad_droptank_150l] ad_droptank_150l(150 L Drop Tank)
      [ad_droptank_300l] ad_droptank_300l(300 L Drop Tank)
@@ -179,8 +179,8 @@
      [ad_mg_m2_1x] ad_mg_m2_1x(.50 cal M2 Browning Machine Gun)
      [ad_mg_m2_2x] ad_mg_m2_2x(.50 cal M2 Browning Machine Gun ×2)
   slot ad_airforce_motorkanone: (inherit)
-  slot ad_airforce_hardpoints: ['ad_bomb_anm30_1x', 'ad_bomb_anm30_2x', 'ad_bomb_anm57_1x', 'ad_rocket_hvar_2x', 'ad_bomb_anm30_4x', 'ad_bomb_anm57_2x', 'ad_bomb_anm64_1x', 'ad_rocket_hvar_4x', 'ad_torpedo_mk24_1x', 'ad_rocket_hvar_6x', 'ad_bomb_anm57_4x', 'ad_bomb_anm64_2x', 'ad_bomb_anm65_1x', 'ad_droptank_150l', 'ad_droptank_300l', 'ad_droptank_900l', 'ad_droptank_900l_2x']
-     [ad_bomb_anm30_1x] ad_bomb_anm30_1x(AN-M30A1 100 lb GP Bomb)
+  slot ad_airforce_hardpoints: ['ad_chi_bomb_100lb_1x', 'ad_bomb_anm30_2x', 'ad_bomb_anm57_1x', 'ad_rocket_hvar_2x', 'ad_bomb_anm30_4x', 'ad_bomb_anm57_2x', 'ad_bomb_anm64_1x', 'ad_rocket_hvar_4x', 'ad_torpedo_mk24_1x', 'ad_rocket_hvar_6x', 'ad_bomb_anm57_4x', 'ad_bomb_anm64_2x', 'ad_bomb_anm65_1x', 'ad_droptank_150l', 'ad_droptank_300l', 'ad_droptank_900l', 'ad_droptank_900l_2x']
+     [ad_chi_bomb_100lb_1x] ad_chi_bomb_100lb_1x(AN-M30A1 100 lb GP Bomb)
      [ad_bomb_anm30_2x] ad_bomb_anm30_2x(AN-M30A1 100 lb GP Bomb ×2)
      [ad_bomb_anm57_1x] ad_bomb_anm57_1x(AN-M57A1 250 lb GP Bomb)
      [ad_rocket_hvar_2x] ad_rocket_hvar_2x(5-inch HVAR Rocket ×2)

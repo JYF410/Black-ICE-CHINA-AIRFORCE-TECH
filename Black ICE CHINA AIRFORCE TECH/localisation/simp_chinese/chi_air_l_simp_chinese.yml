@@ -1,9 +1,9 @@
 ﻿l_simp_chinese:
+ CHI_air_col_airgun:0 "航空枪炮"
+ CHI_air_col_bomb:0 "航空炸弹"
  CHI_air_col_lit_ftr:0 "截击机"
  CHI_air_col_mr_ftr:0 "多用途战斗机"
  CHI_air_col_ftr:0 "战斗机"
-
- CHI_air_col_hvy_ftr:0 "重型战斗机"
  CHI_air_col_cv_ftr:0 "舰载战斗机"
  CHI_air_col_cas:0 "近距支援机"
  CHI_air_col_l_bomber:0 "轻型轰炸机"
@@ -14,6 +14,32 @@
  CHI_air_col_trpt:0 "运输机"
  tech_chi_aircraft:0 "中华民国空军"
 
+ ad_tech_chi_mg_MAC31_2x:0 "7.5mm赖贝尔MAC31机枪"
+ ad_tech_chi_mg_MAC31_2x_desc:0 "可安装于德瓦蒂纳D.510C"
+ ad_chi_mg_MAC31_2x:0 "7.5mm赖贝尔MAC31机枪×2"
+ ad_tech_chi_cannon_hispano_1_1x:0 "20mm西斯帕诺HS.404机炮"
+ ad_tech_chi_cannon_hispano_1_1x_desc:0 "可安装于德瓦蒂纳D.510C"
+ ad_chi_cannon_hispano_1_1x:0 "20mm西斯帕诺HS.404机炮×1"
+
+ ad_tech_chi_mg_browning_77:0 "7.7mm勃朗宁机枪"
+ ad_tech_chi_mg_browning_77_desc:0 "可安装于菲亚特C.R.32、角斗士Mk.I"
+ ad_chi_mg_browning_77_1x:0 "7.7mm勃朗宁机枪×1"
+ ad_chi_mg_browning_77_2x:0 "7.7mm勃朗宁机枪×2"
+
+ ad_tech_chi_mg_browning_762:0 "7.62mm勃朗宁机枪"
+ ad_tech_chi_mg_browning_762_desc:0 "可安装于沃特O2U-1D、霍克III"
+ ad_chi_mg_browning_762_1x:0 "7.62mm勃朗宁机枪×1"
+ ad_chi_mg_browning_762_2x:0 "7.62mm勃朗宁机枪×2"
+
+ ad_tech_chi_bomb_50lb:0 "50磅航空炸弹"
+ ad_tech_chi_bomb_50lb_desc:0 "50磅航空炸弹"
+ ad_chi_bomb_50lb_1x:0 "50磅航空炸弹x1"
+ ad_chi_bomb_50lb_2x:0 "50磅航空炸弹x2"
+ ad_chi_bomb_50lb_4x:0 "50磅航空炸弹x4"
+ ad_tech_chi_bomb_100lb:0 "100磅航空炸弹"
+ ad_tech_chi_bomb_100lb_desc:0 "100磅航空炸弹"
+ ad_chi_bomb_100lb_1x:0 "100磅航空炸弹x1"
+
  tech_chi_aircraft_desc:0 "1928年11月，南京国民政府军政部航空署成立，下设航空第一队、第二队，拥有飞机24架和上海航空工厂一所，标志着中国空军开始走向统一和正规化建设。此后，国民政府不断扩编空军，1929年和1930年持续扩大规模，1931年又改建为军政部航空学校。到全面抗战前夕的1937年，国民政府的航空部队正式独立于陆军总司令部，成为独立军种。\n\n在抗日战争期间，中国空军在中美混合联队的协助下，装备了大量的美国战斗机和轰炸机。中国空军在战争中发挥了重要作用，尤其是在防御日本空袭和支援地面部队方面。尽管面临装备落后和训练不足的挑战，中国空军仍然展现出顽强的战斗力，为中国的抗战胜利做出了贡献。"
 
  ad_chi_cr_32_fighter_equipment:0 "菲亚特C.R.32轻型战斗机"
@@ -23,7 +49,7 @@
 
  ad_chi_vought_o2u_export_equipment:0 "沃特O2U-1D(V-65C)近距支援机"
  ad_chi_vought_o2u_export_equipment_short:0 "沃特O2U-1D近距支援机"
- ad_chi_vought_o2u_export_equipment_desc:0 "中国于1929年购买了42个出口型O2U-1（沃特V-65C），交付至1933年。同年，中国国民政府订购了21架出口型O3U（沃特V-92C），于1933至1934年间交付，总计63架。它们很快投入战斗，既用于侦察和轰炸，也提供近距离支援。O2U-1 参与了中原大战，并在1月28日事件中现场，对日军进行扫射。O3U在平行关战役中担任主力飞机，近距离支援中国地面部队，随后又对上海的日军阵地进行轰炸和扫射。"
+ ad_chi_vought_o2u_export_equipment_desc:0 "中国于1929年购买了42个出口型O2U-1（沃特V-65C），交付至1933年。同年，中国国民政府订购了21架出口型O3U（沃特V-92C），于1933至1934年间交付，总计63架。它们很快投入战斗，既用于侦察和轰炸，也提供近距离支援。O2U-1 参与了中原大战，并在1月28日事件中现场，对日军进行扫射。"
  ad_chi_frame_config_vought_o2u_export_equipment:0 "沃特O2U-1D(V-65C)近距支援机机身构型"
 
  ad_chi_tech_D510C:0 "德瓦蒂纳D.510C截击机"
@@ -31,12 +57,6 @@
  ad_chi_D510C_fighter_equipment_short:0 "德瓦蒂纳D.510C截击机"
  ad_chi_D510C_fighter_equipment_desc:0 "D.510C驱逐机的合约于1937年8月3日与法国航空物质输出局签订（“C”代表出售给中国的型号），飞机由SNCASE制造，只是这批飞机的数量由34架减为24架。1937年11月2日，头2架D.510C驱逐机从法国运出，然而在法国政府下达禁令之前，只有5架加装了20毫米机炮的战机送到了中国手中。最后6架战机于1938年7月17日从法国运出，其中一架在河内组装后于7月22日由一名法国飞行员飞送到昆明。另外12架战机由铁路运送，其中的8架战机于月底时完成了组装。\n\n中国政府以到手的D.510C组建了一支法国航空志愿队，即中国空军第41中队。此后，41中队的法国飞行员逐渐暴露了军纪散漫、泄密、逃避等问题，最终让政府痛下决心将这些法国人全部解雇，41中队撤销编制。从此D.510C战斗机就开始由中国人自行驾驶。"
  ad_chi_frame_config_D510C_fighter_equipment:0 "德瓦蒂纳D.510C截击机机身构型"
- ad_chi_cannon_hispano_1_1x:0 "20mm西斯帕诺HS.404机炮×1"
- ad_tech_chi_cannon_hispano_1_1x:0 "20mm西斯帕诺HS.404机炮"
- ad_tech_chi_cannon_hispano_1_1x_desc:0 "20mm西斯帕诺HS.404机炮"
- ad_chi_mg_MAC31_2x:0 "7.5mm赖贝尔MAC31机枪×2"
- ad_tech_chi_mg_MAC31_2x:0 "7.5mm赖贝尔MAC31机枪"
- ad_tech_chi_mg_MAC31_2x_desc:0 "7.5mm赖贝尔MAC31机枪"
  ad_chi_engine_12Xbrs:0 "西斯帕罗-苏扎12Xbrs发动机"
  ad_tech_chi_engine_12Xbrs:0 "西斯帕罗-苏扎12Xbrs发动机"
  ad_tech_chi_engine_12Xbrs_desc:0 "Hispano-Suiza 12YCRS V-12发动机\n\n发动机类型：往复式，12缸，V型，燃油喷射，增压，液冷\n\n功率额定：641千瓦（860马力），转速2400转\n\n排量：36L（2,196立方英寸）\n\n缸径与行程：150mm（5.9in.）x170mm（6.7in）\n\n重量：459.9 kg（1,014 lb）"
@@ -46,10 +66,6 @@
  ad_chi_gladiator_fighter_equipment_short:0 "角斗士Mk.I截击机"
  ad_chi_gladiator_fighter_equipment_desc:0 "1937年10月，中国政府订购了36架角斗士Mk.I用于对日战争。1937年11月底至12月初，这些飞机在格洛斯特工作组的陪同下乘船抵达香港，在启德机场进行组装。在日本压力下，英国政府拒绝向中国提供组装这些飞机所需的技术支持。角斗士们先通过九龙—广州铁路运往广州，随后又通过帆船沿珠江上游运送。由于日军飞机的频繁骚扰，最终只组装出了3~4架角斗士。首批20架飞机的其余部分在多个地方组装，包括寿谷岭空军基地，或者用更诗意的名称称之为天和（星座），甚至还有一座墓地。\n\n接下来的几周里，角斗士们在最原始的条件下迅速组装起来。这些完成的飞机随后被分散到内部，以保持安全，直到飞行员接受飞行训练。首批20架飞机分配给第5战斗机大队的第17、第28和第29战斗中队。最后16架也发放给第28和第29战斗机中队，主要作为替代人员流失的手段。\n\n角斗士们的分散方式如下：\n\n第17战斗中队4架角斗士，16架I-15，驻扎在西安、汉口和信阳。\n\n第28战斗机中队16“角斗士”驻扎在军州、衡阳、长沙、坎科和南昌。\n\n第29战斗中队的16“角斗士”中队与第28战斗中队共用基地。\n\n到1938年8月底，大部分角斗士已因战斗损伤损失或无法使用，剩余的3架角斗士被用作训练机。"
  ad_chi_frame_config_gladiator_fighter_equipment:0 "角斗士Mk.I截击机机身构型"
- ad_tech_chi_mg_browning:0 "7.7mm勃朗宁机枪"
- ad_tech_chi_mg_browning_desc:0 "7.7mm勃朗宁机枪"
- ad_chi_mg_browning_1x:0 "7.7mm勃朗宁机枪×1"
- ad_chi_mg_browning_2x:0 "7.7mm勃朗宁机枪×2"
  ad_tech_chi_engine_mercury_IX:0 "布里斯托水星IX发动机"
  ad_tech_chi_engine_mercury_IX_desc:0 "布里斯托水星IX发动机"
  ad_chi_engine_mercury_IX:0 "布里斯托水星IX发动机"

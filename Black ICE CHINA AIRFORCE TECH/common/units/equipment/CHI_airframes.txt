@@ -45,7 +45,7 @@ equipments = {
 			ad_airforce_motorkanone = { #发动机轴与机头前射武器
 				required = yes
 				allowed_module_categories = {
-					ad_mg_ita_vickers77_2x #维克斯7.7mm机枪×2
+					ad_chi_mg_browning_77_2x
 				}
 			}
 			ad_airforce_hardpoints = { #挂架
@@ -117,7 +117,7 @@ equipments = {
 		fuel_consumption = 0.048
 		supply_consumption = 0.037
 		weight = 20
-		build_cost_ic = 12.53
+		build_cost_ic = 9.94
 		manpower = 17
 		resources = {
 			air_production = 4
@@ -129,7 +129,7 @@ equipments = {
 		ad_airforce_body_weapon = {
 			required = no
 			allowed_module_categories = {
-				ad_mg_m1919_1x #7.62mm勃朗宁M1919机枪×1
+				ad_chi_mg_browning_762_1x
 			}
 		}
 		ad_airforce_wing_weapon = {
@@ -145,7 +145,8 @@ equipments = {
 		ad_airforce_hardpoints = {
 			required = no
 			allowed_module_categories = {
-				ad_bomb_anm30_1x #AN-M30A1 100 lb 通用炸弹
+				ad_chi_bomb_50lb_1x
+				ad_chi_bomb_100lb_1x
 			}
 		}
 		ad_airforce_belt = inherit
@@ -175,8 +176,7 @@ equipments = {
 			}
 		}
 	}
-		module_count_limit = { module = ad_mg_ita_breda77_2x count < 2 }
-		module_count_limit = { module = ad_mg_ita_breda127_2x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_762_1x count < 2 }
 		module_count_limit = { module = ad_armor_plate count < 2 }
 		module_count_limit = { module = ad_autopilot count < 2 }
 		module_count_limit = { module = ad_bombsight count < 2 }
@@ -207,14 +207,14 @@ equipments = {
 		naval_strike_targetting = 9.16
 		surface_detection = 15.62
 		sub_detection = 2.57
-		reliability = 0.46 #可靠性
+		reliability = 0.48 #可靠性
 		fuel_consumption = 0.061
 		supply_consumption = 0.013
 		weight = 33
-		build_cost_ic = 10.39
+		build_cost_ic = 9.82
 		manpower = 18
 	    resources = {
-			air_production = 4
+			air_production = 3
 			aluminium = 2
 			rubber = 1
 		}
@@ -305,7 +305,7 @@ equipments = {
 		fuel_consumption = 0.064599
 		supply_consumption = 0.0155
 		weight = 35
-		build_cost_ic = 11.249481
+		build_cost_ic = 11.25
 		manpower = 18
 		resources = {
 			air_production = 5
@@ -316,15 +316,15 @@ equipments = {
 			ad_airforce_body_weapon = { #机身武器
 				required = yes
 				allowed_module_categories = {
-					ad_chi_mg_browning_1x #7.7mm布朗宁机枪×1
-					ad_chi_mg_browning_2x #7.7mm布朗宁机枪×2
+					ad_chi_mg_browning_77_1x #7.7mm布朗宁机枪×1
+					ad_chi_mg_browning_77_2x #7.7mm布朗宁机枪×2
 				}
 			}
 			ad_airforce_wing_weapon = { #机翼武器
 				required = no
 				allowed_module_categories = {
-					ad_chi_mg_browning_1x #7.7mm布朗宁机枪×1
-					ad_chi_mg_browning_2x #7.7mm布朗宁机枪×2
+					ad_chi_mg_browning_77_1x #7.7mm布朗宁机枪×1
+					ad_chi_mg_browning_77_2x #7.7mm布朗宁机枪×2
 				}
 			}
 			ad_airforce_motorkanone = { #发动机轴与机头前射武器
@@ -366,8 +366,8 @@ equipments = {
 				}
 			}
 		}
-		module_count_limit = { module = ad_chi_mg_browning_1x count < 3 }
-		module_count_limit = { module = ad_chi_mg_browning_2x count < 3 }
+		module_count_limit = { module = ad_chi_mg_browning_77_1x count < 3 }
+		module_count_limit = { module = ad_chi_mg_browning_77_2x count < 3 }
         module_count_limit = { module = ad_armor_plate count < 2 }
 		module_count_limit = { module = ad_autopilot count < 2 }
 		module_count_limit = { module = ad_bombsight count < 2 }
@@ -401,7 +401,7 @@ equipments = {
 		fuel_consumption = 0.069438
 		supply_consumption = 0.01
 		weight = 41
-		build_cost_ic = 13.178309
+		build_cost_ic = 12.17
 		manpower = 18
 		resources = {
 			air_production = 4
@@ -412,14 +412,15 @@ equipments = {
 			ad_airforce_body_weapon = { #机身武器
 				required = no
 				allowed_module_categories = {
-					ad_mg_m1919_1x #7.62mm M1919
-					ad_mg_m2_1x #12.7mm M2 勃朗宁
+					ad_chi_mg_browning_762_2x
 				}
 			}
 			ad_airforce_wing_weapon = { #机翼武器
 				required = no
 				allowed_module_categories = {
-					ad_mg_m1919_1x #7.62mm M1919
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_2x
+					ad_chi_bomb_50lb_4x
 				}
 			}
 			ad_airforce_motorkanone = { #发动机轴与机头前射武器
@@ -431,12 +432,8 @@ equipments = {
 			ad_airforce_hardpoints = { #挂架
 				required = no
 				allowed_module_categories = {
-					ad_bomb_anm30_1x #AN-M30A1 100 lb
-					ad_bomb_anm30_2x #AN-M30A1 100 lb ×2
-					ad_droptank_150l
-					ad_droptank_300l
-					ad_droptank_900l
-					ad_droptank_900l_2x
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_100lb_1x
 				}
 			}
 			ad_airforce_belt = inherit #弹链升级
@@ -466,8 +463,11 @@ equipments = {
 				}
 			}
 		}
-		module_count_limit = { module = ad_mg_m1919_1x count < 2 }
-		module_count_limit = { module = ad_mg_m2_1x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_762_2x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_50lb_1x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_50lb_2x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_50lb_4x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_100lb_1x count < 2 }
 		module_count_limit = { module = ad_armor_plate count < 2 }
 		module_count_limit = { module = ad_autopilot count < 2 }
 		module_count_limit = { module = ad_bombsight count < 2 }
