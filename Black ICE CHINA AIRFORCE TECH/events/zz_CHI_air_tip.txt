@@ -1,28 +1,22 @@
 # 中系飞机科技树 / Chinese Aircraft Tech Tree
-# 「飞机科技研究权已获得」解锁事件（AUTO-GENERATED）
-# 与坦克科技子模同款原因：黑冰科研界面会缓存布局，
-# 首次打开新科技页时科技之间的连线/箭头可能不显示，存档再读档一次即可。
+# 开局介绍事件：玩家点「确认」后才授予起始科技 tech_chi_aircraft。
+# 这样避免开局就莫名多出一堆科技，同时顺带说明黑冰科研界面的布局缓存问题。
+# 注意：AI 不走这个事件（AI 不会点按钮），在 on_actions 里直接授予。
 add_namespace = CHI_air_unlock
-
-country_event = {
-	id = CHI_air_unlock.1
-	title = CHI_air_unlock.1.t
-	desc = CHI_air_unlock.1.d
-	is_triggered_only = yes
-	option = {
-		name = CHI_air_unlock.1.a
-	}
-}
 
 # 带图片的版本：走 news_event 窗口（黑冰的普通事件窗口没有可用的图片控件）
 news_event = {
 	id = CHI_air_unlock.2
 	title = CHI_air_unlock.2.t
 	desc = CHI_air_unlock.2.d
-	picture = GFX_chi_armor_tip
+	picture = GFX_chi_air_intro
 	is_triggered_only = yes
 	fire_only_once = yes
 	option = {
 		name = CHI_air_unlock.2.a
+		# 确认后解锁起始科技（菲亚特C.R.32 / 沃特O2U-1D 随之可用）
+		set_technology = { tech_chi_aircraft = 1 }
+		set_country_flag = CHI_air_started
+		mark_technology_tree_layout_dirty = yes
 	}
 }

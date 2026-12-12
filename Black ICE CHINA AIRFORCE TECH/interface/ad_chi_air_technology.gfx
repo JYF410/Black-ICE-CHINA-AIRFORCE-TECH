@@ -1,332 +1,707 @@
+# 中系空军科技树 · 科技图标 / 机体立绘 / 机身构型图标
+# 图片本体在 gfx\interface\technologies\air\ 下（CHI 目录为本模组自绘，USA/GER/JAP/HOL 为借用）
 spriteTypes = {
 
-	### 中国空军科技树标签页按钮（2 帧：常态 / 选中）
+	### 一、科技树界面
+	# 科技树页签
 	spriteType = {
 		name = "GFX_chinaair_folder_tab"
 		textureFile = "gfx/interface/techtree/techtree_chiair_tab.dds"
 		noOfFrames = 2
 	}
-	### 小格条目背景（按文件夹命名）
+	# 小格底色·不可研究
 	spriteType = {
 		name = "GFX_technology_chinaair_folder_small_unavailable_item_bg"
 		textureFile = "gfx/interface/techtree/tech_trm_unavailable_item_bg.dds"
 	}
+	# 小格底色·可研究
 	spriteType = {
 		name = "GFX_technology_chinaair_folder_small_available_item_bg"
 		textureFile = "gfx/interface/techtree/tech_trm_available_item_bg.dds"
 	}
+	# 小格底色·已研究
 	spriteType = {
 		name = "GFX_technology_chinaair_folder_small_researched_item_bg"
 		textureFile = "gfx/interface/techtree/tech_trm_researched_item_bg.dds"
 	}
-	frameAnimatedSpriteType = {
-		name = "GFX_technology_chinaair_folder_small_currently_researching_item_bg"
-		texturefile = "gfx/interface/techtree/tech_trm_researching_anim_strip.dds"
-		noOfFrames = 9
-		loadType = "INGAME"
-		transparencecheck = yes
-		animation_rate_fps = 15
-		looping = yes
-		play_on_show = yes
-		pause_on_loop = 0.0
-	}
+	# 小格特殊工程底色·不可用
 	spriteType = {
 		name = "GFX_technology_chinaair_folder_special_project_small_unavailable_item_bg"
 		textureFile = "gfx/interface/techtree/technology_special_project_small_unavailable_item_bg.dds"
 	}
+	# 小格特殊工程底色·可用
 	spriteType = {
 		name = "GFX_technology_chinaair_folder_special_project_small_available_item_bg"
 		textureFile = "gfx/interface/techtree/technology_special_project_small_available_item_bg.dds"
 	}
 
-	### 事件配图
+	### 二、事件配图
+	# 旧版提示图（已停用，留档）
 	spriteType = {
 		name = "GFX_chi_armor_tip"
-		texturefile = "gfx/event_pictures/chi_armor_tip.dds"
+		textureFile = "gfx/event_pictures/chi_armor_tip.dds"
+	}
+	# 开局介绍事件插图（模组封面裁剪）
+	spriteType = {
+		name = "GFX_chi_air_intro"
+		textureFile = "gfx/event_pictures/chi_air_intro.png"
 	}
 
-
-	### 科技树图标+装备栏图标+机身框架图标（图标图片相对储存位置：gfx\interface\technologies\air\CHI）
-	##中华民国空军#############################################################################################
-	#科技树图标
+	### 三、起始科技（中华民国空军）
+	# 起始科技图标（空军徽章）
 	spriteType = {
 		name = "GFX_tech_chi_aircraft_medium"
 		textureFile = "gfx/interface/technologies/ROCAF_roundel.tga"
 	}
-	#装备栏图标
+	# 起始科技图标（备用）
 	spriteType = {
 		name = "GFX_tech_chi_aircraft"
 		textureFile = "gfx/interface/technologies/ROCAF_roundel.tga"
 	}
-	##菲亚特C.R.32轻型战斗机###################################################################################
-	#科技树图标
+
+	### 四、飞机：科技图标 / 解锁预览 / 机体立绘 / 机身构型
+
+	## 菲亚特C.R.32 ##############################################################################
+	# 解锁预览图标（起始科技卡片上显示）
 	spriteType = {
 		name = "GFX_ad_chi_cr_32_fighter_equipment_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_CR32.dds"
 	}
-	#装备栏图标
+	# 装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_cr_32_fighter_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_CR32.dds"
 	}
-	#机身框架图标
+	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_CR32_fighter_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_LF.png"
 		legacy_lazy_load = no
 	}
-	##沃特O2U-1D近距支援机########################################################################################
-	#科技树图标
+
+	## 沃特O2U-1D ################################################################################
+	# 解锁预览图标（起始科技卡片上显示）
 	spriteType = {
 		name = "GFX_ad_chi_vought_o2u_export_equipment_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_O2U_1.dds"
 	}
-	#装备栏图标
+	# 装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_vought_o2u_export_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_O2U_1.dds"
 	}
-	#沃机身框架图标
+	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_vought_o2u_export_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_CAS.png"
 		legacy_lazy_load = no
 	}
-	##德瓦蒂纳D.510C截击机########################################################################################
-	#科技树图标
+
+	## 德瓦蒂纳D.510C ############################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_D510C_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_DC510C.dds"
 	}
-	#装备栏图标
+	# 装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_D510C_fighter_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_DC510C.dds"
 	}
-	#机身框架图标
+	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_D510C_fighter_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
 		legacy_lazy_load = no
 	}
-	##角斗士MKI#####################################################################################################
-	#科技树图标
+
+	## 角斗士Mk.I ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_gladiator_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_gladiator_MKI.dds"
 	}
-	#装备栏图标
+	# 装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_gladiator_fighter_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_gladiator_MKI.dds"
 	}
-	#机身框架图标
-    spriteType = {
+	# 机身构型图标
+	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_gladiator_fighter_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_IT.png"
 		legacy_lazy_load = no
 	}
-	##霍克III########################################################################################################
-	#科技树图标
+
+	## 霍克III ######################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_hawk3_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_mr_hawk3_1.dds"
 	}
-	#装备栏图标
+	# 装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_hawk3_mr_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_mr_hawk3_1.dds"
 	}
-	#机身框架图标
+	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_hawk3_mr_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
 		legacy_lazy_load = no
 	}
-	#霍克H-81A-2多用途战斗机
-	#科技树图标
+
+	## 霍克H-81A-2 ##############################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_h81a2_medium"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_H_81A_2.dds"
 	}
-	#装备栏图标
+	# 装备栏图标
 	spriteType = {
 		name = "GFX_ad_chi_h81a2_mr_equipment"
 		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_H_81A_2.dds"
 	}
-	#机身框架图标
+	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_h81a2_mr_equipment"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
 		legacy_lazy_load = no
 	}
-	#WIP##############################################################################################################
-	spriteType = {
-		name = "GFX_ad_chi_tech_hawk75m_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p36_hawk.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_hawk75m"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p36_hawk.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_p40b_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p40_warhawk.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_p40b"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p40_warhawk.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_p40e_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p40e_warhawk.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_p40e"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p40e_warhawk.dds"
-	}
+
+	## 共和P-47D-23-RA ######################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_p47d_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p47_d_thunderbolt.dds"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_P47D_23_RA.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_p47d"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p47_d_thunderbolt.dds"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_P47D_23_RA.dds"
 	}
+	# 装备栏图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_p51d_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p51d_mustang.dds"
+		name = "GFX_ad_chi_p47d23ra_mr_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_P47D_23_RA.dds"
 	}
+	# 机身构型图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_p51d"
-		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p51d_mustang.dds"
+		name = "GFX_EMI_ad_chi_frame_config_p47d23ra_mr_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
+		legacy_lazy_load = no
 	}
+
+	## 格罗斯特CXP-1001 ########################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_CXP1001_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p80_shooting_star.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_CXP1001"
 		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p80_shooting_star.dds"
 	}
+	# 装备栏图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_a5m_medium"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a5m.dds"
+		name = "GFX_ad_chi_cxp1001_jet_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p80_shooting_star.dds"
 	}
+	# 机身构型图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_a5m"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a5m.dds"
+		name = "GFX_EMI_ad_chi_frame_config_cxp1001_jet_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MR.png"
+		legacy_lazy_load = no
 	}
+
+	## 霍克H-75M ##################################################################################
+	# 科技树图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_a6m2_medium"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m2.dds"
+		name = "GFX_ad_chi_tech_hawk75m_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_75q_hawk.dds"
 	}
+	# 科技树图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_a6m2"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m2.dds"
+		name = "GFX_ad_chi_tech_hawk75m"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_75q_hawk.dds"
 	}
+	# 装备栏图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_a6m3_medium"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m3.dds"
+		name = "GFX_ad_chi_hawk75m_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_75q_hawk.dds"
 	}
+	# 机身构型图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_a6m3"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m3.dds"
+		name = "GFX_EMI_ad_chi_frame_config_hawk75m_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
 	}
+
+	## 寇蒂斯CW-21 ################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_cw21_medium"
+		textureFile = "gfx/interface/technologies/air/HOL/HOL_fighter_cw21b.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_cw21_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/HOL/HOL_fighter_cw21b.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_cw21_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 伏尔提P-66 ##################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_p66_medium"
+		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p43_lancer.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_p66"
+		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p43_lancer.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_p66_vanguard_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/USA/USA_fighter_p43_lancer.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_p66_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 共和P-43 ####################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_p43_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_p43_lancer.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_p43"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_p43_lancer.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_p43_lancer_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_p43_lancer.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_p43_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 北美P-51D ##################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_p51d_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_p51_d_mustang.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_p51d"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_p51_d_mustang.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_p51d_mustang_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_fighter_p51_d_mustang.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_p51d_mustang_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 亨舍尔Hs123 ##############################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_hs123_medium"
 		textureFile = "gfx/interface/technologies/air/GER/ger_cas_hs123.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_hs123"
 		textureFile = "gfx/interface/technologies/air/GER/ger_cas_hs123.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_hs123_cas_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_hs123.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_hs123_cas_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 伏尔梯V-11 ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_v11_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_cas_a19.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_v11"
 		textureFile = "gfx/interface/technologies/air/USA/USA_cas_a19.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_v11_cas_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_gamma.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_v11_cas_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 伏尔梯V-12D ################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_v12d_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_cas_a31_vengeance.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_v12d"
 		textureFile = "gfx/interface/technologies/air/USA/USA_cas_a31_vengeance.dds"
 	}
+	# 装备栏图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_he111a_medium"
-		textureFile = "gfx/interface/technologies/air/GER/GER_med_bomber_he111_a.dds"
+		name = "GFX_ad_chi_v12d_cas_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cas_gamma.dds"
 	}
+	# 机身构型图标
 	spriteType = {
-		name = "GFX_ad_chi_tech_he111a"
-		textureFile = "gfx/interface/technologies/air/GER/GER_med_bomber_he111_a.dds"
+		name = "GFX_EMI_ad_chi_frame_config_v12d_cas_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
 	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_b25c_medium"
-		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b25c_mitchell.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_b25c"
-		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b25c_mitchell.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_g4m2_medium"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_medium_bomber_g4m2.dds"
-	}
-	spriteType = {
-		name = "GFX_ad_chi_tech_g4m2"
-		textureFile = "gfx/interface/technologies/air/JAP/JAP_medium_bomber_g4m2.dds"
-	}
+
+	## 马丁139WC ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_martin139_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b10.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_martin139"
 		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b10.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_martin139_light_bomber_equipment"
+		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b10.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_martin139_light_bomber_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 北美B-25C ##################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_b25c_medium"
+		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b25c_mitchell.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_b25c"
+		textureFile = "gfx/interface/technologies/air/USA/USA_medium_bomber_b25c_mitchell.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_b25c_light_bomber_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_medium_bomber_b25_mitchell.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_b25c_light_bomber_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 亨克尔He111A ############################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_he111a_medium"
+		textureFile = "gfx/interface/technologies/air/GER/GER_med_bomber_he111_a.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_he111a"
+		textureFile = "gfx/interface/technologies/air/GER/GER_med_bomber_he111_a.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_he111a_medium_bomber_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_medium_bomber_he111.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_he111a_medium_bomber_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 三菱G4M2 ####################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_g4m2_medium"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_medium_bomber_g4m2.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_g4m2"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_medium_bomber_g4m2.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_g4m2_medium_bomber_equipment"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_medium_bomber_g4m2.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_g4m2_medium_bomber_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 联合B-24J ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_b24j_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_strategic_bomber_b24_liberator.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_b24j"
 		textureFile = "gfx/interface/technologies/air/USA/USA_strategic_bomber_b24_liberator.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_b24j_strategic_bomber_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_strategic_bomber_b24_liberator.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_b24j_strategic_bomber_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 三菱A5M ######################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_a5m_medium"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a5m.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_a5m"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a5m.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_a5m_cv_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a5m.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_a5m_cv_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_cv_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 三菱A6M2 ####################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_a6m2_medium"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cvfighter_A6M2.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_a6m2"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cvfighter_A6M2.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_a6m2_cv_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_cvfighter_A6M2.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_a6m2_cv_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_cv_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 三菱A6M3 ####################################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_a6m3_medium"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m3.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_a6m3"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m3.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_a6m3_cv_fighter_equipment"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_fighter_a6m3.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_a6m3_cv_fighter_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_cv_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 中岛B5N九七式（爆击型/舰攻型） ####################################################################
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_b5n_medium"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_naval_bomber_b5n.dds"
+	}
+	# 科技树图标
+	spriteType = {
+		name = "GFX_ad_chi_tech_b5n"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_naval_bomber_b5n.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_b5n_cas_equipment"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_naval_bomber_b5n.dds"
+	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_b5n_torpedo_equipment"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_cv_naval_bomber_b5n2.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_b5n_cas_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_cv_CAS.png"
+		legacy_lazy_load = no
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_b5n_torpedo_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_cv_N.png"
+		legacy_lazy_load = no
+	}
+
+	## 联合PBY-5 ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_pby5_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_naval_bomber_pbn_nomad.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_pby5"
 		textureFile = "gfx/interface/technologies/air/USA/USA_naval_bomber_pbn_nomad.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_pby5_float_plane_equipment"
+		textureFile = "gfx/interface/technologies/air/USA/USA_naval_bomber_pby_catalina.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_pby5_float_plane_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 三菱Ki-15 ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_ki15_medium"
 		textureFile = "gfx/interface/technologies/air/JAP/JAP_recon_plane_ki15.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_ki15"
 		textureFile = "gfx/interface/technologies/air/JAP/JAP_recon_plane_ki15.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_ki15_scout_equipment"
+		textureFile = "gfx/interface/technologies/air/JAP/JAP_recon_plane_ki15.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_ki15_scout_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 洛克希德F-5 ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_f5_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_recon_plane_f5g.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_f5"
 		textureFile = "gfx/interface/technologies/air/USA/USA_recon_plane_f5g.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_f5_scout_equipment"
+		textureFile = "gfx/interface/technologies/air/CHI/CHI_light_bomber_f5e_lightning.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_f5_scout_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
+	## 寇蒂斯C-46 ##################################################################################
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_c46_medium"
 		textureFile = "gfx/interface/technologies/air/USA/USA_transport_c46d5_commando.dds"
 	}
+	# 科技树图标
 	spriteType = {
 		name = "GFX_ad_chi_tech_c46"
 		textureFile = "gfx/interface/technologies/air/USA/USA_transport_c46d5_commando.dds"
 	}
+	# 装备栏图标
+	spriteType = {
+		name = "GFX_ad_chi_c46_transport_equipment"
+		textureFile = "gfx/interface/technologies/air/USA/USA_transport_c46d5_commando.dds"
+	}
+	# 机身构型图标
+	spriteType = {
+		name = "GFX_EMI_ad_chi_frame_config_c46_transport_equipment"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		legacy_lazy_load = no
+	}
+
 }

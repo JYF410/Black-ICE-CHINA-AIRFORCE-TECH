@@ -1,5 +1,16 @@
 # Black ICE CHINA AIRFORCE TECH — AI 工作规范
 
+## 飞机科技制作铁律
+
+**新增或重写任何飞机科技，一律按 `_DSH/飞机科技制作SOP.md` 的 10 步执行**，不得即兴发挥。要点：
+
+1. 配件（发动机 / 枪炮 / 炸弹 / 火箭 / 机身构型）**必须独立建在本模组**，参数可照抄 BIAD；
+2. 飞机科技图标**左边相邻一格（x-2、同年份行）必须是它的专属发动机科技**；
+3. 挂载与武器科技图标放在科技树**最左边**（枪炮 x=1~3、炸弹 x=6、火箭 x=9）；
+4. 每个科技都必须同时具备：科技块 + 研究数组 6 行 + gridbox + `GFX_<id>_medium` 图标 + 本地化；
+5. 数组坐标严格用 `tech_x = 327 + 70×列`、`tech_y = 165 + 70×年份索引`；
+6. 改完整列布局后，**必须把所有受影响科技的数组坐标一起重算**。
+
 ## GUI（interface/countrytechtreeview.gui）维护铁律
 
 飞机 mod 的 `countrytechtreeview.gui` **必须**按「共享全量文件」方式生成，**不要**在飞机旧文件上原地改：
@@ -13,7 +24,7 @@
 
 3. **不要搬**：`chi_year_col` / `chi_year1..12`（旧版坦克年份列，已被 `china_tank_year_l/r_*` 取代）。
 
-4. **每次校验**：`trm_armour_chi_folder` 与坦克逐字一致、括号配平、坦克格 64 个、空军格 28 个（25 架飞机 + 起始科技 `tech_chi_aircraft` + 3 个配件科技）、`chinaair_folder` 存在、无 `chi_year_col`、UTF-8 无 BOM / LF。
+4. **每次校验**：`trm_armour_chi_folder` 与坦克逐字一致、括号配平、坦克格 64 个、空军格 71 个（当前 71 项科技全部有 `<tech>_tree` gridbox）、`chinaair_folder` 存在、无 `chi_year_col`、UTF-8 无 BOM / LF。
 
 ## 发布
 

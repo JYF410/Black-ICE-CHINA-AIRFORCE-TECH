@@ -81,8 +81,8 @@ BI_tech_queue_chinaair_folder = {
 				image = "[GetTechBonusBG]"
 			}
 			add_to_queue = {
-				x = global.tech_x@var:v
-				y = global.tech_y@var:v
+				x = qx
+				y = qy
 			}
 			days = {
 				x = dx
@@ -398,8 +398,23 @@ BI_tech_queue_chinaair_folder = {
 					}
 				}
 			}
+			#天数气泡/箭头位置：小方格(配件, tech_small=1) 与 大卡片(飞机, tech_small=0) 分开偏移
+			#注意：判断必须用 global.tech_small（数组里真实存在），不能用 tech_unlocks —— 本模组没生成那个数组
+			#dx/dy = 天数，qx/qy = 箭头；负数向左、正数向右
 			days_click_enabled = {
-				ui_research_time_estimate = yes
+				if = {
+					limit = { check_variable = { global.tech_small@var:v > 0 } }
+					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -110 } }   #小格天数：贴左下
+					set_temp_variable = { dy = { value = global.tech_y@var:v  add = 0 } }
+					set_temp_variable = { qx = { value = global.tech_x@var:v  add = -71 } }    #小格箭头：贴右下
+					set_temp_variable = { qy = { value = global.tech_y@var:v  add = -4 } }
+				}
+				else = {
+					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -170 } }   #大卡天数：贴左下
+					set_temp_variable = { dy = { value = global.tech_y@var:v  add = 4 } }
+					set_temp_variable = { qx = { value = global.tech_x@var:v  add = 0 } }      #大卡箭头：贴右下边缘
+					set_temp_variable = { qy = { value = global.tech_y@var:v  add = 0 } }
+				}
 			}
 			bonus_visible = {
 				ui_research_bonus = yes
@@ -444,9 +459,7 @@ BI_tech_queue_chinaair_folder = {
 				check_variable = { ROOT.research_folder@var:v = token:air_techs_folder }
 			}
 		
-			CHI_air_time_estimate = yes
 		}
-		
 		effects = {
 			xp_research_click = {
 				ui_add_xp_research_bonus = yes

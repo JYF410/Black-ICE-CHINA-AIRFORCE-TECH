@@ -1,0 +1,12 @@
+# 中国空军自定义 3D 模型（网格定义）
+# 双翼机通用模型：来源工坊 2995147644（APM generic plane models）里的 Hawker Hart
+# 使用机型：亨舍尔 Hs 123、霍克III、角斗士 Mk.I
+objectTypes = {
+
+	pdxmesh = {
+		name = "ad_chi_biplane_mesh"
+		file = "gfx/models/units/planes/generic_plane_fighter_hawkerhart.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+
+}

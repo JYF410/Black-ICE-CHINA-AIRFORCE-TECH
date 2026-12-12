@@ -25,7 +25,7 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_engine_ita_fiat_a30_1x #菲亚特A30型12缸600马力发动机
-			ad_engine_usa_r1690_1x #普拉特&惠特尼R-1690“大黄蜂”
+			ad_engine_usa_r1690_1x #普惠R-1690“大黄蜂”
 			ad_chi_frame_config_CR32_fighter_equipment #菲亚特C.R.32轻型战斗机机身
 			ad_chi_frame_config_vought_o2u_export_equipment #沃特O2U-1D近距支援机机身
 			ad_ergonomics_1
@@ -39,7 +39,7 @@ technologies = {
 		start_year = 1930
 		folder = {
 			name = chinaair_folder
-			position = { x = 30 y = -2 }
+			position = { x = 31 y = -2 }
 		}
 		ai_will_do = {
 			factor = 0
@@ -50,9 +50,10 @@ technologies = {
 			custom_effect_tooltip = tech_category_tt
 		}
 	}
-	####################################################################
+
+	##########################################################################################################################
 	##  截击机
-	####################################################################
+	##########################################################################################################################
 	#德瓦蒂纳D.510C截击机
 	ad_chi_tech_D510C = {
 		enable_equipments = {
@@ -73,7 +74,7 @@ technologies = {
 		start_year = 1937
 		folder = {
 			name = chinaair_folder
-			position = { x = 13 y = @1937 }
+			position = { x = 16 y = @1937 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -103,7 +104,7 @@ technologies = {
 		start_year = 1937
 		folder = {
 			name = chinaair_folder
-			position = { x = 11 y = @1937 }
+			position = { x = 14 y = @1937 }
 		}
 		special_project_specialization = { specialization_air }
 		categories = {
@@ -118,6 +119,7 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
+
 	#角斗士Mk.I截击机
 	ad_chi_tech_gladiator = {
 		enable_equipments = {
@@ -137,7 +139,7 @@ technologies = {
 		start_year = 1938
 		folder = {
 			name = chinaair_folder
-			position = { x = 13 y = @1938 }
+			position = { x = 16 y = @1938 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -159,7 +161,7 @@ technologies = {
 		}
 	}
 	#布里斯托水星IX发动机
-    ad_tech_chi_engine_mercury_IX = {
+	ad_tech_chi_engine_mercury_IX = {
 		enable_equipment_modules = {
 			ad_chi_engine_mercury_IX
 		}
@@ -167,7 +169,7 @@ technologies = {
 		start_year = 1938
 		folder = {
 			name = chinaair_folder
-			position = { x = 11 y = @1938 }
+			position = { x = 14 y = @1938 }
 		}
 		special_project_specialization = { specialization_air }
 		categories = {
@@ -182,9 +184,10 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
-	####################################################################
+
+	##########################################################################################################################
 	##  多用途战斗机
-	####################################################################
+	##########################################################################################################################
 	#霍克III
 	ad_chi_tech_hawk3 = {
 		allow = {
@@ -210,7 +213,7 @@ technologies = {
 		start_year = 1936
 		folder = {
 			name = chinaair_folder
-			position = { x = 18 y = @1936 }
+			position = { x = 21 y = @1936 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -234,13 +237,13 @@ technologies = {
 	#莱特旋风R-1820-F53发动机
 	ad_tech_chi_engine_R1820_F53 = {
 		enable_equipment_modules = {
-			ad_chi_engine_Cyclone_R_1820_F53
+			ad_chi_engine_R1820_F53
 		}
 		research_cost = 1.09
 		start_year = 1936
 		folder = {
 			name = chinaair_folder
-			position = { x = 16 y = @1936 }
+			position = { x = 19 y = @1936 }
 		}
 		special_project_specialization = { specialization_air }
 		categories = {
@@ -255,6 +258,7 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
+
 	#霍克H-81A-2多用途战斗机
 	ad_chi_tech_h81a2 = {
 		allow = {
@@ -280,7 +284,7 @@ technologies = {
 		start_year = 1940
 		folder = {
 			name = chinaair_folder
-			position = { x = 18 y = @1940 }
+			position = { x = 21 y = @1940 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -310,7 +314,7 @@ technologies = {
 		start_year = 1940
 		folder = {
 			name = chinaair_folder
-			position = { x = 16 y = @1940 }
+			position = { x = 19 y = @1940 }
 		}
 		special_project_specialization = { specialization_air }
 		categories = {
@@ -325,32 +329,40 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
+
 	#P-47D 雷电多用途战斗机
 	ad_chi_tech_p47d = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_republic_p47d_equipment_1
+			ad_chi_p47d23ra_mr_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_republic_p47d_equipment_1
+			ad_chi_frame_config_p47d23ra_mr_equipment #P-47D-23-RA多用途战斗机机身构型
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_CXP1001
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r2800_59
 			research_cost_coeff = 1
 		}
 		research_cost = 1.05
 		start_year = 1943
 		folder = {
 			name = chinaair_folder
-			position = { x = 18 y = @1943 }
+			position = { x = 21 y = @1943 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
+			set_temp_variable = { steal_category = token:light_fighter }
 			set_temp_variable = { tech = token:ad_chi_tech_p47d }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
@@ -364,70 +376,146 @@ technologies = {
 			air_equipment
 		}
 	}
-	#CXP-1001喷气式战斗机
-	#ad_chi_tech_CXP1001 = {
-	#	enable_equipments = {
-	#		ad_lockheed_p80_equipment_1
-	#	}
-	#	enable_equipment_modules = {
-	#		ad_frame_config_lockheed_p80_equipment_1
-	#	}
-	#	dependencies = {
-	#		ad_chi_tech_p51d = 1
-	#	}
-	#	research_cost = 1.05
-	#	start_year = 1946
-	#	folder = {
-	#		name = chinaair_folder
-	#		position = { x = 18 y = @1946 }
-	#	}
-	#	special_project_specialization = { specialization_air }
-	#	ai_will_do = {
-	#		factor = 1
-	#	}
-	#	on_research_complete = {
-	#		set_temp_variable = { tech = token:ad_chi_tech_CXP1001 }
-	#		on_air_tech_research_complete = yes
-	#		custom_effect_tooltip = tech_category_tt
-	#		custom_effect_tooltip = air_equipment_tt
-	#		custom_effect_tooltip = jet_aircraft_tt
-	#		custom_effect_tooltip = lockheed_air_tt
-	#	}
-	#	categories = {
-	#		lockheed_air
-	#		jet_aircraft
-	#		air_equipment
-	#·	}
-	#}
-	####################################################################
-	##  战斗机
-	####################################################################
-	#霍克-75M
-	ad_chi_tech_hawk75m = {
-		allow = {
-			always = no
-		}
-		enable_equipments = {
-			ad_curtiss_p36_equipment_1
-		}
+	#普惠 R-2800-59
+	ad_tech_chi_engine_r2800_59 = {
 		enable_equipment_modules = {
-			ad_frame_config_curtiss_p36_equipment_1
+			ad_chi_engine_r2800_59
 		}
-		path = {
-			leads_to_tech = ad_chi_tech_p40b
-			research_cost_coeff = 1
-		}
-		research_cost = 1.05
-		start_year = 1937
+		research_cost = 1.09
+		start_year = 1943
 		folder = {
 			name = chinaair_folder
-			position = { x = 23 y = @1937 }
+			position = { x = 19 y = @1943 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r2800_59 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#CXP-1001喷气式战斗机
+	ad_chi_tech_CXP1001 = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_cxp1001_jet_fighter_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_cxp1001_jet_fighter_equipment #CXP-1001 机身构型
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_cxp_jet
+			research_cost_coeff = 1
+		}
+		dependencies = {
+			jet_aircraft_prototype = 1
+		}
+		research_cost = 1.20
+		start_year = 1946
+		folder = {
+			name = chinaair_folder
+			position = { x = 21 y = @1946 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
+			set_temp_variable = { steal_category = token:jet_aircraft }
+			set_temp_variable = { tech = token:ad_chi_tech_CXP1001 }
+			on_air_tech_research_complete = yes
+			custom_effect_tooltip = tech_category_tt
+			custom_effect_tooltip = air_equipment_tt
+			custom_effect_tooltip = jet_aircraft_tt
+		}
+		categories = {
+			jet_aircraft
+			air_equipment
+		}
+	}
+	#德温特5喷气发动机
+	ad_tech_chi_engine_cxp_jet = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipment_modules = {
+			ad_chi_engine_cxp_jet
+		}
+		dependencies = {
+			tech_air_engine_jet = 1
+		}
+		research_cost = 1.25
+		start_year = 1946
+		folder = {
+			name = chinaair_folder
+			position = { x = 19 y = @1946 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_cxp_jet }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
+	##  战斗机
+	##########################################################################################################################
+	#霍克H-75M
+	ad_chi_tech_hawk75m = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_hawk75m_fighter_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_hawk75m_fighter_equipment #H-75M 机身构型
+			ad_chi_engine_r1820_g3 #莱特旋风 R-1820-G3
+			ad_chi_mg_browning_762_2x #7.62mm 勃朗宁机枪×2
+			ad_chi_mg_browning_127_2x #12.7mm M2 勃朗宁机枪×2
+		}
+		path = {
+			leads_to_tech = ad_chi_tech_p66
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1820_g3
+			research_cost_coeff = 1
+		}
+		research_cost = 1.05
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 26 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { steal_category = token:light_fighter }
 			set_temp_variable = { tech = token:ad_chi_tech_hawk75m }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
@@ -441,19 +529,128 @@ technologies = {
 			air_equipment
 		}
 	}
-	#柯蒂斯 P-40B
-	ad_chi_tech_p40b = {
+
+	#莱特旋风R-1820-G3发动机
+	ad_tech_chi_engine_r1820_g3 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1820_g3
+		}
+		research_cost = 1.04
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 24 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1820_g3 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#寇蒂斯CW-21“恶魔”战斗机
+	ad_chi_tech_cw21 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_curtiss_p40_equipment_1
+			ad_chi_cw21_fighter_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_curtiss_p40_equipment_1
+			ad_chi_frame_config_cw21_fighter_equipment #CW-21 机身构型
+			ad_chi_engine_r1820_g5 #莱特旋风 R-1820-G5
+			ad_chi_mg_browning_127_2x #12.7mm 勃朗宁机枪×2
+			ad_chi_mg_browning_762_2x #7.62mm 勃朗宁机枪×2
 		}
 		path = {
-			leads_to_tech = ad_chi_tech_p40e
+			leads_to_tech = ad_tech_chi_engine_r1820_g5
+			research_cost_coeff = 1
+		}
+		dependencies = {
+			ad_chi_tech_hawk75m = 1
+		}
+		research_cost = 1.02
+		start_year = 1939
+		folder = {
+			name = chinaair_folder
+			position = { x = 26 y = @1939 }
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { steal_category = token:light_fighter }
+			set_temp_variable = { tech = token:ad_chi_tech_cw21 }
+			on_air_tech_research_complete = yes
+			custom_effect_tooltip = tech_category_tt
+			custom_effect_tooltip = air_equipment_tt
+			custom_effect_tooltip = light_fighter_tt
+			custom_effect_tooltip = curtiss_air_tt
+		}
+		categories = {
+			curtiss_air
+			light_fighter
+			air_equipment
+		}
+	}
+
+	#莱特旋风R-1820-G5发动机
+	ad_tech_chi_engine_r1820_g5 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1820_g5
+		}
+		research_cost = 1.05
+		start_year = 1939
+		folder = {
+			name = chinaair_folder
+			position = { x = 24 y = @1939 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1820_g5 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#伏尔提P-66“先锋”战斗机
+	ad_chi_tech_p66 = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_p66_vanguard_fighter_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_p66_fighter_equipment #P-66 机身构型
+			ad_chi_engine_r1830_s3c4g #普惠 R-1830-33
+			ad_chi_mg_browning_127_2x #12.7mm M2 勃朗宁机枪×2
+			ad_chi_mg_browning_762_4x #7.62mm 勃朗宁机枪×4
+		}
+		path = {
+			leads_to_tech = ad_chi_tech_p43
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1830_s3c4g
 			research_cost_coeff = 1
 		}
 		dependencies = {
@@ -463,39 +660,67 @@ technologies = {
 		start_year = 1941
 		folder = {
 			name = chinaair_folder
-			position = { x = 23 y = @1941 }
+			position = { x = 26 y = @1941 }
 		}
-
 		special_project_specialization = { specialization_air }
-
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_p40b }
+			set_temp_variable = { steal_category = token:light_fighter }
+			set_temp_variable = { tech = token:ad_chi_tech_p66 }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
 			custom_effect_tooltip = air_equipment_tt
 			custom_effect_tooltip = light_fighter_tt
-			custom_effect_tooltip = curtiss_air_tt
+			custom_effect_tooltip = vultee_air_tt
 		}
-
 		categories = {
-			curtiss_air
+			vultee_air
 			light_fighter
 			air_equipment
 		}
 	}
-	#柯蒂斯 P-40E
-	ad_chi_tech_p40e = {
+
+	#普惠R-1830-33双黄蜂发动机
+	ad_tech_chi_engine_r1830_s3c4g = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1830_s3c4g
+		}
+		research_cost = 1.07
+		start_year = 1941
+		folder = {
+			name = chinaair_folder
+			position = { x = 24 y = @1941 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1830_s3c4g }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#共和P-43“枪骑兵”战斗机
+	ad_chi_tech_p43 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_curtiss_p40_equipment_2
+			ad_chi_p43_lancer_fighter_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_curtiss_p40_equipment_2
+			ad_chi_frame_config_p43_fighter_equipment #P-43 机身构型
+			ad_chi_engine_r1830_57 #普惠 R-1830-57
+			ad_chi_mg_browning_127_4x #12.7mm M2 勃朗宁机枪×4
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_p47d
@@ -505,58 +730,99 @@ technologies = {
 			leads_to_tech = ad_chi_tech_p51d
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1830_57
+			research_cost_coeff = 1
+		}
 		dependencies = {
-			ad_chi_tech_p40b = 1
+			ad_chi_tech_p66 = 1
 		}
 		research_cost = 1.05
 		start_year = 1942
 		folder = {
 			name = chinaair_folder
-			position = { x = 23 y = @1942 }
+			position = { x = 26 y = @1942 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_p40e }
+			set_temp_variable = { steal_category = token:light_fighter }
+			set_temp_variable = { tech = token:ad_chi_tech_p43 }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
 			custom_effect_tooltip = air_equipment_tt
 			custom_effect_tooltip = light_fighter_tt
-			custom_effect_tooltip = curtiss_air_tt
+			custom_effect_tooltip = republic_air_tt
 		}
 		categories = {
-			curtiss_air
+			republic_air
 			light_fighter
 			air_equipment
 		}
 	}
-	#P-51D 野马
+
+	#普惠R-1830-57双黄蜂发动机
+	ad_tech_chi_engine_r1830_57 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1830_57
+		}
+		research_cost = 1.09
+		start_year = 1942
+		folder = {
+			name = chinaair_folder
+			position = { x = 24 y = @1942 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1830_57 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#北美P-51D“野马”战斗机
 	ad_chi_tech_p51d = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_northamerican_p51d_equipment_1
+			ad_chi_p51d_mustang_fighter_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_northamerican_p51d_equipment_1
+			ad_chi_frame_config_p51d_mustang_fighter_equipment #P-51D 机身构型
+			ad_chi_engine_v1650_7 #帕卡德 V-1650-7 梅林
+			ad_chi_mg_browning_127_2x #12.7mm M2 勃朗宁机枪×2
+			ad_chi_mg_browning_127_4x #12.7mm M2 勃朗宁机枪×4
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_v1650_7
+			research_cost_coeff = 1
 		}
 		dependencies = {
-			ad_chi_tech_p40e = 1
+			ad_chi_tech_p43 = 1
 		}
 		research_cost = 1.05
 		start_year = 1944
 		folder = {
 			name = chinaair_folder
-			position = { x = 23 y = @1944 }
+			position = { x = 26 y = @1944 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
+			set_temp_variable = { steal_category = token:light_fighter }
 			set_temp_variable = { tech = token:ad_chi_tech_p51d }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
@@ -570,155 +836,64 @@ technologies = {
 			air_equipment
 		}
 	}
-	####################################################################
-	##  舰载战斗机
-	####################################################################
-	#三菱 A5M 九六舰战
-	ad_chi_tech_a5m = {
+
+	#帕卡德V-1650-7梅林发动机
+	ad_tech_chi_engine_v1650_7 = {
+		enable_equipment_modules = {
+			ad_chi_engine_v1650_7
+		}
+		research_cost = 1.10
+		start_year = 1944
+		folder = {
+			name = chinaair_folder
+			position = { x = 24 y = @1944 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_v1650_7 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
+	##  CAS机
+	##########################################################################################################################
+	#Hs123 A-1
+	#亨舍尔Hs123俯冲轰炸机
+	ad_chi_tech_hs123 = {
 		allow = {
 			if = {
 				limit = { original_tag = CHI }
-				has_completed_focus = CHI_war_of_resistance #需要完成国策:抵抗侵略之战
-				has_tech = nrm_naval_aviation #海军航空
 			}
 		}
 		enable_equipments = {
-			ad_mitsubishi_a5m_equipment_1
+			ad_chi_hs123_cas_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_mitsubishi_a5m_equipment_1
-		}
-		path = {
-			leads_to_tech = ad_chi_tech_a6m2
-			research_cost_coeff = 1
-		}
-		research_cost = 1.05
-		start_year = 1937
-		folder = {
-			name = chinaair_folder
-			position = { x = 29 y = @1937 }
-		}
-		special_project_specialization = { specialization_air }
-		ai_will_do = {
-			factor = 1
-		}
-		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_a5m }
-			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = light_fighter_tt
-			custom_effect_tooltip = mitsubishi_air_tt
-		}
-		categories = {
-			mitsubishi_air
-			light_fighter
-			air_equipment
-		}
-	}
-	#三菱 A6M2 零式舰战二一型
-	ad_chi_tech_a6m2 = {
-		allow = {
-			always = no
-		}
-		enable_equipments = {
-			ad_mitsubishi_a6m_equipment_1
-		}
-		enable_equipment_modules = {
-			ad_frame_config_mitsubishi_a6m_equipment_1
-		}
-		path = {
-			leads_to_tech = ad_chi_tech_a6m3
-			research_cost_coeff = 1
-		}
-		dependencies = {
-			ad_chi_tech_a5m = 1
-		}
-		research_cost = 1.05
-		start_year = 1941
-		folder = {
-			name = chinaair_folder
-			position = { x = 29 y = @1941 }
-		}
-		special_project_specialization = { specialization_air }
-		ai_will_do = {
-			factor = 1
-		}
-		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_a6m2 }
-			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = light_fighter_tt
-			custom_effect_tooltip = mitsubishi_air_tt
-		}
-		categories = {
-			mitsubishi_air
-			light_fighter
-			air_equipment
-		}
-	}
-	#三菱 A6M3 
-	ad_chi_tech_a6m3 = {
-		allow = {
-			always = no
-		}
-		enable_equipments = {
-			ad_mitsubishi_a6m3_equipment_1
-		}
-		enable_equipment_modules = {
-			ad_frame_config_mitsubishi_a6m3_equipment_1
-		}
-		dependencies = {
-			ad_chi_tech_a6m2 = 1
-		}
-		research_cost = 1.05
-		start_year = 1945
-		folder = {
-			name = chinaair_folder
-			position = { x = 29 y = @1945 }
-		}
-		special_project_specialization = { specialization_air }
-		ai_will_do = {
-			factor = 1
-		}
-		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_a6m3 }
-			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = light_fighter_tt
-			custom_effect_tooltip = mitsubishi_air_tt
-		}
-		categories = {
-			mitsubishi_air
-			light_fighter
-			air_equipment
-		}
-	}
-	####################################################################
-	##  CAS机
-	####################################################################
-	#HS 123 A-1
-	ad_chi_tech_hs123 = {
-		allow = {
-			always = no
-		}
-		enable_equipments = {
-			ad_hs_123_equipment_1
-		}
-		enable_equipment_modules = {
-			ad_frame_config_hs_123_equipment_1
+			ad_chi_frame_config_hs123_cas_equipment
+			ad_chi_engine_bmw_132
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_v11
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_bmw_132
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.05
 		start_year = 1935
 		folder = {
 			name = chinaair_folder
-			position = { x = 35 y = @1935 }
+			position = { x = 31 y = @1935 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -727,30 +902,58 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_hs123 }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = cas_bomber_tt
-			custom_effect_tooltip = henschel_air_tt
 		}
 		categories = {
-			henschel_air
-			cas_bomber
 			air_equipment
 		}
 	}
+
+	#宝马132Dc发动机
+	ad_tech_chi_engine_bmw_132 = {
+		enable_equipment_modules = {
+			ad_chi_engine_bmw_132
+		}
+		research_cost = 1.06
+		start_year = 1935
+		folder = {
+			name = chinaair_folder
+			position = { x = 29 y = @1935 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_bmw_132 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
 	#A-19
+	#伏尔梯V-11攻击机
 	ad_chi_tech_v11 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_vultee_a19_equipment_1
+			ad_chi_v11_cas_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_vultee_a19_equipment_1
+			ad_chi_frame_config_v11_cas_equipment
+			ad_chi_engine_r1820_f53_v11
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_v12d
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1820_f53_v11
 			research_cost_coeff = 1
 		}
 		dependencies = {
@@ -760,7 +963,7 @@ technologies = {
 		start_year = 1937
 		folder = {
 			name = chinaair_folder
-			position = { x = 35 y = @1937 }
+			position = { x = 31 y = @1937 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -769,27 +972,56 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_v11 }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = cas_bomber_tt
-			custom_effect_tooltip = vultee_air_tt
 		}
 		categories = {
-			vultee_air
-			cas_bomber
 			air_equipment
 		}
 	}
+
+	#莱特旋风R-1820-F53发动机
+	ad_tech_chi_engine_r1820_f53_v11 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1820_f53_v11
+		}
+		research_cost = 1.06
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 29 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1820_f53_v11 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
 	#A-31
+	#伏尔梯V-12D攻击机
 	ad_chi_tech_v12d = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_vultee_a31_equipment_1
+			ad_chi_v12d_cas_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_vultee_a31_equipment_1
+			ad_chi_frame_config_v12d_cas_equipment
+			ad_chi_engine_r2600
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r2600
+			research_cost_coeff = 1
 		}
 		dependencies = {
 			ad_chi_tech_v11 = 1
@@ -798,7 +1030,7 @@ technologies = {
 		start_year = 1938
 		folder = {
 			name = chinaair_folder
-			position = { x = 35 y = @1938 }
+			position = { x = 31 y = @1938 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -807,40 +1039,68 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_v12d }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = cas_bomber_tt
-			custom_effect_tooltip = vultee_air_tt
 		}
 		categories = {
-			vultee_air
-			cas_bomber
 			air_equipment
 		}
 	}
-	####################################################################
+
+	#莱特旋风R-2600发动机
+	ad_tech_chi_engine_r2600 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r2600
+		}
+		research_cost = 1.06
+		start_year = 1938
+		folder = {
+			name = chinaair_folder
+			position = { x = 29 y = @1938 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r2600 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
 	##  轰炸机
-	####################################################################
-	#马丁 139WC(轻型轰炸机)
+	##########################################################################################################################
+	#马丁139WC轰炸机
 	ad_chi_tech_martin139 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_martin_b10_bomber_equipment_1
+			ad_chi_martin139_light_bomber_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_martin_b10_bomber_equipment_1
+			ad_chi_frame_config_martin139_light_bomber_equipment
+			ad_chi_engine_r1820_g3_b
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_b25c
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1820_g3_b
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.05
 		start_year = 1936
 		folder = {
 			name = chinaair_folder
-			position = { x = 43 y = @1936 }
+			position = { x = 36 y = @1936 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -849,27 +1109,54 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_martin139 }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = tactical_bomber_tt
-			custom_effect_tooltip = martin_air_tt
 		}
 		categories = {
-			martin_air
-			tactical_bomber
 			air_equipment
 		}
 	}
-	#B-25C 米切尔(轻型轰炸机)
+	#莱特旋风R-1820-G3发动机
+	ad_tech_chi_engine_r1820_g3_b = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1820_g3_b
+		}
+		research_cost = 1.06
+		start_year = 1936
+		folder = {
+			name = chinaair_folder
+			position = { x = 34 y = @1936 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1820_g3_b }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#北美B-25C米切尔轰炸机
 	ad_chi_tech_b25c = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_northamerican_b25_equipment_2
+			ad_chi_b25c_light_bomber_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_northamerican_b25_equipment_2
+			ad_chi_frame_config_b25c_light_bomber_equipment
+			ad_chi_engine_r2600_13
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r2600_13
+			research_cost_coeff = 1
 		}
 		dependencies = {
 			ad_chi_tech_martin139 = 1
@@ -878,7 +1165,7 @@ technologies = {
 		start_year = 1942
 		folder = {
 			name = chinaair_folder
-			position = { x = 43 y = @1942 }
+			position = { x = 36 y = @1942 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -887,33 +1174,61 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_b25c }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = tactical_bomber_tt
-			custom_effect_tooltip = north_american_air_tt
 		}
 		categories = {
-			north_american_air
-			tactical_bomber
 			air_equipment
 		}
 	}
-	#He 111A(中型轰炸机)
+	#莱特旋风R-2600-13发动机
+	ad_tech_chi_engine_r2600_13 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r2600_13
+		}
+		research_cost = 1.06
+		start_year = 1942
+		folder = {
+			name = chinaair_folder
+			position = { x = 34 y = @1942 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r2600_13 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#亨克尔He111A轰炸机
 	ad_chi_tech_he111a = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_he_111_bomber_equipment_1
+			ad_chi_he111a_medium_bomber_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_he_111_bomber_equipment_1
+			ad_chi_frame_config_he111a_medium_bomber_equipment
+			ad_chi_engine_bmw_vi
 		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_bmw_vi
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.05
 		start_year = 1936
 		folder = {
 			name = chinaair_folder
-			position = { x = 47 y = @1936 }
+			position = { x = 41 y = @1936 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -922,34 +1237,61 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_he111a }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = tactical_bomber_tt
-			custom_effect_tooltip = heinkel_air_tt
 		}
-
 		categories = {
-			heinkel_air
-			tactical_bomber
 			air_equipment
 		}
 	}
-	#G4M2(中型轰炸机)
+	#宝马VI 6.0Z发动机
+	ad_tech_chi_engine_bmw_vi = {
+		enable_equipment_modules = {
+			ad_chi_engine_bmw_vi
+		}
+		research_cost = 1.06
+		start_year = 1936
+		folder = {
+			name = chinaair_folder
+			position = { x = 39 y = @1936 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_bmw_vi }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#三菱G4M2一式陆攻
 	ad_chi_tech_g4m2 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_mitsubishi_g4m2_equipment_1
+			ad_chi_g4m2_medium_bomber_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_mitsubishi_g4m2_equipment_1
+			ad_chi_frame_config_g4m2_medium_bomber_equipment
+			ad_chi_engine_kasei_25
 		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_kasei_25
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.05
 		start_year = 1945
 		folder = {
 			name = chinaair_folder
-			position = { x = 47 y = @1945 }
+			position = { x = 41 y = @1945 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -958,33 +1300,61 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_g4m2 }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = tactical_bomber_tt
-			custom_effect_tooltip = mitsubishi_air_tt
 		}
 		categories = {
-			mitsubishi_air
-			tactical_bomber
 			air_equipment
 		}
 	}
-	#B-24J(重型轰炸机)
+	#三菱火星25发动机
+	ad_tech_chi_engine_kasei_25 = {
+		enable_equipment_modules = {
+			ad_chi_engine_kasei_25
+		}
+		research_cost = 1.06
+		start_year = 1945
+		folder = {
+			name = chinaair_folder
+			position = { x = 39 y = @1945 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_kasei_25 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#联合B-24J解放者轰炸机
 	ad_chi_tech_b24j = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_consolidated_b24_equipment_2
+			ad_chi_b24j_strategic_bomber_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_consolidated_b24_equipment_2
+			ad_chi_frame_config_b24j_strategic_bomber_equipment
+			ad_chi_engine_r1830_65
 		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1830_65
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.05
 		start_year = 1944
 		folder = {
 			name = chinaair_folder
-			position = { x = 51 y = @1944 }
+			position = { x = 46 y = @1944 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -993,68 +1363,258 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_b24j }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = cat_strategic_bomber_tt
-			custom_effect_tooltip = consolidated_air_tt
 		}
 		categories = {
-			consolidated_air
-			cat_strategic_bomber
 			air_equipment
 		}
 	}
-	####################################################################
-	##  辅助飞机
-	####################################################################
-	#PBY-5 海上巡逻机
-	ad_chi_tech_pby5 = {
-		allow = {
-			always = no
-		}
-		enable_equipments = {
-			ad_consolidated_pby_equipment_2
-		}
+	#普惠R-1830-65发动机
+	ad_tech_chi_engine_r1830_65 = {
 		enable_equipment_modules = {
-			ad_frame_config_consolidated_pby_equipment_2
+			ad_chi_engine_r1830_65
 		}
-		research_cost = 1.05
-		start_year = 1942
+		research_cost = 1.06
+		start_year = 1944
 		folder = {
 			name = chinaair_folder
-			position = { x = 54 y = @1942 }
+			position = { x = 44 y = @1944 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1830_65 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
+	##  舰载战斗机
+	##########################################################################################################################
+	#三菱A5M九六式舰战
+	ad_chi_tech_a5m = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_a5m_cv_fighter_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_a5m_cv_fighter_equipment
+			ad_chi_engine_kotobuki_2
+		}
+		path = {
+			leads_to_tech = ad_chi_tech_a6m2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_kotobuki_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.05
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 51 y = @1937 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
 			factor = 1
 		}
 		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_pby5 }
+			set_temp_variable = { tech = token:ad_chi_tech_a5m }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = naval_bomber_tt
-			custom_effect_tooltip = consolidated_air_tt
 		}
 		categories = {
-			consolidated_air
-			naval_bomber
 			air_equipment
 		}
 	}
-	#三菱 Ki-15
-	ad_chi_tech_ki15 = {
+	#中岛寿二型发动机
+	ad_tech_chi_engine_kotobuki_2 = {
+		enable_equipment_modules = {
+			ad_chi_engine_kotobuki_2
+		}
+		research_cost = 1.06
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 49 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_kotobuki_2 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#三菱A6M2零式舰战二一型
+	ad_chi_tech_a6m2 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_mitsubishi_ki_15_scout_equipment_1
+			ad_chi_a6m2_cv_fighter_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_mitsubishi_ki_15_scout_equipment_1
+			ad_chi_frame_config_a6m2_cv_fighter_equipment
+			ad_chi_engine_sakae_12
 		}
 		path = {
-			leads_to_tech = ad_chi_tech_f5
+			leads_to_tech = ad_chi_tech_a6m3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_sakae_12
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.05
+		start_year = 1941
+		folder = {
+			name = chinaair_folder
+			position = { x = 51 y = @1941 }
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_chi_tech_a6m2 }
+			on_air_tech_research_complete = yes
+		}
+		categories = {
+			air_equipment
+		}
+	}
+	#中岛荣12型发动机
+	ad_tech_chi_engine_sakae_12 = {
+		enable_equipment_modules = {
+			ad_chi_engine_sakae_12
+		}
+		research_cost = 1.06
+		start_year = 1941
+		folder = {
+			name = chinaair_folder
+			position = { x = 49 y = @1941 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_sakae_12 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#三菱A6M3零式舰战三二型
+	ad_chi_tech_a6m3 = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_a6m3_cv_fighter_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_a6m3_cv_fighter_equipment
+			ad_chi_engine_sakae_21
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_sakae_21
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.05
+		start_year = 1945
+		folder = {
+			name = chinaair_folder
+			position = { x = 51 y = @1945 }
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_chi_tech_a6m3 }
+			on_air_tech_research_complete = yes
+		}
+		categories = {
+			air_equipment
+		}
+	}
+	#中岛荣21型发动机
+	ad_tech_chi_engine_sakae_21 = {
+		enable_equipment_modules = {
+			ad_chi_engine_sakae_21
+		}
+		research_cost = 1.06
+		start_year = 1945
+		folder = {
+			name = chinaair_folder
+			position = { x = 49 y = @1945 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_sakae_21 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
+	##  舰载攻击机
+	##########################################################################################################################
+	#中岛B5N九七式舰攻
+	ad_chi_tech_b5n = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+				has_completed_focus = CHI_war_of_resistance
+				has_tech = nrm_naval_aviation
+			}
+		}
+		enable_equipments = {
+			ad_chi_b5n_cas_equipment
+			ad_chi_b5n_torpedo_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_b5n_cas_equipment
+			ad_chi_frame_config_b5n_torpedo_equipment
+			ad_chi_engine_hikari_3
+			ad_chi_torpedo_type91_1x
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_hikari_3
 			research_cost_coeff = 1
 		}
 		research_cost = 1.05
@@ -1068,27 +1628,197 @@ technologies = {
 			factor = 1
 		}
 		on_research_complete = {
-			set_temp_variable = { tech = token:ad_chi_tech_ki15 }
+			set_temp_variable = { steal_category = token:naval_bomber }
+			set_temp_variable = { tech = token:ad_chi_tech_b5n }
 			on_air_tech_research_complete = yes
 			custom_effect_tooltip = tech_category_tt
 			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = mitsubishi_air_tt
+			custom_effect_tooltip = naval_bomber_tt
+			custom_effect_tooltip = nakajima_air_tt
 		}
 		categories = {
-			mitsubishi_air
+			nakajima_air
+			naval_bomber
 			air_equipment
 		}
 	}
-	#洛克希德 F-5
-	ad_chi_tech_f5 = {
+	#中岛光3型发动机
+	ad_tech_chi_engine_hikari_3 = {
+		enable_equipment_modules = {
+			ad_chi_engine_hikari_3
+		}
+		research_cost = 1.04
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 54 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_hikari_3 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
+	##  辅助飞机
+	##########################################################################################################################
+	#联合PBY-5卡特琳娜水上飞机
+	ad_chi_tech_pby5 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			ad_lockheed_p38_scout_equipment_2
+			ad_chi_pby5_float_plane_equipment
 		}
 		enable_equipment_modules = {
-			ad_frame_config_lockheed_p38_scout_equipment_2
+			ad_chi_frame_config_pby5_float_plane_equipment
+			ad_chi_engine_r1830_92
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r1830_92
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.05
+		start_year = 1942
+		folder = {
+			name = chinaair_folder
+			position = { x = 61 y = @1942 }
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_chi_tech_pby5 }
+			on_air_tech_research_complete = yes
+		}
+		categories = {
+			air_equipment
+		}
+	}
+
+	#普惠R-1830-92发动机
+	ad_tech_chi_engine_r1830_92 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r1830_92
+		}
+		research_cost = 1.06
+		start_year = 1942
+		folder = {
+			name = chinaair_folder
+			position = { x = 59 y = @1942 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r1830_92 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#三菱Ki-15九七式司令部侦察机
+	ad_chi_tech_ki15 = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_ki15_scout_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_ki15_scout_equipment
+			ad_chi_engine_ha_8
+		}
+		path = {
+			leads_to_tech = ad_chi_tech_f5
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_engine_ha_8
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.05
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 66 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_chi_tech_ki15 }
+			on_air_tech_research_complete = yes
+		}
+		categories = {
+			air_equipment
+		}
+	}
+
+	#三菱Ha-8发动机
+	ad_tech_chi_engine_ha_8 = {
+		enable_equipment_modules = {
+			ad_chi_engine_ha_8
+		}
+		research_cost = 1.06
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 64 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_ha_8 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#洛克希德F-5闪电侦察机
+	ad_chi_tech_f5 = {
+		allow = {
+			if = {
+				limit = { original_tag = CHI }
+			}
+		}
+		enable_equipments = {
+			ad_chi_f5_scout_equipment
+		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_f5_scout_equipment
+			ad_chi_engine_v1710_33_b
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_v1710_33_b
+			research_cost_coeff = 1
 		}
 		dependencies = {
 			ad_chi_tech_ki15 = 1
@@ -1097,7 +1827,7 @@ technologies = {
 		start_year = 1943
 		folder = {
 			name = chinaair_folder
-			position = { x = 56 y = @1943 }
+			position = { x = 66 y = @1943 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -1106,28 +1836,62 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_chi_tech_f5 }
 			on_air_tech_research_complete = yes
-			custom_effect_tooltip = tech_category_tt
-			custom_effect_tooltip = air_equipment_tt
-			custom_effect_tooltip = lockheed_air_tt
 		}
 		categories = {
-			lockheed_air
 			air_equipment
 		}
 	}
-	#C-46 突击队员
+
+	#艾里逊V-1710-33发动机
+	ad_tech_chi_engine_v1710_33_b = {
+		enable_equipment_modules = {
+			ad_chi_engine_v1710_33_b
+		}
+		research_cost = 1.06
+		start_year = 1943
+		folder = {
+			name = chinaair_folder
+			position = { x = 64 y = @1943 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_v1710_33_b }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	#寇蒂斯C-46突击队员运输机
 	ad_chi_tech_c46 = {
 		allow = {
-			always = no
+			if = {
+				limit = { original_tag = CHI }
+			}
 		}
 		enable_equipments = {
-			curtiss_c46_transport_equipment_1
+			ad_chi_c46_transport_equipment
 		}
+		enable_equipment_modules = {
+			ad_chi_frame_config_c46_transport_equipment
+			ad_chi_engine_r2800_51
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_engine_r2800_51
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.05
 		start_year = 1942
 		folder = {
 			name = chinaair_folder
-			position = { x = 58 y = @1942 }
+			position = { x = 71 y = @1942 }
 		}
 		special_project_specialization = { specialization_air }
 		ai_will_do = {
@@ -1138,15 +1902,40 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 		categories = {
-			curtiss_air
 			air_equipment
 		}
 	}
-	####################################################################
+
+	#普惠R-2800-51发动机
+	ad_tech_chi_engine_r2800_51 = {
+		enable_equipment_modules = {
+			ad_chi_engine_r2800_51
+		}
+		research_cost = 1.06
+		start_year = 1942
+		folder = {
+			name = chinaair_folder
+			position = { x = 69 y = @1942 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_engine_r2800_51 }
+			on_air_tech_research_complete = yes
+		}
+	}
+
+	##########################################################################################################################
 	##  航空枪炮
-	####################################################################
+	##########################################################################################################################
 	#7.5mm赖贝尔MAC31机枪
-	ad_tech_chi_mg_MAC31_2x = {
+	ad_tech_chi_mg_MAC31 = {
 		enable_equipment_modules = {
 			ad_chi_mg_MAC31_2x
 		}
@@ -1169,7 +1958,7 @@ technologies = {
 			factor = 1
 		}
 		on_research_complete = {
-			set_temp_variable = { tech = token:ad_tech_chi_mg_MAC31_2x }
+			set_temp_variable = { tech = token:ad_tech_chi_mg_MAC31 }
 			on_air_tech_research_complete = yes
 		}
 	}
@@ -1198,6 +1987,11 @@ technologies = {
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_tech_chi_cannon_hispano_1_1x }
 			on_air_tech_research_complete = yes
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_cannon_30mm
+			research_cost_coeff = 1
 		}
 	}
 	#7.7mm勃朗宁机枪
@@ -1260,6 +2054,7 @@ technologies = {
 		enable_equipment_modules = {
 			ad_chi_mg_browning_127_1x
 			ad_chi_mg_browning_127_2x
+			ad_chi_mg_browning_127_4x
 		}
 		force_use_small_tech_layout = yes
 		research_cost = 0.27
@@ -1280,20 +2075,48 @@ technologies = {
 			on_air_tech_research_complete = yes
 		}
 	}
+	#30mm阿登机炮
+	ad_tech_chi_cannon_30mm = {
+		enable_equipment_modules = {
+			ad_chi_cannon_30mm_2x
+		}
+		allow = {
+			is_special_project_completed = sp:sp_air_heavy_cannon
+		}
+		is_special_project_tech = yes
+		dependencies = {
+			ad_tech_chi_cannon_hispano_1_1x = 1
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 1.30
+		start_year = 1946
+		folder = {
+			name = chinaair_folder
+			position = { x = 1 y = @1946 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_cannon_30mm }
+			on_air_tech_research_complete = yes
+		}
+	}
 
-	####################################################################
+	##########################################################################################################################
 	##  航空炸弹与火箭
-	####################################################################
+	##########################################################################################################################
 	#50磅航空炸弹
 	ad_tech_chi_bomb_50lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_50lb_1x
 			ad_chi_bomb_50lb_2x
 			ad_chi_bomb_50lb_4x
-		}
-		path = {
-			leads_to_tech = ad_tech_chi_bomb_100lb
-			research_cost_coeff = 1
 		}
 		force_use_small_tech_layout = yes
 		research_cost = 0.37
@@ -1314,15 +2137,17 @@ technologies = {
 			set_temp_variable = { tech = token:ad_tech_chi_bomb_50lb }
 			on_air_tech_research_complete = yes
 		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_bomb_100lb
+			research_cost_coeff = 1
+		}
 	}
 	#100磅航空炸弹
 	ad_tech_chi_bomb_100lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_100lb_1x
-		}
-		path = {
-			leads_to_tech = ad_tech_chi_bomb_500lb
-			research_cost_coeff = 1
+			ad_chi_bomb_100lb_4x
 		}
 		force_use_small_tech_layout = yes
 		research_cost = 0.4
@@ -1343,11 +2168,49 @@ technologies = {
 			set_temp_variable = { tech = token:ad_tech_chi_bomb_100lb }
 			on_air_tech_research_complete = yes
 		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_bomb_250lb
+			research_cost_coeff = 1
+		}
+	}
+	#250磅航空炸弹
+	ad_tech_chi_bomb_250lb = {
+		enable_equipment_modules = {
+			ad_chi_bomb_250lb_1x
+			ad_chi_bomb_250lb_2x
+			ad_chi_bomb_250lb_4x
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.36
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 6 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_bomb_250lb }
+			on_air_tech_research_complete = yes
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_bomb_500lb
+			research_cost_coeff = 1
+		}
 	}
 	#500磅航空炸弹
 	ad_tech_chi_bomb_500lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_500lb_1x
+			ad_chi_bomb_500lb_2x
 		}
 		force_use_small_tech_layout = yes
 		research_cost = 0.4
@@ -1366,6 +2229,176 @@ technologies = {
 		}
 		on_research_complete = {
 			set_temp_variable = { tech = token:ad_tech_chi_bomb_500lb }
+			on_air_tech_research_complete = yes
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_bomb_1000lb
+			research_cost_coeff = 1
+		}
+	}
+	#1000 磅航空炸弹
+	ad_tech_chi_bomb_1000lb = {
+		enable_equipment_modules = {
+			ad_chi_bomb_1000lb_1x
+			ad_chi_bomb_1000lb_2x
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.48
+		start_year = 1941
+		folder = {
+			name = chinaair_folder
+			position = { x = 6 y = @1941 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_bomb_1000lb }
+			on_air_tech_research_complete = yes
+		}
+
+		path = {
+			leads_to_tech = ad_tech_chi_bomb_2000lb
+			research_cost_coeff = 1
+		}
+	}
+	#2000磅航空炸弹
+	ad_tech_chi_bomb_2000lb = {
+		enable_equipment_modules = {
+			ad_chi_bomb_2000lb_1x
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.5
+		start_year = 1943
+		folder = {
+			name = chinaair_folder
+			position = { x = 6 y = @1943 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_bomb_2000lb }
+			on_air_tech_research_complete = yes
+		}
+	}
+	#深水炸弹
+	ad_tech_chi_depth_charge = {
+		enable_equipment_modules = {
+			ad_chi_depth_charge_1x
+			ad_chi_depth_charge_2x
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.42
+		start_year = 1942
+		folder = {
+			name = chinaair_folder
+			position = { x = 9 y = @1942 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_depth_charge }
+			on_air_tech_research_complete = yes
+		}
+	}
+	#4.5英寸M8火箭弹
+	ad_tech_chi_rocket_m8 = {
+		enable_equipment_modules = {
+			ad_chi_rocket_m8_6x
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.42
+		start_year = 1941
+		folder = {
+			name = chinaair_folder
+			position = { x = 9 y = @1941 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_rocket_m8 }
+			on_air_tech_research_complete = yes
+		}
+	}
+	#ROS-82航空火箭弹
+	ad_tech_chi_rocket_ros82 = {
+		enable_equipment_modules = {
+			ad_chi_rocket_ros82_2x
+			ad_chi_rocket_ros82_4x
+			ad_chi_rocket_ros82_8x
+		}
+		path = {
+			leads_to_tech = ad_tech_chi_rocket_ros132
+			research_cost_coeff = 1
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.42
+		start_year = 1937
+		folder = {
+			name = chinaair_folder
+			position = { x = 9 y = @1937 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_rocket_ros82 }
+			on_air_tech_research_complete = yes
+		}
+	}
+	#ROS-132航空火箭弹
+	ad_tech_chi_rocket_ros132 = {
+		enable_equipment_modules = {
+			ad_chi_rocket_ros132_2x
+			ad_chi_rocket_ros132_4x
+			ad_chi_rocket_ros132_8x
+		}
+		force_use_small_tech_layout = yes
+		research_cost = 0.45
+		start_year = 1938
+		folder = {
+			name = chinaair_folder
+			position = { x = 9 y = @1938 }
+		}
+		special_project_specialization = { specialization_air }
+		categories = {
+			air_equipment
+			ad_air_component
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		on_research_complete = {
+			set_temp_variable = { tech = token:ad_tech_chi_rocket_ros132 }
 			on_air_tech_research_complete = yes
 		}
 	}

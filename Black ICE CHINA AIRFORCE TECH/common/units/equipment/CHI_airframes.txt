@@ -284,7 +284,7 @@ equipments = {
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
     #角斗士Mk.I截击机
-    ad_chi_gladiator_fighter_equipment = {
+	ad_chi_gladiator_fighter_equipment = {
 		year = 1936
 		archetype = interceptor_equipment
 		priority = 6048
@@ -316,15 +316,15 @@ equipments = {
 			ad_airforce_body_weapon = { #机身武器
 				required = yes
 				allowed_module_categories = {
-					ad_chi_mg_browning_77_1x #7.7mm布朗宁机枪×1
-					ad_chi_mg_browning_77_2x #7.7mm布朗宁机枪×2
+					ad_chi_mg_browning_77_1x #7.7mm勃朗宁机枪×1
+					ad_chi_mg_browning_77_2x #7.7mm勃朗宁机枪×2
 				}
 			}
 			ad_airforce_wing_weapon = { #机翼武器
 				required = no
 				allowed_module_categories = {
-					ad_chi_mg_browning_77_1x #7.7mm布朗宁机枪×1
-					ad_chi_mg_browning_77_2x #7.7mm布朗宁机枪×2
+					ad_chi_mg_browning_77_1x #7.7mm勃朗宁机枪×1
+					ad_chi_mg_browning_77_2x #7.7mm勃朗宁机枪×2
 				}
 			}
 			ad_airforce_motorkanone = { #发动机轴与机头前射武器
@@ -446,7 +446,7 @@ equipments = {
 			ad_airforce_powerplant = { #引擎
 				required = yes
 				allowed_module_categories = {
-					ad_chi_engine_Cyclone_R_1820_F53
+					ad_chi_engine_R1820_F53
 				}
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
@@ -484,7 +484,7 @@ equipments = {
 		module_count_limit = { module = ad_rocket_ffar5_4x count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-	#霍克H-81A-2多用途战斗机（P-40C 中国型）
+	#霍克H-81A-2多用途战斗机
 	ad_chi_h81a2_mr_equipment = {
 		year = 1940
 		archetype = mr_fighter_equipment #多用途战斗机
@@ -571,6 +571,2383 @@ equipments = {
 		module_count_limit = { module = ad_chi_mg_browning_762_1x count < 2 }
 		module_count_limit = { module = ad_chi_mg_browning_762_2x count < 2 }
 		module_count_limit = { module = ad_chi_mg_browning_762_4x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#共和P-47D-23-RA“雷电”多用途战斗机
+	ad_chi_p47d23ra_mr_equipment = {
+		year = 1943
+		archetype = mr_fighter_equipment #多用途战斗机
+		priority = 8046
+		picture = ad_chi_p47d23ra_mr_equipment
+		air_range = 1246.91358
+		maximum_speed = 0
+		air_agility = 48.617577
+		air_attack = 0
+		air_defence = 33
+		air_superiority = 4.33
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 10.746812
+		surface_detection = 14.018692
+		sub_detection = 2.358491
+		reliability = 0.600569
+		fuel_consumption = 0.179057
+		supply_consumption = 0.01
+		weight = 63
+		build_cost_ic = 3.988407
+		manpower = 33
+		resources = {
+			air_production = 7
+			aluminium = 3
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机身武器：左翼内 4×12.7mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_4x
+					ad_chi_mg_browning_127_2x
+					ad_chi_mg_browning_127_1x
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：右翼另 4×12.7mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_4x
+					ad_chi_mg_browning_127_2x
+					ad_chi_mg_browning_127_1x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：500/1000 磅炸弹、6×M8 火箭
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_1000lb_1x
+					ad_chi_bomb_1000lb_2x
+					ad_chi_rocket_m8_6x
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：普惠 R-2800-59
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r2800_59
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_p47d23ra_mr_equipment #P-47D-23-RA 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_127_4x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_1000lb_2x count < 2 }
+		module_count_limit = { module = ad_chi_rocket_m8_6x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#寇蒂斯CW-21“恶魔”战斗机
+	ad_chi_cw21_fighter_equipment = {
+		year = 1939
+		archetype = fighter_equipment #战斗机
+		priority = 8037
+		picture = ad_chi_cw21_fighter_equipment
+		air_range = 850
+		maximum_speed = 0
+		air_agility = 60.5
+		air_attack = 0
+		air_defence = 18
+		air_superiority = 1.9
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 9.5
+		surface_detection = 14
+		sub_detection = 2.35
+		reliability = 0.6
+		fuel_consumption = 0.085
+		supply_consumption = 0.01
+		weight = 38
+		build_cost_ic = 7.2
+		manpower = 15
+		resources = {
+			air_production = 4
+			aluminium = 1
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机身武器：2×12.7mm + 2×7.62mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：无
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：轻型截击机，无标准挂架
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：莱特旋风 R-1820-G5
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1820_g5
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_cw21_fighter_equipment #CW-21 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_127_2x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_762_2x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#伏尔提P-66“先锋”战斗机
+	ad_chi_p66_vanguard_fighter_equipment = {
+		year = 1941
+		archetype = fighter_equipment #战斗机
+		priority = 8038
+		picture = ad_chi_p66_vanguard_fighter_equipment
+		air_range = 1100
+		maximum_speed = 0
+		air_agility = 55.5
+		air_attack = 0
+		air_defence = 21
+		air_superiority = 2.1
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 9.8
+		surface_detection = 14.5
+		sub_detection = 2.4
+		reliability = 0.58
+		fuel_consumption = 0.09
+		supply_consumption = 0.01
+		weight = 45
+		build_cost_ic = 7.8
+		manpower = 17
+		resources = {
+			air_production = 5
+			aluminium = 1
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机头武器：2×12.7mm M2
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：4×7.62mm 勃朗宁
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_762_4x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：无标准挂架
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：普惠 R-1830-33
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1830_s3c4g
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_p66_fighter_equipment #P-66 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_127_2x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_762_4x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#共和P-43“枪骑兵”战斗机
+	ad_chi_p43_lancer_fighter_equipment = {
+		year = 1942
+		archetype = fighter_equipment #战斗机
+		priority = 8039
+		picture = ad_chi_p43_lancer_fighter_equipment
+		air_range = 1050
+		maximum_speed = 0
+		air_agility = 54
+		air_attack = 0
+		air_defence = 22
+		air_superiority = 2.35
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 9.9
+		surface_detection = 14.8
+		sub_detection = 2.45
+		reliability = 0.57
+		fuel_consumption = 0.095
+		supply_consumption = 0.01
+		weight = 47
+		build_cost_ic = 8.2
+		manpower = 18
+		resources = {
+			air_production = 5
+			aluminium = 2
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机身武器：无（P-43A-1 四枪全在机翼）
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：4×12.7mm M2
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+					ad_chi_mg_browning_127_4x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：机腹挂点，可挂副油箱或 200 磅以内炸弹
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_2x
+					ad_chi_bomb_100lb_1x
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：普惠 R-1830-57（带涡轮增压器）
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1830_57
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_p43_fighter_equipment #P-43 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_127_4x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#霍克H-75M战斗机
+	ad_chi_hawk75m_fighter_equipment = {
+		year = 1937
+		archetype = fighter_equipment #战斗机
+		priority = 8036
+		picture = ad_chi_hawk75m_fighter_equipment
+		air_range = 700
+		maximum_speed = 0
+		air_agility = 57
+		air_attack = 0
+		air_defence = 20
+		air_superiority = 1.85
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 9.5
+		surface_detection = 14.2
+		sub_detection = 2.4
+		reliability = 0.6
+		fuel_consumption = 0.085
+		supply_consumption = 0.01
+		weight = 44
+		build_cost_ic = 7.6
+		manpower = 17
+		resources = {
+			air_production = 4
+			aluminium = 1
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机头武器：2×7.62mm（可选 12.7mm）
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：2×7.62mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_762_4x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：无标准挂架
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：莱特旋风 R-1820-G3
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1820_g3
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_hawk75m_fighter_equipment #H-75M 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_762_4x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_127_2x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#北美P-51D“野马”战斗机
+	ad_chi_p51d_mustang_fighter_equipment = {
+		year = 1944
+		archetype = fighter_equipment #战斗机
+		priority = 8041
+		picture = ad_chi_p51d_mustang_fighter_equipment
+		air_range = 1308.518803
+		maximum_speed = 0
+		air_agility = 57.008969
+		air_attack = 0
+		air_defence = 29
+		air_superiority = 5.24
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 10.200364
+		surface_detection = 14.018692
+		sub_detection = 2.358491
+		reliability = 0.653351
+		fuel_consumption = 0.151119
+		supply_consumption = 0.01
+		weight = 46
+		build_cost_ic = 2.5
+		manpower = 26
+		resources = {
+			air_production = 7
+			aluminium = 3
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机身武器：机头 2×12.7mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：4×12.7mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+					ad_chi_mg_browning_127_4x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：炸弹与火箭
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_1000lb_1x
+					ad_chi_bomb_1000lb_2x
+					ad_chi_rocket_m8_6x
+					ad_underwing_extra
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：帕卡德 V-1650-7 梅林
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_v1650_7
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_p51d_mustang_fighter_equipment #P-51D 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_mg_browning_127_4x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_127_2x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_1000lb_2x count < 2 }
+		module_count_limit = { module = ad_chi_rocket_m8_6x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#亨舍尔Hs123俯冲轰炸机
+	ad_chi_hs123_cas_equipment = {
+		year = 1935
+		archetype = CAS_equipment
+		priority = 8031
+		picture = ad_chi_hs123_cas_equipment
+		air_range = 634.020619
+		maximum_speed = 0
+		air_agility = 50.352092
+		air_attack = 0
+		air_defence = 19.5
+		air_superiority = 0.1
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 0.1
+		surface_detection = 0
+		sub_detection = 0
+		reliability = 0.58
+		fuel_consumption = 0.068581
+		supply_consumption = 0.01
+		weight = 59
+		build_cost_ic = 11.670948
+		manpower = 18
+		resources = {
+			air_production = 4
+			aluminium = 1
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_4x
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_4x
+					ad_chi_bomb_100lb_1x
+					ad_underwing_extra
+					ad_chi_bomb_250lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_bmw_132
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_hs123_cas_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#伏尔梯V-11攻击机
+	ad_chi_v11_cas_equipment = {
+		year = 1937
+		archetype = CAS_equipment
+		priority = 8033
+		picture = ad_chi_v11_cas_equipment
+		air_range = 960.176991
+		maximum_speed = 0
+		air_agility = 54.955947
+		air_attack = 0
+		air_defence = 21.74
+		air_superiority = 0.14
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 3.903057
+		surface_detection = 0
+		sub_detection = 0
+		reliability = 0.578211
+		fuel_consumption = 0.101592
+		supply_consumption = 0.01
+		weight = 41
+		build_cost_ic = 13.332041
+		manpower = 23
+		resources = {
+			air_production = 6
+			aluminium = 3
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_4x
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_4x
+					ad_chi_bomb_100lb_1x
+					ad_underwing_extra
+					ad_chi_bomb_250lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1820_f53_v11
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_v11_cas_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#伏尔梯V-12D攻击机
+	ad_chi_v12d_cas_equipment = {
+		year = 1938
+		archetype = CAS_equipment
+		priority = 8034
+		picture = ad_chi_v12d_cas_equipment
+		air_range = 991.189427
+		maximum_speed = 0
+		air_agility = 45.781091
+		air_attack = 0
+		air_defence = 26.962
+		air_superiority = 0.2
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 4.609585
+		surface_detection = 0
+		sub_detection = 0
+		reliability = 0.59433
+		fuel_consumption = 0.124527
+		supply_consumption = 0.01
+		weight = 69
+		build_cost_ic = 5.180979
+		manpower = 28
+		resources = {
+			air_production = 6
+			aluminium = 2
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_4x
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_4x
+					ad_chi_bomb_100lb_1x
+					ad_underwing_extra
+					ad_chi_bomb_250lb_1x
+					ad_chi_bomb_250lb_2x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r2600
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_v12d_cas_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#马丁139WC轰炸机
+	ad_chi_martin139_light_bomber_equipment = {
+		year = 1936
+		archetype = light_bomber_equipment
+		priority = 8032
+		picture = ad_chi_martin139_light_bomber_equipment
+		air_range = 995.575221
+		maximum_speed = 0
+		air_agility = 31.864047
+		air_attack = 0
+		air_defence = 22.36
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 1.903308
+		surface_detection = 20.833333
+		sub_detection = 5.154639
+		reliability = 0.599263
+		fuel_consumption = 0.126143
+		supply_consumption = 0.01
+		weight = 94
+		build_cost_ic = 18.29847
+		manpower = 29
+		resources = {
+			air_production = 5
+			aluminium = 3
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_100lb_1x
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_250lb_1x
+					ad_chi_bomb_250lb_2x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1820_g3_b
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_martin139_light_bomber_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#北美B-25C米切尔轰炸机
+	ad_chi_b25c_light_bomber_equipment = {
+		year = 1942
+		archetype = light_bomber_equipment
+		priority = 8038
+		picture = ad_chi_b25c_light_bomber_equipment
+		air_range = 1176.724138
+		maximum_speed = 0
+		air_agility = 34.118439
+		air_attack = 0
+		air_defence = 36.355
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 2.410791
+		surface_detection = 19.607843
+		sub_detection = 4.901961
+		reliability = 0.622771
+		fuel_consumption = 0.256582
+		supply_consumption = 0.01
+		weight = 157
+		build_cost_ic = 11.87206
+		manpower = 48
+		resources = {
+			air_production = 7
+			aluminium = 3
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_100lb_1x
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_250lb_2x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r2600_13
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_b25c_light_bomber_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#亨克尔He111A轰炸机
+	ad_chi_he111a_medium_bomber_equipment = {
+		year = 1936
+		archetype = tac_bomber_equipment
+		priority = 8032
+		picture = ad_chi_he111a_medium_bomber_equipment
+		air_range = 655
+		maximum_speed = 0
+		air_agility = 30.549898
+		air_attack = 0
+		air_defence = 23.424
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 0.910791
+		surface_detection = 20
+		sub_detection = 5
+		reliability = 0.498
+		fuel_consumption = 0.094912
+		supply_consumption = 0.01
+		weight = 44
+		build_cost_ic = 17.50912
+		manpower = 32
+		resources = {
+			air_production = 6
+			aluminium = 3
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_1000lb_1x
+					ad_chi_bomb_1000lb_2x
+					ad_chi_bomb_100lb_1x
+					ad_chi_bomb_250lb_4x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_bmw_vi
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_he111a_medium_bomber_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#三菱G4M2一式陆攻
+	ad_chi_g4m2_medium_bomber_equipment = {
+		year = 1945
+		archetype = tac_bomber_equipment
+		priority = 8041
+		picture = ad_chi_g4m2_medium_bomber_equipment
+		air_range = 2778.350515
+		maximum_speed = 0
+		air_agility = 51.364366
+		air_attack = 0
+		air_defence = 27.682
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 4.91366
+		surface_detection = 14.198865
+		sub_detection = 1.841003
+		reliability = 0.568
+		fuel_consumption = 0.330328
+		supply_consumption = 0.01
+		weight = 150
+		build_cost_ic = 23.125984
+		manpower = 42
+		resources = {
+			air_production = 6
+			aluminium = 2
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_500lb_2x
+					ad_chi_bomb_2000lb_1x
+					ad_chi_torpedo_type91_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_kasei_25
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_g4m2_medium_bomber_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#联合B-24J解放者轰炸机
+	ad_chi_b24j_strategic_bomber_equipment = {
+		year = 1944
+		archetype = quad_engine_bomber_equipment
+		priority = 8040
+		picture = ad_chi_b24j_strategic_bomber_equipment
+		air_range = 1479.820628
+		maximum_speed = 0
+		air_agility = 18.886199
+		air_attack = 0
+		air_defence = 45.355
+		air_superiority = 0
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 0.1
+		surface_detection = 3.724497
+		sub_detection = 0.361105
+		reliability = 0.593935
+		fuel_consumption = 0.46436
+		supply_consumption = 0.01
+		weight = 142
+		build_cost_ic = 15.899033
+		manpower = 74
+		resources = {
+			air_production = 8
+			aluminium = 4
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_1000lb_1x
+					ad_chi_bomb_1000lb_2x
+					ad_chi_bomb_2000lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1830_65
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_b24j_strategic_bomber_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#三菱A5M九六式舰战
+	ad_chi_a5m_cv_fighter_equipment = {
+		year = 1937
+		archetype = cv_fighter_equipment
+		priority = 8033
+		picture = ad_chi_a5m_cv_fighter_equipment
+		air_range = 752.57732
+		maximum_speed = 0
+		air_agility = 81.419993
+		air_attack = 0
+		air_defence = 19
+		air_superiority = 1.81
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 10.3125
+		surface_detection = 15.625
+		sub_detection = 2.57732
+		reliability = 0.544
+		fuel_consumption = 0.067328
+		supply_consumption = 0.01
+		weight = 35
+		build_cost_ic = 12.447962
+		manpower = 17
+		resources = {
+			air_production = 5
+			aluminium = 2
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_2x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_kotobuki_2
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_a5m_cv_fighter_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#三菱A6M2零式舰战二一型
+	ad_chi_a6m2_cv_fighter_equipment = {
+		year = 1941
+		archetype = cv_fighter_equipment
+		priority = 8037
+		picture = ad_chi_a6m2_cv_fighter_equipment
+		air_range = 1309.734513
+		maximum_speed = 0
+		air_agility = 82.03352
+		air_attack = 0
+		air_defence = 22.5
+		air_superiority = 3.74
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 11.1
+		surface_detection = 14.705882
+		sub_detection = 2.45098
+		reliability = 0.535068
+		fuel_consumption = 0.09721
+		supply_consumption = 0.01
+		weight = 49
+		build_cost_ic = 7.094477
+		manpower = 18
+		resources = {
+			air_production = 6
+			aluminium = 2
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_100lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_sakae_12
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_a6m2_cv_fighter_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#三菱A6M3零式舰战三二型
+	ad_chi_a6m3_cv_fighter_equipment = {
+		year = 1945
+		archetype = cv_fighter_equipment
+		priority = 8041
+		picture = ad_chi_a6m3_cv_fighter_equipment
+		air_range = 1380.530973
+		maximum_speed = 0
+		air_agility = 82.625467
+		air_attack = 0
+		air_defence = 23
+		air_superiority = 4.19
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 11.3
+		surface_detection = 14.705882
+		sub_detection = 2.45098
+		reliability = 0.595068
+		fuel_consumption = 0.110502
+		supply_consumption = 0.01
+		weight = 48
+		build_cost_ic = 6.846403
+		manpower = 18
+		resources = {
+			air_production = 6
+			aluminium = 2
+			rubber = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_762_2x
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_100lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_sakae_21
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_a6m3_cv_fighter_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#联合PBY-5卡特琳娜水上飞机
+	ad_chi_pby5_float_plane_equipment = {
+		year = 1942
+		archetype = flying_boat_equipment
+		priority = 8038
+		picture = ad_chi_pby5_float_plane_equipment
+		air_range = 2116.37931
+		maximum_speed = 0
+		air_agility = 36.022324
+		air_attack = 0
+		air_defence = 33.4175
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 1.28
+		surface_detection = 29.70297
+		sub_detection = 9.90099
+		reliability = 0.686243
+		fuel_consumption = 0.247335
+		supply_consumption = 0.01
+		weight = 84
+		build_cost_ic = 15.361473
+		manpower = 46
+		resources = {
+			air_production = 6
+			aluminium = 2
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_100lb_1x
+					ad_chi_bomb_500lb_1x
+					ad_chi_depth_charge_1x
+					ad_chi_depth_charge_2x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r1830_92
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_pby5_float_plane_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#三菱Ki-15九七式司令部侦察机
+	ad_chi_ki15_scout_equipment = {
+		year = 1937
+		archetype = scout_plane_equipment
+		priority = 8033
+		picture = ad_chi_ki15_scout_equipment
+		air_range = 1145
+		maximum_speed = 0
+		air_agility = 66.997519
+		air_attack = 0
+		air_defence = 19.5
+		air_superiority = 0
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 6
+		surface_detection = 25
+		sub_detection = 7.5
+		reliability = 0.447398
+		fuel_consumption = 0.070738
+		supply_consumption = 0.01
+		weight = 34
+		build_cost_ic = 15.174838
+		manpower = 17
+		resources = {
+			air_production = 5
+			aluminium = 3
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_127_1x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_ha_8
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_ki15_scout_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#洛克希德F-5闪电侦察机
+	ad_chi_f5_scout_equipment = {
+		year = 1943
+		archetype = scout_plane_equipment
+		priority = 8039
+		picture = ad_chi_f5_scout_equipment
+		air_range = 1337.817638
+		maximum_speed = 0
+		air_agility = 54.637282
+		air_attack = 0
+		air_defence = 33.5
+		air_superiority = 0
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 5.853659
+		surface_detection = 24.271845
+		sub_detection = 7.281553
+		reliability = 0.613386
+		fuel_consumption = 0.259523
+		supply_consumption = 0.01
+		weight = 139
+		build_cost_ic = 10.880989
+		manpower = 36
+		resources = {
+			air_production = 6
+			aluminium = 3
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_127_1x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_v1710_33_b
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_f5_scout_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+
+	#寇蒂斯C-46突击队员运输机
+	ad_chi_c46_transport_equipment = {
+		year = 1942
+		archetype = transport_plane_equipment
+		priority = 8038
+		picture = ad_chi_c46_transport_equipment
+		air_range = 1710
+		maximum_speed = 0
+		air_agility = 29
+		air_attack = 0
+		air_defence = 39.5
+		air_superiority = 0
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 9.5
+		surface_detection = 14
+		sub_detection = 2.4
+		reliability = 0.67
+		fuel_consumption = 0.374
+		supply_consumption = 0.01
+		weight = 45
+		build_cost_ic = 65.9
+		manpower = 64
+		resources = {
+			air_production = 7
+			engine_production = 4
+			aluminium = 7
+			rubber = 2
+			steel = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_r2800_51
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_c46_transport_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#CXP-1001喷气式战斗机
+	ad_chi_cxp1001_jet_fighter_equipment = {
+		year = 1946
+		archetype = jet_mr_fighter_equipment #喷气式多用途战斗机
+		priority = 13010
+		picture = ad_chi_cxp1001_jet_fighter_equipment
+		air_range = 780
+		maximum_speed = 0
+		air_agility = 57
+		air_attack = 0
+		air_defence = 30
+		air_superiority = 6.9
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 10.8
+		surface_detection = 14
+		sub_detection = 2.36
+		reliability = 0.81
+		fuel_consumption = 0.12
+		supply_consumption = 0.01
+		weight = 32
+		build_cost_ic = 7.4
+		manpower = 55
+		resources = {
+			air_production = 7
+			aluminium = 4
+			chromium = 1
+			rubber = 2
+		}
+		module_slots = {
+			ad_airforce_body_weapon = { #机头武器：4×20mm 西斯帕诺 + 12.7mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_cannon_30mm_2x
+					ad_chi_cannon_hispano_4x
+					ad_chi_cannon_hispano_1_1x
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+				}
+			}
+			ad_airforce_wing_weapon = { #机翼武器：12.7mm
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_127_1x
+					ad_chi_mg_browning_127_2x
+					ad_chi_mg_browning_127_4x
+				}
+			}
+			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = { #挂架：炸弹与火箭
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_1000lb_1x
+					ad_chi_bomb_1000lb_2x
+					ad_chi_rocket_m8_6x
+					ad_underwing_extra
+				}
+			}
+			ad_airforce_belt = inherit #弹链升级
+			ad_airforce_cockpit_armor = inherit #座舱
+			ad_airforce_oil_tank = inherit #油箱
+			ad_airforce_radio = inherit #无线电设备
+			ad_airforce_ergonomics = inherit #人机工效
+			ad_airforce_navigation = inherit #导航及测向
+			ad_airforce_propellers = inherit #螺旋桨
+			ad_airforce_powerplant = { #引擎：德温特5喷气发动机
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_cxp_jet
+				}
+			}
+			ad_airforce_fuel_system = inherit #燃油系统
+			ad_airforce_supercharger = inherit #增压器
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_cxp1001_jet_fighter_equipment #CXP-1001 机身构型
+				}
+			}
+		}
+		module_count_limit = { module = ad_chi_cannon_hispano_4x count < 2 }
+		module_count_limit = { module = ad_chi_mg_browning_127_4x count < 2 }
+		module_count_limit = { module = ad_chi_bomb_1000lb_2x count < 2 }
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#中岛B5N九七式爆击机
+	ad_chi_b5n_cas_equipment = {
+		archetype = cv_cas_equipment
+		year = 1937
+		priority = 19022
+		picture = ad_chi_b5n_cas_equipment
+		air_range = 977.876106
+		maximum_speed = 0
+		air_agility = 56.114346
+		air_attack = 0
+		air_defence = 20.62
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 7.349167
+		surface_detection = 20.833333
+		sub_detection = 5.154639
+		reliability = 0.409789
+		fuel_consumption = 0.079815
+		supply_consumption = 0.01
+		weight = 18
+		build_cost_ic = 12.387745
+		manpower = 20
+		resources = {
+			air_production = 6
+			aluminium = 3
+			rubber = 1
+			steel = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_127_1x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_4x
+					ad_chi_bomb_100lb_4x
+					ad_chi_bomb_500lb_2x
+					ad_chi_bomb_2000lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_hikari_3
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_b5n_cas_equipment
+				}
+			}
+		}
+		module_count_limit = { module = ad_armor_plate count < 2 }
+		module_count_limit = { module = ad_autopilot count < 2 }
+		module_count_limit = { module = ad_bombsight count < 2 }
+		module_count_limit = { module = ad_boost_injection count < 2 }
+		module_count_limit = { module = ad_deicing count < 2 }
+		module_count_limit = { module = ad_dive_brakes count < 2 }
+		module_count_limit = { module = ad_ejection_seat count < 2 }
+		module_count_limit = { module = ad_rato count < 2 }
+		module_count_limit = { module = ad_self_sealing_tank count < 2 }
+		module_count_limit = { module = ad_turbocharger count < 2 }
+		module_count_limit = { module = ad_baytank count < 1 }
+	}
+	#中岛B5N九七式舰攻
+	ad_chi_b5n_torpedo_equipment = {
+		archetype = cv_nav_bomber_equipment
+		year = 1937
+		priority = 19022
+		picture = ad_chi_b5n_torpedo_equipment
+		air_range = 977.876106
+		maximum_speed = 0
+		air_agility = 56.114346
+		air_attack = 0
+		air_defence = 20.62
+		air_superiority = 0.01
+		air_ground_attack = 0
+		air_bombing = 0
+		naval_strike_attack = 0
+		naval_strike_targetting = 7.349167
+		surface_detection = 20.833333
+		sub_detection = 5.154639
+		reliability = 0.409789
+		fuel_consumption = 0.079815
+		supply_consumption = 0.01
+		weight = 18
+		build_cost_ic = 12.387745
+		manpower = 20
+		resources = {
+			air_production = 6
+			aluminium = 3
+			rubber = 1
+			steel = 1
+		}
+		module_slots = {
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+					ad_chi_mg_browning_127_1x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+					#
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_torpedo_type91_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_hikari_3
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_b5n_torpedo_equipment
+				}
+			}
+		}
 		module_count_limit = { module = ad_armor_plate count < 2 }
 		module_count_limit = { module = ad_autopilot count < 2 }
 		module_count_limit = { module = ad_bombsight count < 2 }

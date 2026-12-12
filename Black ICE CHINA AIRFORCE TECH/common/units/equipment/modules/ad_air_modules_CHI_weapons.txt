@@ -50,7 +50,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#7.7mm布朗宁机枪×1
+	#7.7mm勃朗宁机枪×1
 	ad_chi_mg_browning_77_1x = {
 		category = ad_chi_mg_browning_77_1x
 		gui_category = ad_machinegun
@@ -74,7 +74,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#7.7mm布朗宁机枪×2
+	#7.7mm勃朗宁机枪×2
 	ad_chi_mg_browning_77_2x = {
 		category = ad_chi_mg_browning_77_2x
 		gui_category = ad_machinegun
@@ -98,7 +98,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#7.62mm布朗宁机枪×1
+	#7.62mm勃朗宁机枪×1
 	ad_chi_mg_browning_762_1x = {
 		category = ad_chi_mg_browning_762_1x
 		gui_category = ad_machinegun
@@ -122,7 +122,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#7.62mm布朗宁机枪×2
+	#7.62mm勃朗宁机枪×2
 	ad_chi_mg_browning_762_2x = {
 		category = ad_chi_mg_browning_762_2x
 		gui_category = ad_machinegun
@@ -146,7 +146,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#7.62mm布朗宁机枪×4
+	#7.62mm勃朗宁机枪×4
 	ad_chi_mg_browning_762_4x = {
 		category = ad_chi_mg_browning_762_4x
 		gui_category = ad_machinegun
@@ -170,7 +170,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#12.7mm布朗宁机枪×1
+	#12.7mm勃朗宁机枪×1
 	ad_chi_mg_browning_127_1x = {
 		category = ad_chi_mg_browning_127_1x
 		gui_category = ad_machinegun
@@ -194,7 +194,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#12.7mm布朗宁机枪×2
+	#12.7mm勃朗宁机枪×2
 	ad_chi_mg_browning_127_2x = {
 		category = ad_chi_mg_browning_127_2x
 		gui_category = ad_machinegun
@@ -220,7 +220,7 @@ equipment_modules = {
 	}
 
 
-	#50磅航空炸弹x1
+	#50磅航空炸弹×1
 	ad_chi_bomb_50lb_1x = {
 		category = ad_chi_bomb_50lb_1x
 		gui_category = ad_bomb
@@ -259,7 +259,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#50磅航空炸弹x2
+	#50磅航空炸弹×2
 	ad_chi_bomb_50lb_2x = {
 		category = ad_chi_bomb_50lb_2x
 		gui_category = ad_bomb
@@ -298,7 +298,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#50磅航空炸弹x4
+	#50磅航空炸弹×4
 	ad_chi_bomb_50lb_4x = {
 		category = ad_chi_bomb_50lb_4x
 		gui_category = ad_bomb
@@ -337,7 +337,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#100磅航空炸弹x1
+	#100磅航空炸弹×1
 	ad_chi_bomb_100lb_1x = {
 		category = ad_chi_bomb_100lb_1x
 		gui_category = ad_bomb
@@ -376,7 +376,7 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
-	#500磅航空炸弹x1
+	#500磅航空炸弹×1
 	ad_chi_bomb_500lb_1x = {
 		category = ad_chi_bomb_500lb_1x
 		gui_category = ad_bomb
@@ -417,6 +417,817 @@ equipment_modules = {
 			limit = { strategic_bomber }
 			add_stats = {
 				air_bombing = 1.83382
+			}
+		}
+		xp_cost = 2
+	}
+	#12.7mm勃朗宁机枪×4
+	ad_chi_mg_browning_127_4x = {
+		category = ad_chi_mg_browning_127_4x
+		gui_category = ad_machinegun
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			air_agility = -0.256
+			air_attack = 16.180246
+			air_ground_attack = 0
+			build_cost_ic = 1.11848
+			maximum_speed = -0.32
+			weight = 6
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.015709
+			fuel_consumption = 0.008
+			maximum_speed = -0.016
+		}
+		build_cost_resources = {
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#1000磅AN-M65A1通用炸弹×1
+	ad_chi_bomb_1000lb_1x = {
+		category = ad_chi_bomb_1000lb_1x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 0.8574
+			supply_consumption = 0.035692
+			weight = 9
+		}
+		multiply_stats = {
+			air_agility = -0.001
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.004
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 10.539017
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 3.332859
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 2.740144
+			}
+		}
+		xp_cost = 2
+	}
+	#1000磅AN-M65A1通用炸弹×2
+	ad_chi_bomb_1000lb_2x = {
+		category = ad_chi_bomb_1000lb_2x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 1.44197
+			supply_consumption = 0.060027
+			weight = 18
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.02
+			fuel_consumption = 0.016
+			maximum_speed = -0.008
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 17.724444
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 5.605179
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 4.6
+			}
+		}
+		xp_cost = 2
+	}
+	#4.5英寸M8火箭弹×6
+	ad_chi_rocket_m8_6x = {
+		category = ad_chi_rocket_m8_6x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 4.41
+			build_cost_ic = 1.35
+			weight = 3
+		}
+		multiply_stats = {
+			air_agility = -0.031
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.015
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 4.41
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 3.97
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 2.21
+			}
+		}
+		xp_cost = 2
+	}
+	#ROS-82火箭弹×2
+	ad_chi_rocket_ros82_2x = {
+		category = ad_underwing_extra
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 2.1
+			build_cost_ic = 1
+			weight = 1
+		}
+		multiply_stats = {
+			air_agility = -0.013
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.007
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 2.1
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 1.89
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 1.05
+			}
+		}
+		xp_cost = 2
+	}
+	#ROS-82火箭弹×4
+	ad_chi_rocket_ros82_4x = {
+		category = ad_underwing_extra
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 3.54
+			build_cost_ic = 1.3
+			weight = 1
+		}
+		multiply_stats = {
+			air_agility = -0.023
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.011
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 3.54
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 3.19
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 1.77
+			}
+		}
+		xp_cost = 2
+	}
+	#ROS-82火箭弹×8
+	ad_chi_rocket_ros82_8x = {
+		category = ad_underwing_extra
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 6.2
+			build_cost_ic = 1.8
+			weight = 2
+		}
+		multiply_stats = {
+			air_agility = -0.037
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.018
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 6.2
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 5.6
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 3.1
+			}
+		}
+		xp_cost = 2
+	}
+	#ROS-132火箭弹×2
+	ad_chi_rocket_ros132_2x = {
+		category = ad_underwing_extra
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 2.27
+			build_cost_ic = 1.1
+			weight = 1
+		}
+		multiply_stats = {
+			air_agility = -0.013
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.007
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 2.27
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 2.04
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 1.14
+			}
+		}
+		xp_cost = 2
+	}
+	#ROS-132火箭弹×4
+	ad_chi_rocket_ros132_4x = {
+		category = ad_underwing_extra
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 3.82
+			build_cost_ic = 1.5
+			weight = 3
+		}
+		multiply_stats = {
+			air_agility = -0.023
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.011
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 3.82
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 3.44
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 1.91
+			}
+		}
+		xp_cost = 2
+	}
+	#ROS-132火箭弹×8
+	ad_chi_rocket_ros132_8x = {
+		category = ad_underwing_extra
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			air_attack = 6.6
+			build_cost_ic = 2.1
+			weight = 6
+		}
+		multiply_stats = {
+			air_agility = -0.038
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.018
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 6.6
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 5.95
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 3.3
+			}
+		}
+		xp_cost = 2
+	}
+	#20mm西斯帕诺HS.404机炮×4
+	ad_chi_cannon_hispano_4x = {
+		category = ad_chi_cannon_hispano_4x
+		gui_category = ad_cannon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			air_agility = -2.08
+			air_attack = 26.4
+			air_ground_attack = 7.2
+			build_cost_ic = 3.44
+			maximum_speed = -2
+			reliability = -0.08
+			weight = 12
+		}
+		multiply_stats = {
+			air_agility = -0.004
+			build_cost_ic = 0.028
+			fuel_consumption = 0.008
+			maximum_speed = -0.008
+		}
+		build_cost_resources = {
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#30mm阿登机炮×2
+	ad_chi_cannon_30mm_2x = {
+		category = ad_chi_cannon_30mm_2x
+		gui_category = ad_cannon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			air_agility = -1.3
+			air_attack = 18.0
+			air_ground_attack = 6.4
+			build_cost_ic = 2.2
+			maximum_speed = -1.1
+			reliability = -0.05
+			weight = 8
+		}
+		multiply_stats = {
+			air_agility = -0.004
+			build_cost_ic = 0.028
+			fuel_consumption = 0.008
+			maximum_speed = -0.008
+		}
+		build_cost_resources = {
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#九一式航空鱼雷×1
+	ad_chi_torpedo_type91_1x = {
+		category = ad_chi_torpedo_type91_1x
+		gui_category = ad_torpedo
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 1.26595
+			supply_consumption = 0.053273
+			weight = 18
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.008
+		}
+		add_average_stats = {
+			naval_strike_targetting = 4.6
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 9.9
+			}
+		}
+		xp_cost = 2
+	}
+	#250公斤航空炸弹×1
+	ad_chi_bomb_250lb_1x = {
+		category = ad_chi_bomb_250lb_1x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 0.38
+			supply_consumption = 0.015
+			weight = 3
+		}
+		multiply_stats = {
+			air_agility = -0.001
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.004
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 4.6
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 1.4
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 1.2
+			}
+		}
+		xp_cost = 2
+	}
+	#250公斤航空炸弹×2
+	ad_chi_bomb_250lb_2x = {
+		category = ad_chi_bomb_250lb_2x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 0.72
+			supply_consumption = 0.029
+			weight = 6
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.02
+			fuel_consumption = 0.016
+			maximum_speed = -0.008
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 8.9
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 2.7
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 2.3
+			}
+		}
+		xp_cost = 2
+	}
+	#250公斤航空炸弹×4
+	ad_chi_bomb_250lb_4x = {
+		category = ad_chi_bomb_250lb_4x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 1.40
+			supply_consumption = 0.056
+			weight = 12
+		}
+		multiply_stats = {
+			air_agility = -0.004
+			build_cost_ic = 0.02
+			fuel_consumption = 0.032
+			maximum_speed = -0.016
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 17.0
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 5.2
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 4.4
+			}
+		}
+		xp_cost = 2
+	}
+	#2000磅航空炸弹×1
+	ad_chi_bomb_2000lb_1x = {
+		category = ad_chi_bomb_2000lb_1x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 1.7
+			supply_consumption = 0.068
+			weight = 18
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.02
+			fuel_consumption = 0.016
+			maximum_speed = -0.008
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 21.0
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 6.6
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 5.4
+			}
+		}
+		xp_cost = 2
+	}
+	#深水炸弹×1
+	ad_chi_depth_charge_1x = {
+		category = ad_chi_depth_charge_1x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 0.5
+			supply_consumption = 0.02
+			weight = 5
+		}
+		multiply_stats = {
+			air_agility = -0.001
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.004
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 9.0
+				sub_detection = 3
+			}
+		}
+		xp_cost = 2
+	}
+	#深水炸弹×2
+	ad_chi_depth_charge_2x = {
+		category = ad_chi_depth_charge_2x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 0.95
+			supply_consumption = 0.038
+			weight = 10
+		}
+		multiply_stats = {
+			air_agility = -0.001
+			build_cost_ic = 0.02
+			fuel_consumption = 0.008
+			maximum_speed = -0.004
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 17.0
+				sub_detection = 3
+			}
+		}
+		xp_cost = 2
+	}
+	#100磅航空炸弹×4
+	ad_chi_bomb_100lb_4x = {
+		category = ad_chi_bomb_100lb_4x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 0.84
+			supply_consumption = 0.036
+			weight = 4
+		}
+		multiply_stats = {
+			air_agility = -0.004
+			build_cost_ic = 0.02
+			fuel_consumption = 0.032
+			maximum_speed = -0.016
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 11.0
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 3.2
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 2.8
+			}
+		}
+		xp_cost = 2
+	}
+	#500磅航空炸弹×2
+	ad_chi_bomb_500lb_2x = {
+		category = ad_chi_bomb_500lb_2x
+		gui_category = ad_bomb
+		sfx = sfx_ui_sd_module_turret
+		allow_mission_type = {
+			cas
+			attack_logistics
+			naval_bomber
+			port_strike
+		}
+		add_stats = {
+			build_cost_ic = 1.10
+			supply_consumption = 0.046
+			weight = 10
+		}
+		multiply_stats = {
+			air_agility = -0.002
+			build_cost_ic = 0.02
+			fuel_consumption = 0.016
+			maximum_speed = -0.008
+		}
+		add_average_stats = {
+			naval_strike_targetting = 6.010415
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = {
+				air_ground_attack = 13.8
+			}
+		}
+		mission_type_stats = {
+			limit = { naval_bomber port_strike }
+			add_stats = {
+				naval_strike_attack = 4.2
+			}
+		}
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = {
+				air_bombing = 3.6
 			}
 		}
 		xp_cost = 2

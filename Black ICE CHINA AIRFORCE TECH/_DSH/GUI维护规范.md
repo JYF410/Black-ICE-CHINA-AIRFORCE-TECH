@@ -18,7 +18,7 @@ D:\Steam\steamapps\workshop\content\394360\3463196432\interface\countrytechtreev
 
 | 块 | 说明 | 当前行数 |
 |---|---|---|
-| `chinaair_folder` | 空军科技树容器（含年份、列名、全部 `ad_chi_tech_*_tree` 格子） | ~750 |
+| `chinaair_folder` | 空军科技树容器（含年份、列名、全部 71 个 `<科技>_tree` 格子） | 1098 |
 | `chinaair_folder_tab` | 空军文件夹页签按钮（`folder_tabs` 内，x=880） | 7 |
 | `techtree_chinaair_folder_item` | 大图标条目模板 | 58 |
 | `techtree_chinaair_folder_small_item` | 小图标条目模板 | 46 |
@@ -38,14 +38,14 @@ D:\Steam\steamapps\workshop\content\394360\3463196432\interface\countrytechtreev
 | 校验项 | 期望值 |
 |---|---|
 | `trm_armour_chi_folder` 与 `3463196432` 逐字一致 | 是（620 行） |
-| 括号配平 `{` / `}` | 相等（当前 8837 / 8837） |
+| 括号配平 `{` / `}` | 相等（当前 8975 / 8975） |
 | 坦克科技格 `tech_trm_*_chi_tree` | 64 个 |
-| 空军科技格 | 27 个（24 个 `ad_chi_tech_*_tree` + 3 个 `ad_tech_chi_*_tree`） |
-| `chinaair_folder` 存在 | 是 |
+| 空军科技格 | 71 个（27 个 `ad_chi_tech_*_tree` + 43 个 `ad_tech_chi_*_tree` + 1 个 `tech_chi_aircraft_tree`） |
+| `chinaair_folder` 存在 | 是（容器 1098 行） |
 | `chi_year_col` / `chi_year1..12` | 不存在 |
 | 编码 | UTF-8 无 BOM、LF 换行 |
 
-参考现状：重建后 **29202 行 / 733304 B**。
+参考现状：重建后 **29550 行 / 742660 B**（坦克 gui 底本 28341 行 / 711502 B）。
 
 ## 三、工作区与发布
 

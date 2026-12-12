@@ -1,0 +1,47 @@
+# 中国空军：装备 -> 3D 模型池
+# 必须写在 CHI = { } 国家块里（照黑冰 ENG_plane_models.txt / commonwealth_plane_models.txt 的写法）
+# 写 default = { } 会被原版 00_plane_icons.txt 的 CHI 块覆盖，模型不生效
+# 模型定义见 gfx/entities/zz_CHI_plane_models.gfx / .asset（实体名 ad_chi_biplane_entity）
+CHI = {
+
+	# 亨舍尔 Hs 123 俯冲轰炸机（双翼机）
+	ad_chi_hs123_cas_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_biplane_entity }
+		}
+	}
+
+	# 霍克III 多用途战斗机（双翼机）
+	ad_chi_hawk3_mr_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_biplane_entity }
+		}
+	}
+
+	# 角斗士 Mk.I 截击机（双翼机）
+	ad_chi_gladiator_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_biplane_entity }
+		}
+	}
+
+	# 菲亚特 C.R.32 轻型战斗机（双翼机）
+	ad_chi_cr_32_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_biplane_entity }
+		}
+	}
+
+	# 沃特 O2U-1D 近距支援机（双翼机）
+	ad_chi_vought_o2u_export_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_biplane_entity }
+		}
+	}
+
+}

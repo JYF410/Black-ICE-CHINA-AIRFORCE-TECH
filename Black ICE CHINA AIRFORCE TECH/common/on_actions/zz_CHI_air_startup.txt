@@ -27,19 +27,20 @@ on_actions = {
 				# 照坦克 mod：旗子变化后立刻刷新科技树布局，避免“要存档读档才出现”
 				mark_technology_tree_layout_dirty = yes
 				log = "CHI_AIR_TREE v0.9.5: China air tree loaded for [THIS.GetTag]"
-			}
-			# 一次性提示：装甲科技页首次打开可能缺图标/连线，需存档读档一次
-			every_country = {
-				limit = {
-					is_player = yes
-					NOT = { has_country_flag = CHI_armor_tip_shown }
-					OR = {
-						original_tag = CHI
-						original_tag = PRC
+				# 玩家：弹开局介绍事件，点「确认」后才授予起始科技
+				if = {
+					limit = {
+						is_player = yes
+						NOT = { has_country_flag = CHI_air_intro_shown }
 					}
+					set_country_flag = CHI_air_intro_shown
+					news_event = { id = CHI_air_unlock.2 }
 				}
-				set_country_flag = CHI_armor_tip_shown
-				news_event = { id = CHI_air_unlock.2 days = 1 }
+				# AI：不会点事件按钮，直接授予起始科技
+				if = {
+					limit = { is_ai = yes }
+					set_technology = { tech_chi_aircraft = 1 }
+				}
 			}
 		}
 	}

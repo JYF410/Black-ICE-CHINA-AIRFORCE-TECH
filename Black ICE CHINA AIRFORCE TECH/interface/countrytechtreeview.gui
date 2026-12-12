@@ -13025,7 +13025,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
 				size = {
-					width = 4800 height = 2400
+					width = 5450 height = 2400
 					min = { width = 100% height = 100% }
 				}
 				clipping = no
@@ -13239,7 +13239,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1935"
-					position = { x = 4500 y = 280 }
+					position = { x = 5200 y = 280 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13252,7 +13252,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1936"
-					position = { x = 4500 y = 420 }
+					position = { x = 5200 y = 420 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13265,7 +13265,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1937"
-					position = { x = 4500 y = 560 }
+					position = { x = 5200 y = 560 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13278,7 +13278,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1938"
-					position = { x = 4500 y = 700 }
+					position = { x = 5200 y = 700 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13291,7 +13291,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1939"
-					position = { x = 4500 y = 840 }
+					position = { x = 5200 y = 840 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13304,7 +13304,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1940"
-					position = { x = 4500 y = 980 }
+					position = { x = 5200 y = 980 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13317,7 +13317,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1941"
-					position = { x = 4500 y = 1120 }
+					position = { x = 5200 y = 1120 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13330,7 +13330,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1942"
-					position = { x = 4500 y = 1260 }
+					position = { x = 5200 y = 1260 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13343,7 +13343,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1943"
-					position = { x = 4500 y = 1400 }
+					position = { x = 5200 y = 1400 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13356,7 +13356,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1944"
-					position = { x = 4500 y = 1540 }
+					position = { x = 5200 y = 1540 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13369,7 +13369,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1945"
-					position = { x = 4500 y = 1680 }
+					position = { x = 5200 y = 1680 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13382,7 +13382,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1946"
-					position = { x = 4500 y = 1820 }
+					position = { x = 5200 y = 1820 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13395,7 +13395,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1947"
-					position = { x = 4500 y = 1960 }
+					position = { x = 5200 y = 1960 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13408,7 +13408,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1948"
-					position = { x = 4500 y = 2100 }
+					position = { x = 5200 y = 2100 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13421,7 +13421,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "china_air_year_r_1949"
-					position = { x = 4500 y = 2240 }
+					position = { x = 5200 y = 2240 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -13436,7 +13436,7 @@ guiTypes = {
 				#航空枪炮
 				instantTextBoxType = {
 					name = "CHI_air_col_airgun"
-					position = { x = 350 y = 200 }
+					position = { x = 215 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13449,7 +13449,7 @@ guiTypes = {
 				#航空炸弹
 				instantTextBoxType = {
 					name = "CHI_air_col_bomb"
-					position = { x = 700 y = 200 }
+					position = { x = 495 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13459,10 +13459,23 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#航空火箭弹
+				instantTextBoxType = {
+					name = "CHI_air_col_rokect"
+					position = { x =700 y = 200 }
+					textureFile = ""
+					font = "hoi_18mbs"
+					borderSize = { x = 0 y = 2 }
+					text = "CHI_air_col_rokect"
+					maxWidth = 240
+					maxHeight = 40
+					format = centre
+					orientation = "UPPER_LEFT"
+				}
 				#截击机
 				instantTextBoxType = {
 					name = "CHI_air_col_lit_ftr"
-					position = { x = 1100 y = 200 }
+					position = { x = 1150 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13475,7 +13488,7 @@ guiTypes = {
 				#多用途战斗机
 				instantTextBoxType = {
 					name = "china_air_col_mr_ftr"
-					position = { x = 1500 y = 200 }
+					position = { x = 1520 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13488,7 +13501,7 @@ guiTypes = {
 				#战斗机
 				instantTextBoxType = {
 					name = "CHI_air_col_ftr"
-					position = { x = 2000 y = 200 }
+					position = { x = 1890 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13498,22 +13511,10 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
-				#舰载战斗机
-				instantTextBoxType = {
-					name = "CHI_air_col_cv_ftr"
-					position = { x = 2500 y = 200 }
-					textureFile = ""
-					font = "hoi_18mbs"
-					borderSize = { x = 0 y = 2 }
-					text = "CHI_air_col_cv_ftr"
-					maxWidth = 240
-					maxHeight = 40
-					format = centre
-					orientation = "UPPER_LEFT"
-				}
+				#近距支援机
 				instantTextBoxType = {
 					name = "CHI_air_col_cas"
-					position = { x = 3000 y = 200 }
+					position = { x = 2230 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13523,9 +13524,10 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#轻型轰炸机
 				instantTextBoxType = {
 					name = "CHI_air_col_l_bomber"
-					position = { x = 3500 y = 200 }
+					position = { x = 2580 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13535,9 +13537,10 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#中型轰炸机
 				instantTextBoxType = {
 					name = "CHI_air_col_tac_bomber"
-					position = { x = 4000 y = 200 }
+					position = { x = 2920 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13547,9 +13550,10 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#重型轰炸机
 				instantTextBoxType = {
 					name = "CHI_air_col_strat_bomber"
-					position = { x = 4500 y = 200 }
+					position = { x = 3280 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13559,9 +13563,36 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#舰载战斗机
+				instantTextBoxType = {
+					name = "CHI_air_col_cv_ftr"
+					position = { x = 3620 y = 200 }
+					textureFile = ""
+					font = "hoi_18mbs"
+					borderSize = { x = 0 y = 2 }
+					text = "CHI_air_col_cv_ftr"
+					maxWidth = 240
+					maxHeight = 40
+					format = centre
+					orientation = "UPPER_LEFT"
+				}
+				#舰载攻击机
+				instantTextBoxType = {
+					name = "CHI_air_col_cv_cas"
+					position = { x = 3980 y = 200 }
+					textureFile = ""
+					font = "hoi_18mbs"
+					borderSize = { x = 0 y = 2 }
+					text = "CHI_air_col_cv_cas"
+					maxWidth = 240
+					maxHeight = 40
+					format = centre
+					orientation = "UPPER_LEFT"
+				}
+				#水上飞机
 				instantTextBoxType = {
 					name = "CHI_air_col_fly_bts"
-					position = { x = 5000 y = 200 }
+					position = { x = 4350 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13571,9 +13602,10 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#侦察机
 				instantTextBoxType = {
 					name = "CHI_air_col_recon"
-					position = { x = 5500 y = 200 }
+					position = { x = 4750 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13583,9 +13615,10 @@ guiTypes = {
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
+				#运输机
 				instantTextBoxType = {
 					name = "CHI_air_col_trpt"
-					position = { x = 6000 y = 200 }
+					position = { x = 5000 y = 200 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = { x = 0 y = 2 }
@@ -13628,13 +13661,13 @@ guiTypes = {
 				format = "UP"
 			}
 			gridboxtype = {
-				name = "ad_chi_tech_p40b_tree"
+				name = "ad_chi_tech_p66_tree"
 				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 			gridboxtype = {
-				name = "ad_chi_tech_p40e_tree"
+				name = "ad_chi_tech_p43_tree"
 				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -13671,6 +13704,12 @@ guiTypes = {
 			}
 			gridboxtype = {
 				name = "ad_chi_tech_a6m3_tree"
+				position = { x = 182 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "ad_chi_tech_b5n_tree"
 				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -13764,7 +13803,7 @@ guiTypes = {
 			}
 			#7.5mm赖贝尔MAC31机枪
 			gridboxtype = {
-				name = "ad_tech_chi_mg_MAC31_2x_tree"
+				name = "ad_tech_chi_mg_MAC31_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -13776,7 +13815,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#7.7mm布朗宁机枪
+			#7.7mm勃朗宁机枪
 			gridboxtype = {
 				name = "ad_tech_chi_mg_browning_77_tree"
 				position = { x = 190 y = 172 }
@@ -13790,14 +13829,14 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#7.62mm布朗宁机枪
+			#7.62mm勃朗宁机枪
 			gridboxtype = {
 				name = "ad_tech_chi_mg_browning_762_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#12.7mm布朗宁机枪
+			#12.7mm勃朗宁机枪
 			gridboxtype = {
 				name = "ad_tech_chi_mg_browning_127_tree"
 				position = { x = 190 y = 172 }
@@ -13835,6 +13874,230 @@ guiTypes = {
 			#艾里逊V-1710-33发动机
 			gridboxtype = {
 				name = "ad_tech_chi_engine_v1710_33_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#普惠 R-2800-59
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r2800_59_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#1000 磅航空炸弹
+			gridboxtype = {
+				name = "ad_tech_chi_bomb_1000lb_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#4.5 英寸 M8 火箭弹
+			gridboxtype = {
+				name = "ad_tech_chi_rocket_m8_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#ROS-82航空火箭弹
+			gridboxtype = {
+				name = "ad_tech_chi_rocket_ros82_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#ROS-132航空火箭弹
+			gridboxtype = {
+				name = "ad_tech_chi_rocket_ros132_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#寇蒂斯CW-21“恶魔”战斗机
+			gridboxtype = {
+				name = "ad_chi_tech_cw21_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#莱特旋风R-1820-G5发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1820_g5_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#普惠R-1830-33双黄蜂发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1830_s3c4g_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#普惠R-1830-57双黄蜂发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1830_57_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#莱特旋风R-1820-G3发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1820_g3_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#帕卡德V-1650-7梅林发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_v1650_7_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#宝马132Dc发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_bmw_132_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#莱特旋风R-1820-F53发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1820_f53_v11_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#莱特旋风R-2600发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r2600_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#莱特旋风R-1820-G3发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1820_g3_b_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#莱特旋风R-2600-13发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r2600_13_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#宝马VI 6.0Z发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_bmw_vi_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#三菱火星25发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_kasei_25_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#普惠R-1830-65发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1830_65_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#中岛寿二型发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_kotobuki_2_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#中岛荣12型发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_sakae_12_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#中岛荣21型发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_sakae_21_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#普惠R-1830-92发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r1830_92_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#三菱Ha-8发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_ha_8_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#艾里逊V-1710-33发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_v1710_33_b_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#普惠R-2800-51发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_r2800_51_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#德温特5喷气发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_cxp_jet_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#30mm阿登机炮
+			gridboxtype = {
+				name = "ad_tech_chi_cannon_30mm_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#中岛光3型发动机
+			gridboxtype = {
+				name = "ad_tech_chi_engine_hikari_3_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#250公斤航空炸弹
+			gridboxtype = {
+				name = "ad_tech_chi_bomb_250lb_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#2000磅航空炸弹
+			gridboxtype = {
+				name = "ad_tech_chi_bomb_2000lb_tree"
+				position = { x = 190 y = 172 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			#深水炸弹
+			gridboxtype = {
+				name = "ad_tech_chi_depth_charge_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -23859,6 +24122,13 @@ guiTypes = {
 				clicksound = click_default
 			}
 			buttonType = {
+				position = { x=880 y = 0 }
+				name = "chinaair_folder_tab"
+				quadTextureSprite = "GFX_chinaair_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			buttonType = {
 				name = "air_doctrine_folder_tab"
 				position = { x = 970 y = 0 }
 				quadTextureSprite = "GFX_air_doctrine_folder_tab"
@@ -24037,13 +24307,6 @@ guiTypes = {
 				position = { x = 880 y = 0 }
 				name = "usair_folder_tab"
 				quadTextureSprite = "GFX_usair_folder_tab"
-				frame = 1
-				clicksound = click_default
-			}
-			buttonType = {
-				position = { x=880 y = 0 }
-				name = "chinaair_folder_tab"
-				quadTextureSprite = "GFX_chinaair_folder_tab"
 				frame = 1
 				clicksound = click_default
 			}

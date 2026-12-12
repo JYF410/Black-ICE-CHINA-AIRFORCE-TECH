@@ -1,7 +1,8 @@
-#科技树配件图标
+#装备设计器 / 科技树配件图标
 spriteTypes = {
-	##航空机炮#####################################################################################################
-	#12Xbrs发动机
+
+	##航空发动机#####################################################################################################
+	#西斯帕罗-苏扎12Xbrs发动机
 	spriteType = {
 		name = "GFX_ad_tech_chi_engine_12Xbrs_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs.png"
@@ -10,24 +11,7 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_engine_12Xbrs"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_12Xbrs.png"
 	}
-	#20mm西斯帕诺HS.404机炮×1
-	spriteType = {
-		name = "GFX_ad_tech_chi_cannon_hispano_1_1x_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
-	}
-	spriteType = {
-		name = "GFX_EMI_ad_chi_cannon_hispano_1_1x"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
-	}
-	#MAC31机枪×2
-	spriteType = {
-		name = "GFX_ad_tech_chi_mg_MAC31_2x_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
-	}
-	spriteType = {
-		name = "GFX_EMI_ad_chi_mg_MAC31_2x"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
-	}
+
 	#布里斯托水星IX发动机
 	spriteType = {
 		name = "GFX_ad_tech_chi_engine_mercury_IX_medium"
@@ -37,10 +21,288 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_engine_mercury_IX"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
 	}
-	#7.7mm布朗宁机枪
+
+	#莱特旋风R-1820-F53发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_R1820_F53_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_R1820_F53"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#莱特旋风R-1820-F53（V-11型）
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1820_f53_v11_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1820_f53_v11"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#艾里逊V-1710-33（H-81A-2用）
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_v1710_33_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1710_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_v1710_33"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1710_1x.png"
+	}
+
+	#艾里逊V-1710-33（F-5用）
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_v1710_33_b_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_v1710_33_b"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#普惠R-2800-59双黄蜂发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r2800_59_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_r2800_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r2800_59"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_r2800_1x.png"
+	}
+
+	#罗尔斯-罗伊斯德温特5喷气发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_cxp_jet_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/ENG/ad_engine_derwent_5_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_cxp_jet"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/ENG/ad_engine_derwent_5_1x.png"
+	}
+
+	#莱特旋风R-1820-G3（H-75M用）
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1820_g3_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1820_g3"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#莱特旋风R-1820-G3（马丁139用）
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1820_g3_b_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1820_g3_b"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#莱特旋风R-1820-G5发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1820_g5_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1820_g5"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#普惠R-1830-S3C4G双黄蜂发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1830_s3c4g_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1830_s3c4g"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#普惠R-1830-57双黄蜂发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1830_57_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1830_57"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#帕卡德V-1650-7梅林发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_v1650_7_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1650_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_v1650_7"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1650_1x.png"
+	}
+
+	#宝马132Dc发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_bmw_132_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_bmw_132"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#莱特旋风R-2600发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r2600_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r2600"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#莱特旋风R-2600-13发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r2600_13_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r2600_13"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#宝马VI 6.0Z发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_bmw_vi_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_bmw_vi"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#三菱火星25型发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_kasei_25_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_kasei_25"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#普惠R-1830-65双黄蜂发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1830_65_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1830_65"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#中岛寿2型发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_kotobuki_2_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_kotobuki_2"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#中岛荣12型发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_sakae_12_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_sakae_12"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#中岛荣21型发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_sakae_21_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_sakae_21"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#中岛光3型发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_hikari_3_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_hikari_3"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#普惠R-1830-92双黄蜂发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r1830_92_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r1830_92"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#三菱Ha-8发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_ha_8_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_ha_8"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	#普惠R-2800-51双黄蜂发动机
+	spriteType = {
+		name = "GFX_ad_tech_chi_engine_r2800_51_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_engine_r2800_51"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
+	}
+
+	##航空机炮########################################################################################################
+	#7.5mm赖贝尔MAC31机枪
+	spriteType = {
+		name = "GFX_ad_tech_chi_mg_MAC31_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_mg_MAC31_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+	}
+
+	#20mm西斯帕诺HS.404机炮
+	spriteType = {
+		name = "GFX_ad_tech_chi_cannon_hispano_1_1x_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_cannon_hispano_1_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
+	}
+
+	#20mm西斯帕诺HS.404机炮×4
+	spriteType = {
+		name = "GFX_EMI_ad_chi_cannon_hispano_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
+	}
+
+	#7.7mm勃朗宁机枪
 	spriteType = {
 		name = "GFX_ad_tech_chi_mg_browning_77_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_mg_browning_77_1x"
@@ -50,28 +312,11 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_mg_browning_77_2x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/ad_mg81_2x.png"
 	}
-	#莱特旋风R-1820-F53发动机
-	spriteType = {
-		name = "GFX_ad_tech_chi_engine_R1820_F53_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
-	}
-	spriteType = {
-		name = "GFX_EMI_ad_chi_engine_Cyclone_R_1820_F53"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/CHI/ad_engine_mercury_IX.png"
-	}
-	#艾里逊V-1710-33发动机
-	spriteType = {
-		name = "GFX_ad_tech_chi_engine_v1710_33_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1710_1x.png"
-	}
-	spriteType = {
-		name = "GFX_EMI_ad_chi_engine_v1710_33"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/engines/usa/ad_engine_usa_v1710_1x.png"
-	}
-	#7.62mm布朗宁机枪
+
+	#7.62mm勃朗宁机枪
 	spriteType = {
 		name = "GFX_ad_tech_chi_mg_browning_762_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_mg_browning_762_1x"
@@ -85,10 +330,11 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_mg_browning_762_4x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/USA/mg/ad_mg_m1919_4x.png"
 	}
-	#12.7mm布朗宁机枪
+
+	#12.7mm勃朗宁机枪
 	spriteType = {
 		name = "GFX_ad_tech_chi_mg_browning_127_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/mg/ad_mg17_1x.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_mg_browning_127_1x"
@@ -98,11 +344,28 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_mg_browning_127_2x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/ad_mg81_2x.png"
 	}
-	##航空炸弹#####################################################################################################
+
+	#12.7mmM2勃朗宁机枪×4
+	spriteType = {
+		name = "GFX_EMI_ad_chi_mg_browning_127_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/USA/mg/ad_mg_m2_4x.png"
+	}
+
+	#30mm阿登机炮
+	spriteType = {
+		name = "GFX_ad_tech_chi_cannon_30mm_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_cannon_30mm_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
+	}
+
+	##航空炸弹########################################################################################################
 	#50磅航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_50lb_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_bomb_50lb_1x"
@@ -117,22 +380,143 @@ spriteTypes = {
 		name = "GFX_EMI_ad_chi_bomb_50lb_4x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/baybombs/USA/ad_baybomb_anm65_2x.png"
 	}
+
 	#100磅航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_100lb_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_bomb_100lb_1x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/baybombs/USA/ad_baybomb_anm30_1x.png"
 	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_100lb_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+
+	#250磅航空炸弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_bomb_250lb_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_250lb_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_250lb_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_250lb_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+
 	#500磅航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_500lb_medium"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
 	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_bomb_500lb_1x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
 	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_500lb_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+
+	#1000磅航空炸弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_bomb_1000lb_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_1000lb_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/USA/ad_bomb_anm65_1x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_1000lb_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/USA/ad_bomb_anm65_1x.png"
+	}
+
+	#2000磅航空炸弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_bomb_2000lb_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_bomb_2000lb_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+
+	#深水炸弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_depth_charge_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_depth_charge_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_depth_charge_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
+	}
+
+	##航空火箭########################################################################################################
+	#M8火箭弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_rocket_m8_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_rocket.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_m8_6x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/USA/ad_rocket_m8_6x.png"
+	}
+
+	#ROS-82航空火箭弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_rocket_ros82_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_rocket.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_ros82_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_rocket_rz65_8x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_ros82_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_rocket_rz65_8x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_ros82_8x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_rocket_rz65_8x.png"
+	}
+
+	#ROS-132航空火箭弹
+	spriteType = {
+		name = "GFX_ad_tech_chi_rocket_ros132_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_rocket.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_ros132_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_rocket_wgr21_2x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_ros132_4x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_rocket_wgr21_2x.png"
+	}
+	spriteType = {
+		name = "GFX_EMI_ad_chi_rocket_ros132_8x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_rocket_wgr21_2x.png"
+	}
+
+	##航空鱼雷########################################################################################################
+	#九一式航空鱼雷
+	spriteType = {
+		name = "GFX_EMI_ad_chi_torpedo_type91_1x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/GER/ad_torpedo_ltf5a_1x.png"
+	}
+
 }

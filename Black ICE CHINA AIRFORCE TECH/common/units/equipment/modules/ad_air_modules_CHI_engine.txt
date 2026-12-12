@@ -49,8 +49,8 @@ equipment_modules = {
 		xp_cost = 2
 	}
 	#莱特旋风R-1820-F53发动机
-	ad_chi_engine_Cyclone_R_1820_F53 = {
-		category = ad_chi_engine_Cyclone_R_1820_F53
+	ad_chi_engine_R1820_F53 = {
+		category = ad_chi_engine_R1820_F53
 		gui_category = ad_engine_radial
 		sfx = sfx_ui_sd_module_engine
 		add_stats = {
@@ -96,5 +96,571 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
+	#普惠R-2800-59双黄蜂发动机
+	ad_chi_engine_r2800_59 = {
+		category = ad_chi_engine_r2800_59
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.42323
+			maximum_speed = 595
+			supply_consumption = 0.24
+			thrust = 128
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#莱特旋风R-1820-G5发动机
+	ad_chi_engine_r1820_g5 = {
+		category = ad_chi_engine_r1820_g5
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.9
+			maximum_speed = 460
+			supply_consumption = 0.12
+			thrust = 68
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#普惠R-1830-33双黄蜂发动机
+	ad_chi_engine_r1830_s3c4g = {
+		category = ad_chi_engine_r1830_s3c4g
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.1
+			maximum_speed = 500
+			supply_consumption = 0.13
+			thrust = 76
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#普惠R-1830-57双黄蜂发动机
+	ad_chi_engine_r1830_57 = {
+		category = ad_chi_engine_r1830_57
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.3
+			maximum_speed = 520
+			supply_consumption = 0.14
+			thrust = 82
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#莱特旋风R-1820-G3发动机
+	ad_chi_engine_r1820_g3 = {
+		category = ad_chi_engine_r1820_g3
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.7
+			maximum_speed = 430
+			supply_consumption = 0.115
+			thrust = 64
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#帕卡德V-1650-7梅林发动机
+	ad_chi_engine_v1650_7 = {
+		category = ad_chi_engine_v1650_7
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.00517
+			maximum_speed = 625
+			reliability = -0.01
+			supply_consumption = 0.17
+			thrust = 90
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.021
+			build_cost_ic = 0.065
+			fuel_consumption = 0.02
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#宝马132Dc
+	ad_chi_engine_bmw_132 = {
+		category = ad_chi_engine_bmw_132
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.624
+			maximum_speed = 416.6
+			supply_consumption = 0.111
+			thrust = 61.4
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
 
+	#莱特旋风R-1820-F53
+	ad_chi_engine_r1820_f53_v11 = {
+		category = ad_chi_engine_r1820_f53_v11
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.6
+			maximum_speed = 410.0
+			supply_consumption = 0.11
+			thrust = 60.0
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#莱特旋风R-2600
+	ad_chi_engine_r2600 = {
+		category = ad_chi_engine_r2600
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.2
+			maximum_speed = 575.0
+			supply_consumption = 0.14
+			thrust = 93.8
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#莱特旋风R-1820-G3
+	ad_chi_engine_r1820_g3_b = {
+		category = ad_chi_engine_r1820_g3_b
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.54
+			maximum_speed = 393.5
+			supply_consumption = 0.107
+			thrust = 56.6
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#莱特旋风R-2600-13
+	ad_chi_engine_r2600_13 = {
+		category = ad_chi_engine_r2600_13
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.28
+			maximum_speed = 597.0
+			supply_consumption = 0.144
+			thrust = 98.2
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#宝马VI 6.0Z
+	ad_chi_engine_bmw_vi = {
+		category = ad_chi_engine_bmw_vi
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.448
+			maximum_speed = 368.2
+			supply_consumption = 0.102
+			thrust = 51.5
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#三菱火星25
+	ad_chi_engine_kasei_25 = {
+		category = ad_chi_engine_kasei_25
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.4
+			maximum_speed = 630.0
+			supply_consumption = 0.15
+			thrust = 105.0
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#普惠R-1830-65
+	ad_chi_engine_r1830_65 = {
+		category = ad_chi_engine_r1830_65
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.88
+			maximum_speed = 487.0
+			supply_consumption = 0.124
+			thrust = 75.8
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#中岛寿二型
+	ad_chi_engine_kotobuki_2 = {
+		category = ad_chi_engine_kotobuki_2
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.4
+			maximum_speed = 351.7
+			supply_consumption = 0.1
+			thrust = 48.1
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#中岛荣12型
+	ad_chi_engine_sakae_12 = {
+		category = ad_chi_engine_sakae_12
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.672
+			maximum_speed = 429.8
+			supply_consumption = 0.114
+			thrust = 64.0
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#中岛荣21型
+	ad_chi_engine_sakae_21 = {
+		category = ad_chi_engine_sakae_21
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.824
+			maximum_speed = 471.6
+			supply_consumption = 0.121
+			thrust = 72.6
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#普惠R-1830-92
+	ad_chi_engine_r1830_92 = {
+		category = ad_chi_engine_r1830_92
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.88
+			maximum_speed = 487.0
+			supply_consumption = 0.124
+			thrust = 75.8
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#三菱Ha-8
+	ad_chi_engine_ha_8 = {
+		category = ad_chi_engine_ha_8
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.4
+			maximum_speed = 344.0
+			supply_consumption = 0.1
+			thrust = 46.5
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#艾里逊V-1710-33
+	ad_chi_engine_v1710_33_b = {
+		category = ad_chi_engine_v1710_33_b
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.752
+			maximum_speed = 451.8
+			supply_consumption = 0.118
+			thrust = 68.5
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+
+	#普惠R-2800-51
+	ad_chi_engine_r2800_51 = {
+		category = ad_chi_engine_r2800_51
+		gui_category = ad_engine_inline
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 3.52
+			maximum_speed = 663.0
+			supply_consumption = 0.156
+			thrust = 111.8
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#罗尔斯-罗伊斯德温特5喷气发动机
+	ad_chi_engine_cxp_jet = {
+		category = ad_chi_engine_cxp_jet
+		gui_category = ad_engine_jet
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.82852
+			maximum_speed = 795
+			supply_consumption = 0.1588
+			thrust = 90
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.02
+			build_cost_ic = 0.065
+			fuel_consumption = 0.02
+			maximum_speed = 0.08
+			reliability = -0.35
+		}
+		build_cost_resources = {
+			engine_production = 4
+			steel = 1
+		}
+		xp_cost = 2
+	}
+	#中岛光3型发动机
+	ad_chi_engine_hikari_3 = {
+		category = ad_chi_engine_hikari_3
+		gui_category = ad_engine_radial
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			build_cost_ic = 2.75
+			maximum_speed = 470
+			supply_consumption = 0.12
+			thrust = 66
+			weight = 0
+		}
+		multiply_stats = {
+			air_agility = -0.0095
+			build_cost_ic = 0.065
+			fuel_consumption = 0.03
+			reliability = 0.03
+		}
+		build_cost_resources = {
+			engine_production = 2
+			steel = 1
+		}
+		xp_cost = 2
+	}
 }
