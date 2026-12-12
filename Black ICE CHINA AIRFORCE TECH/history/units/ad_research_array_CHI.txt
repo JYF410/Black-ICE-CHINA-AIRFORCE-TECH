@@ -19,7 +19,7 @@ instant_effect = {
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_gladiator } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_gladiator } }
 	set_variable = { global.tech_x@ad_chi_tech_hawk3 = 1797 }
 	set_variable = { global.tech_y@ad_chi_tech_hawk3 = 445 }
-	set_variable = { global.tech_cost@ad_chi_tech_hawk3 = 105 }
+	set_variable = { global.tech_cost@ad_chi_tech_hawk3 = 95 }
 	set_variable = { global.tech_date@ad_chi_tech_hawk3 = 1935 }
 	set_variable = { global.tech_small@ad_chi_tech_hawk3 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_hawk3 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_hawk3 } }
@@ -79,7 +79,7 @@ instant_effect = {
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_a6m3 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_a6m3 } }
 	set_variable = { global.tech_x@ad_chi_tech_hs123 = 2497 }
 	set_variable = { global.tech_y@ad_chi_tech_hs123 = 305 }
-	set_variable = { global.tech_cost@ad_chi_tech_hs123 = 105 }
+	set_variable = { global.tech_cost@ad_chi_tech_hs123 = 80 }
 	set_variable = { global.tech_date@ad_chi_tech_hs123 = 1935 }
 	set_variable = { global.tech_small@ad_chi_tech_hs123 = 0 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_chi_tech_hs123 } } } add_to_array = { global.chinaair_folder = token:ad_chi_tech_hs123 } }
@@ -161,12 +161,12 @@ instant_effect = {
 	set_variable = { global.tech_date@ad_tech_chi_mg_MAC31 = 1936 }
 	set_variable = { global.tech_small@ad_tech_chi_mg_MAC31 = 1 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_mg_MAC31 } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_mg_MAC31 } }
-	set_variable = { global.tech_x@ad_tech_chi_cannon_hispano_1_1x = 397 }
-	set_variable = { global.tech_y@ad_tech_chi_cannon_hispano_1_1x = 585 }
-	set_variable = { global.tech_cost@ad_tech_chi_cannon_hispano_1_1x = 54 }
-	set_variable = { global.tech_date@ad_tech_chi_cannon_hispano_1_1x = 1936 }
-	set_variable = { global.tech_small@ad_tech_chi_cannon_hispano_1_1x = 1 }
-	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_cannon_hispano_1_1x } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_cannon_hispano_1_1x } }
+	set_variable = { global.tech_x@ad_tech_chi_cannon_hispano = 397 }
+	set_variable = { global.tech_y@ad_tech_chi_cannon_hispano = 585 }
+	set_variable = { global.tech_cost@ad_tech_chi_cannon_hispano = 54 }
+	set_variable = { global.tech_date@ad_tech_chi_cannon_hispano = 1936 }
+	set_variable = { global.tech_small@ad_tech_chi_cannon_hispano = 1 }
+	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_cannon_hispano } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_cannon_hispano } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_D510C = token:ad_chi_tech_gladiator } } } add_to_array = { global.tech_dependents@ad_chi_tech_D510C = token:ad_chi_tech_gladiator } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_p47d = token:ad_chi_tech_hawk3 } } } add_to_array = { global.tech_dependents@ad_chi_tech_p47d = token:ad_chi_tech_hawk3 } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_CXP1001 = token:ad_chi_tech_p47d } } } add_to_array = { global.tech_dependents@ad_chi_tech_CXP1001 = token:ad_chi_tech_p47d } }
@@ -190,7 +190,7 @@ instant_effect = {
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_martin139 = token:ad_chi_tech_b25c } } } add_to_array = { global.tech_dependents@ad_chi_tech_martin139 = token:ad_chi_tech_b25c } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_f5 = token:ad_chi_tech_ki15 } } } add_to_array = { global.tech_dependents@ad_chi_tech_f5 = token:ad_chi_tech_ki15 } }
 	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_chi_tech_ki15 = token:ad_chi_tech_f5 } } } add_to_array = { global.tech_dependents@ad_chi_tech_ki15 = token:ad_chi_tech_f5 } }
-	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_tech_chi_cannon_hispano_1_1x = token:ad_tech_chi_mg_MAC31 } } } add_to_array = { global.tech_dependents@ad_tech_chi_cannon_hispano_1_1x = token:ad_tech_chi_mg_MAC31 } }
+	if = { limit = { NOT = { is_in_array = { global.tech_dependents@ad_tech_chi_cannon_hispano = token:ad_tech_chi_mg_MAC31 } } } add_to_array = { global.tech_dependents@ad_tech_chi_cannon_hispano = token:ad_tech_chi_mg_MAC31 } }
 	set_variable = { global.tech_x@ad_tech_chi_engine_mercury_IX = 1307 }
 	set_variable = { global.tech_y@ad_tech_chi_engine_mercury_IX = 725 }
 	set_variable = { global.tech_cost@ad_tech_chi_engine_mercury_IX = 109 }
@@ -206,7 +206,7 @@ instant_effect = {
 	set_variable = { global.tech_x@ad_tech_chi_mg_browning_77 = 467 }
 	set_variable = { global.tech_y@ad_tech_chi_mg_browning_77 = 305 }
 	set_variable = { global.tech_cost@ad_tech_chi_mg_browning_77 = 27 }
-	set_variable = { global.tech_date@ad_tech_chi_mg_browning_77 = 1937 }
+	set_variable = { global.tech_date@ad_tech_chi_mg_browning_77 = 1935 }
 	set_variable = { global.tech_small@ad_tech_chi_mg_browning_77 = 1 }
 	if = { limit = { NOT = { is_in_array = { global.chinaair_folder = token:ad_tech_chi_mg_browning_77 } } } add_to_array = { global.chinaair_folder = token:ad_tech_chi_mg_browning_77 } }
 	set_variable = { global.tech_x@ad_tech_chi_bomb_50lb = 747 }
@@ -481,4 +481,359 @@ instant_effect = {
 	if = { limit = { NOT = { is_in_array = { global.tech_unlocks@ad_chi_tech_ki15 = token:ad_chi_ki15_scout_equipment } } } add_to_array = { global.tech_unlocks@ad_chi_tech_ki15 = token:ad_chi_ki15_scout_equipment } }
 	if = { limit = { NOT = { is_in_array = { global.tech_unlocks@ad_chi_tech_f5 = token:ad_chi_f5_scout_equipment } } } add_to_array = { global.tech_unlocks@ad_chi_tech_f5 = token:ad_chi_f5_scout_equipment } }
 	if = { limit = { NOT = { is_in_array = { global.tech_unlocks@ad_chi_tech_c46 = token:ad_chi_c46_transport_equipment } } } add_to_array = { global.tech_unlocks@ad_chi_tech_c46 = token:ad_chi_c46_transport_equipment } }
+	set_variable = { global.tech_ax@tech_chi_aircraft = 2317 }
+	set_variable = { global.tech_ay@tech_chi_aircraft = -55 }
+	set_variable = { global.tech_py@tech_chi_aircraft = 29 }
+	set_variable = { global.tech_engine@tech_chi_aircraft = 0 }
+	set_variable = { global.tech_no_research_ui@tech_chi_aircraft = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_D510C = 1267 }
+	set_variable = { global.tech_ay@ad_chi_tech_D510C = 505 }
+	set_variable = { global.tech_py@ad_chi_tech_D510C = 589 }
+	set_variable = { global.tech_engine@ad_chi_tech_D510C = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_D510C = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_gladiator = 1267 }
+	set_variable = { global.tech_ay@ad_chi_tech_gladiator = 645 }
+	set_variable = { global.tech_py@ad_chi_tech_gladiator = 729 }
+	set_variable = { global.tech_engine@ad_chi_tech_gladiator = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_gladiator = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_hawk3 = 1617 }
+	set_variable = { global.tech_ay@ad_chi_tech_hawk3 = 365 }
+	set_variable = { global.tech_py@ad_chi_tech_hawk3 = 449 }
+	set_variable = { global.tech_engine@ad_chi_tech_hawk3 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_hawk3 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_p47d = 1617 }
+	set_variable = { global.tech_ay@ad_chi_tech_p47d = 1345 }
+	set_variable = { global.tech_py@ad_chi_tech_p47d = 1429 }
+	set_variable = { global.tech_engine@ad_chi_tech_p47d = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_p47d = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_CXP1001 = 1617 }
+	set_variable = { global.tech_ay@ad_chi_tech_CXP1001 = 1765 }
+	set_variable = { global.tech_py@ad_chi_tech_CXP1001 = 1849 }
+	set_variable = { global.tech_engine@ad_chi_tech_CXP1001 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_CXP1001 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_hawk75m = 1967 }
+	set_variable = { global.tech_ay@ad_chi_tech_hawk75m = 505 }
+	set_variable = { global.tech_py@ad_chi_tech_hawk75m = 589 }
+	set_variable = { global.tech_engine@ad_chi_tech_hawk75m = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_hawk75m = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_p66 = 1967 }
+	set_variable = { global.tech_ay@ad_chi_tech_p66 = 1065 }
+	set_variable = { global.tech_py@ad_chi_tech_p66 = 1149 }
+	set_variable = { global.tech_engine@ad_chi_tech_p66 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_p66 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_p43 = 1967 }
+	set_variable = { global.tech_ay@ad_chi_tech_p43 = 1205 }
+	set_variable = { global.tech_py@ad_chi_tech_p43 = 1289 }
+	set_variable = { global.tech_engine@ad_chi_tech_p43 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_p43 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_p51d = 1967 }
+	set_variable = { global.tech_ay@ad_chi_tech_p51d = 1485 }
+	set_variable = { global.tech_py@ad_chi_tech_p51d = 1569 }
+	set_variable = { global.tech_engine@ad_chi_tech_p51d = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_p51d = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_a5m = 3717 }
+	set_variable = { global.tech_ay@ad_chi_tech_a5m = 505 }
+	set_variable = { global.tech_py@ad_chi_tech_a5m = 589 }
+	set_variable = { global.tech_engine@ad_chi_tech_a5m = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_a5m = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_a6m2 = 3717 }
+	set_variable = { global.tech_ay@ad_chi_tech_a6m2 = 1065 }
+	set_variable = { global.tech_py@ad_chi_tech_a6m2 = 1149 }
+	set_variable = { global.tech_engine@ad_chi_tech_a6m2 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_a6m2 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_a6m3 = 3717 }
+	set_variable = { global.tech_ay@ad_chi_tech_a6m3 = 1625 }
+	set_variable = { global.tech_py@ad_chi_tech_a6m3 = 1709 }
+	set_variable = { global.tech_engine@ad_chi_tech_a6m3 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_a6m3 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_hs123 = 2317 }
+	set_variable = { global.tech_ay@ad_chi_tech_hs123 = 225 }
+	set_variable = { global.tech_py@ad_chi_tech_hs123 = 309 }
+	set_variable = { global.tech_engine@ad_chi_tech_hs123 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_hs123 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_v11 = 2317 }
+	set_variable = { global.tech_ay@ad_chi_tech_v11 = 505 }
+	set_variable = { global.tech_py@ad_chi_tech_v11 = 589 }
+	set_variable = { global.tech_engine@ad_chi_tech_v11 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_v11 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_v12d = 2317 }
+	set_variable = { global.tech_ay@ad_chi_tech_v12d = 645 }
+	set_variable = { global.tech_py@ad_chi_tech_v12d = 729 }
+	set_variable = { global.tech_engine@ad_chi_tech_v12d = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_v12d = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_martin139 = 2667 }
+	set_variable = { global.tech_ay@ad_chi_tech_martin139 = 365 }
+	set_variable = { global.tech_py@ad_chi_tech_martin139 = 449 }
+	set_variable = { global.tech_engine@ad_chi_tech_martin139 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_martin139 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_b25c = 2667 }
+	set_variable = { global.tech_ay@ad_chi_tech_b25c = 1205 }
+	set_variable = { global.tech_py@ad_chi_tech_b25c = 1289 }
+	set_variable = { global.tech_engine@ad_chi_tech_b25c = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_b25c = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_he111a = 3017 }
+	set_variable = { global.tech_ay@ad_chi_tech_he111a = 365 }
+	set_variable = { global.tech_py@ad_chi_tech_he111a = 449 }
+	set_variable = { global.tech_engine@ad_chi_tech_he111a = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_he111a = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_g4m2 = 3017 }
+	set_variable = { global.tech_ay@ad_chi_tech_g4m2 = 1625 }
+	set_variable = { global.tech_py@ad_chi_tech_g4m2 = 1709 }
+	set_variable = { global.tech_engine@ad_chi_tech_g4m2 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_g4m2 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_b24j = 3367 }
+	set_variable = { global.tech_ay@ad_chi_tech_b24j = 1485 }
+	set_variable = { global.tech_py@ad_chi_tech_b24j = 1569 }
+	set_variable = { global.tech_engine@ad_chi_tech_b24j = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_b24j = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_pby5 = 4417 }
+	set_variable = { global.tech_ay@ad_chi_tech_pby5 = 1205 }
+	set_variable = { global.tech_py@ad_chi_tech_pby5 = 1289 }
+	set_variable = { global.tech_engine@ad_chi_tech_pby5 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_pby5 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_ki15 = 4767 }
+	set_variable = { global.tech_ay@ad_chi_tech_ki15 = 505 }
+	set_variable = { global.tech_py@ad_chi_tech_ki15 = 589 }
+	set_variable = { global.tech_engine@ad_chi_tech_ki15 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_ki15 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_f5 = 4767 }
+	set_variable = { global.tech_ay@ad_chi_tech_f5 = 1345 }
+	set_variable = { global.tech_py@ad_chi_tech_f5 = 1429 }
+	set_variable = { global.tech_engine@ad_chi_tech_f5 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_f5 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_c46 = 5117 }
+	set_variable = { global.tech_ay@ad_chi_tech_c46 = 1205 }
+	set_variable = { global.tech_py@ad_chi_tech_c46 = 1289 }
+	set_variable = { global.tech_engine@ad_chi_tech_c46 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_c46 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_12Xbrs = 1194 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_12Xbrs = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_12Xbrs = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_12Xbrs = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_12Xbrs = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_mg_MAC31 = 292 }
+	set_variable = { global.tech_ay@ad_tech_chi_mg_MAC31 = 234 }
+	set_variable = { global.tech_py@ad_tech_chi_mg_MAC31 = 306 }
+	set_variable = { global.tech_engine@ad_tech_chi_mg_MAC31 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_mg_MAC31 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_cannon_hispano = 292 }
+	set_variable = { global.tech_ay@ad_tech_chi_cannon_hispano = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_cannon_hispano = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_cannon_hispano = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_cannon_hispano = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_mercury_IX = 1194 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_mercury_IX = 654 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_mercury_IX = 726 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_mercury_IX = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_mercury_IX = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_R1820_F53 = 1544 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_R1820_F53 = 374 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_R1820_F53 = 446 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_R1820_F53 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_R1820_F53 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_mg_browning_77 = 362 }
+	set_variable = { global.tech_ay@ad_tech_chi_mg_browning_77 = 234 }
+	set_variable = { global.tech_py@ad_tech_chi_mg_browning_77 = 306 }
+	set_variable = { global.tech_engine@ad_tech_chi_mg_browning_77 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_mg_browning_77 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_bomb_50lb = 642 }
+	set_variable = { global.tech_ay@ad_tech_chi_bomb_50lb = 234 }
+	set_variable = { global.tech_py@ad_tech_chi_bomb_50lb = 306 }
+	set_variable = { global.tech_engine@ad_tech_chi_bomb_50lb = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_bomb_50lb = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_bomb_100lb = 642 }
+	set_variable = { global.tech_ay@ad_tech_chi_bomb_100lb = 374 }
+	set_variable = { global.tech_py@ad_tech_chi_bomb_100lb = 446 }
+	set_variable = { global.tech_engine@ad_tech_chi_bomb_100lb = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_bomb_100lb = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_mg_browning_762 = 432 }
+	set_variable = { global.tech_ay@ad_tech_chi_mg_browning_762 = 234 }
+	set_variable = { global.tech_py@ad_tech_chi_mg_browning_762 = 306 }
+	set_variable = { global.tech_engine@ad_tech_chi_mg_browning_762 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_mg_browning_762 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_h81a2 = 1617 }
+	set_variable = { global.tech_ay@ad_chi_tech_h81a2 = 925 }
+	set_variable = { global.tech_py@ad_chi_tech_h81a2 = 1009 }
+	set_variable = { global.tech_engine@ad_chi_tech_h81a2 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_h81a2 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_v1710_33 = 1544 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_v1710_33 = 934 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_v1710_33 = 1006 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_v1710_33 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_v1710_33 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_mg_browning_127 = 432 }
+	set_variable = { global.tech_ay@ad_tech_chi_mg_browning_127 = 794 }
+	set_variable = { global.tech_py@ad_tech_chi_mg_browning_127 = 866 }
+	set_variable = { global.tech_engine@ad_tech_chi_mg_browning_127 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_mg_browning_127 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_bomb_500lb = 642 }
+	set_variable = { global.tech_ay@ad_tech_chi_bomb_500lb = 794 }
+	set_variable = { global.tech_py@ad_tech_chi_bomb_500lb = 866 }
+	set_variable = { global.tech_engine@ad_tech_chi_bomb_500lb = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_bomb_500lb = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r2800_59 = 1544 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r2800_59 = 1354 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r2800_59 = 1426 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r2800_59 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r2800_59 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_bomb_1000lb = 642 }
+	set_variable = { global.tech_ay@ad_tech_chi_bomb_1000lb = 1074 }
+	set_variable = { global.tech_py@ad_tech_chi_bomb_1000lb = 1146 }
+	set_variable = { global.tech_engine@ad_tech_chi_bomb_1000lb = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_bomb_1000lb = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_rocket_m8 = 852 }
+	set_variable = { global.tech_ay@ad_tech_chi_rocket_m8 = 1074 }
+	set_variable = { global.tech_py@ad_tech_chi_rocket_m8 = 1146 }
+	set_variable = { global.tech_engine@ad_tech_chi_rocket_m8 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_rocket_m8 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_rocket_ros82 = 852 }
+	set_variable = { global.tech_ay@ad_tech_chi_rocket_ros82 = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_rocket_ros82 = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_rocket_ros82 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_rocket_ros82 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_rocket_ros132 = 852 }
+	set_variable = { global.tech_ay@ad_tech_chi_rocket_ros132 = 654 }
+	set_variable = { global.tech_py@ad_tech_chi_rocket_ros132 = 726 }
+	set_variable = { global.tech_engine@ad_tech_chi_rocket_ros132 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_rocket_ros132 = 0 }
+	set_variable = { global.tech_ax@ad_chi_tech_cw21 = 1967 }
+	set_variable = { global.tech_ay@ad_chi_tech_cw21 = 785 }
+	set_variable = { global.tech_py@ad_chi_tech_cw21 = 869 }
+	set_variable = { global.tech_engine@ad_chi_tech_cw21 = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_cw21 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1820_g5 = 1894 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1820_g5 = 794 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1820_g5 = 866 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1820_g5 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1820_g5 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1830_s3c4g = 1894 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1830_s3c4g = 1074 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1830_s3c4g = 1146 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1830_s3c4g = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1830_s3c4g = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1830_57 = 1894 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1830_57 = 1214 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1830_57 = 1286 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1830_57 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1830_57 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1820_g3 = 1894 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1820_g3 = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1820_g3 = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1820_g3 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1820_g3 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_v1650_7 = 1894 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_v1650_7 = 1494 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_v1650_7 = 1566 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_v1650_7 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_v1650_7 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_bmw_132 = 2244 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_bmw_132 = 234 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_bmw_132 = 306 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_bmw_132 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_bmw_132 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1820_f53_v11 = 2244 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1820_f53_v11 = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1820_f53_v11 = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1820_f53_v11 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1820_f53_v11 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r2600 = 2244 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r2600 = 654 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r2600 = 726 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r2600 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r2600 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1820_g3_b = 2594 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1820_g3_b = 374 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1820_g3_b = 446 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1820_g3_b = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1820_g3_b = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r2600_13 = 2594 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r2600_13 = 1214 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r2600_13 = 1286 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r2600_13 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r2600_13 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_bmw_vi = 2944 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_bmw_vi = 374 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_bmw_vi = 446 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_bmw_vi = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_bmw_vi = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_kasei_25 = 2944 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_kasei_25 = 1634 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_kasei_25 = 1706 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_kasei_25 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_kasei_25 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1830_65 = 3294 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1830_65 = 1494 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1830_65 = 1566 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1830_65 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1830_65 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_kotobuki_2 = 3644 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_kotobuki_2 = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_kotobuki_2 = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_kotobuki_2 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_kotobuki_2 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_sakae_12 = 3644 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_sakae_12 = 1074 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_sakae_12 = 1146 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_sakae_12 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_sakae_12 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_sakae_21 = 3644 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_sakae_21 = 1634 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_sakae_21 = 1706 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_sakae_21 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_sakae_21 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r1830_92 = 4344 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r1830_92 = 1214 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r1830_92 = 1286 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r1830_92 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r1830_92 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_ha_8 = 4694 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_ha_8 = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_ha_8 = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_ha_8 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_ha_8 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_v1710_33_b = 4694 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_v1710_33_b = 1354 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_v1710_33_b = 1426 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_v1710_33_b = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_v1710_33_b = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_r2800_51 = 5044 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_r2800_51 = 1214 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_r2800_51 = 1286 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_r2800_51 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_r2800_51 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_cxp_jet = 1544 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_cxp_jet = 1774 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_cxp_jet = 1846 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_cxp_jet = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_cxp_jet = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_cannon_30mm = 292 }
+	set_variable = { global.tech_ay@ad_tech_chi_cannon_30mm = 1774 }
+	set_variable = { global.tech_py@ad_tech_chi_cannon_30mm = 1846 }
+	set_variable = { global.tech_engine@ad_tech_chi_cannon_30mm = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_cannon_30mm = 1 }
+	set_variable = { global.tech_ax@ad_chi_tech_b5n = 4067 }
+	set_variable = { global.tech_ay@ad_chi_tech_b5n = 505 }
+	set_variable = { global.tech_py@ad_chi_tech_b5n = 589 }
+	set_variable = { global.tech_engine@ad_chi_tech_b5n = 0 }
+	set_variable = { global.tech_no_research_ui@ad_chi_tech_b5n = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_engine_hikari_3 = 3994 }
+	set_variable = { global.tech_ay@ad_tech_chi_engine_hikari_3 = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_engine_hikari_3 = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_engine_hikari_3 = 1 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_engine_hikari_3 = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_bomb_250lb = 642 }
+	set_variable = { global.tech_ay@ad_tech_chi_bomb_250lb = 514 }
+	set_variable = { global.tech_py@ad_tech_chi_bomb_250lb = 586 }
+	set_variable = { global.tech_engine@ad_tech_chi_bomb_250lb = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_bomb_250lb = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_bomb_2000lb = 642 }
+	set_variable = { global.tech_ay@ad_tech_chi_bomb_2000lb = 1354 }
+	set_variable = { global.tech_py@ad_tech_chi_bomb_2000lb = 1426 }
+	set_variable = { global.tech_engine@ad_tech_chi_bomb_2000lb = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_bomb_2000lb = 0 }
+	set_variable = { global.tech_ax@ad_tech_chi_depth_charge = 852 }
+	set_variable = { global.tech_ay@ad_tech_chi_depth_charge = 1214 }
+	set_variable = { global.tech_py@ad_tech_chi_depth_charge = 1286 }
+	set_variable = { global.tech_engine@ad_tech_chi_depth_charge = 0 }
+	set_variable = { global.tech_no_research_ui@ad_tech_chi_depth_charge = 0 }
 }

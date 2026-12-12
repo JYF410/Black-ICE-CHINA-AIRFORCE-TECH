@@ -34,6 +34,24 @@ spriteTypes = {
 		name = "GFX_technology_chinaair_folder_special_project_small_available_item_bg"
 		textureFile = "gfx/interface/techtree/technology_special_project_small_available_item_bg.dds"
 	}
+	# 小格特殊工程底色·已研究（原来缺失 → 研发完成后引擎找不到，回退成大卡片）
+	spriteType = {
+		name = "GFX_technology_chinaair_folder_special_project_small_researched_item_bg"
+		textureFile = "gfx/interface/techtree/technology_special_project_small_researched_item_bg.dds"
+	}
+	# 大卡特殊工程底色·可用 / 不可用 / 已研究（备用，防止任何状态下回退）
+	spriteType = {
+		name = "GFX_technology_chinaair_folder_special_project_available_item_bg"
+		textureFile = "gfx/interface/techtree/technology_special_project_big_available_item_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_technology_chinaair_folder_special_project_unavailable_item_bg"
+		textureFile = "gfx/interface/techtree/technology_special_project_big_unavailable_item_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_technology_chinaair_folder_special_project_researched_item_bg"
+		textureFile = "gfx/interface/techtree/technology_special_project_big_researched_item_bg.dds"
+	}
 
 	### 二、事件配图
 	# 旧版提示图（已停用，留档）
@@ -45,6 +63,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_chi_air_intro"
 		textureFile = "gfx/event_pictures/chi_air_intro.png"
+	}
+	# 重型航空机炮特殊工程图标（161×98，工程卡用；科技图标见 ad_chi_equipment_icons.gfx）
+	spriteType = {
+		name = "GFX_sp_air_heavy_cannon"
+		textureFile = "gfx/interface/special_project/project_icons/sp_air_heavy_cannon.png"
 	}
 
 	### 三、起始科技（中华民国空军）

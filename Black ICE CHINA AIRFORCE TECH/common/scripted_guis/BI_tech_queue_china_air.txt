@@ -125,14 +125,17 @@ BI_tech_queue_chinaair_folder = {
 			
 			active = {
 				image = "[GetResearchActiveOverlay]"
-				x = tx
-				y = ty
+				# 逐科技坐标：在 ad_research_array_CHI.txt 里按 小格/大卡 各自算好
+				# （global.tech_ax / tech_ay），这里直接引用，避免作用域差异导致漂移
+				x = global.tech_ax@var:v
+				y = global.tech_ay@var:v
 			}
 			progress = {
 				image = "[GetResearchActiveProgress]"
 				frame = ROOT.research_progress@var:v
-				x = tx
-				y = py
+				# 进度条吸附在图标下沿：y = global.tech_py（数组里按 py = ay + 图标高 算好，小格 72 / 大卡 84）
+				x = global.tech_ax@var:v
+				y = global.tech_py@var:v
 			}
 		}
 		
@@ -398,23 +401,41 @@ BI_tech_queue_chinaair_folder = {
 					}
 				}
 			}
-			#天数气泡/箭头位置：小方格(配件, tech_small=1) 与 大卡片(飞机, tech_small=0) 分开偏移
-			#注意：判断必须用 global.tech_small（数组里真实存在），不能用 tech_unlocks —— 本模组没生成那个数组
-			#dx/dy = 天数，qx/qy = 箭头；负数向左、正数向右
+			#天数气泡/箭头位置：发动机 / 其它小格 / 大卡 三段分开偏移
+			#注意：判断必须用数组里真实存在的变量（tech_engine / tech_small），不能用 tech_unlocks
+			#dx/dy = 天数，qx/qy = 箭头；负数向左上、正数向右下
 			days_click_enabled = {
+				# 研发中高亮/进度条不走这里，它们用数组里的 tech_ax / ay / py
 				if = {
+					limit = { check_variable = { global.tech_engine@var:v > 0 } }
+					#====== 发动机小格：发动机专用的微调区 ======
+					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -115 } }   #发动机 天数
+					set_temp_variable = { dy = { value = global.tech_y@var:v  add = -2 } }
+					set_temp_variable = { qx = { value = global.tech_x@var:v  add = -72 } }    #发动机 箭头
+					set_temp_variable = { qy = { value = global.tech_y@var:v  add = -4 } }
+				}
+				else_if = {
 					limit = { check_variable = { global.tech_small@var:v > 0 } }
-					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -110 } }   #小格天数：贴左下
-					set_temp_variable = { dy = { value = global.tech_y@var:v  add = 0 } }
-					set_temp_variable = { qx = { value = global.tech_x@var:v  add = -71 } }    #小格箭头：贴右下
+					#====== 其它配件小格（枪炮 / 炸弹 / 火箭 / 鱼雷 / 深弹）======
+					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -105 } }   #小格天数：贴左下
+					set_temp_variable = { dy = { value = global.tech_y@var:v  add = -2 } }
+					set_temp_variable = { qx = { value = global.tech_x@var:v  add = -65 } }    #小格箭头：贴右下
 					set_temp_variable = { qy = { value = global.tech_y@var:v  add = -4 } }
 				}
 				else = {
-					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -170 } }   #大卡天数：贴左下
+					#====== 飞机大卡 ======
+					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -179 } }   #大卡天数：贴左下
 					set_temp_variable = { dy = { value = global.tech_y@var:v  add = 4 } }
-					set_temp_variable = { qx = { value = global.tech_x@var:v  add = 0 } }      #大卡箭头：贴右下边缘
+					set_temp_variable = { qx = { value = global.tech_x@var:v  add = -8 } }      #大卡箭头：贴右下边缘
 					set_temp_variable = { qy = { value = global.tech_y@var:v  add = 0 } }
 				}
+			}
+			#特殊工程科技（如 30mm 阿登机炮）：由特殊工程解锁，不显示天数气泡和加队列箭头
+			days_visible = {
+				check_variable = { global.tech_no_research_ui@var:v < 1 }
+			}
+			add_to_queue_visible = {
+				check_variable = { global.tech_no_research_ui@var:v < 1 }
 			}
 			bonus_visible = {
 				ui_research_bonus = yes

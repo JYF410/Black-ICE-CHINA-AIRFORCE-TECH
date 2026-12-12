@@ -587,6 +587,121 @@ limit = { check_variable = { global.tech_unlocks@var:v^num > 0 } }
 
 ---
 
+### 7.5 研发中高亮 / 进度条 / 天数 / 箭头 的最终定位方案（2026-12-13 调准，数值已验证）
+
+> 这是 7.4 的续篇：7.4 解决「天数 + 箭头」，本节补上「研发中高亮（active）」和「进度条（progress）」，
+> 并记下两类元素**求值时机不同**导致的大坑，以及 8px 的 gridbox 差异。
+
+#### 7.5.1 四个元素分别是什么
+
+| 元素 | 在脚本 GUI 里的名字 | 贴图 | 尺寸 |
+|---|---|---|---|
+| 研发中高亮（旋转光圈） | `active`（**types**） | `research_active.dds` / `..._small.dds` | 大卡 203×84、小格 72×72 |
+| 研发进度条 | `progress`（**types**） | `GFX_research_active_progressbar_long` | 203×6 |
+| 天数气泡 | `days`（**properties**） | `GFX_research_time_bg` | 约 40×20 |
+| 加队列箭头 | `add_to_queue`（**properties**） | `GFX_focus_queue_add` | 约 30×30 |
+
+#### 7.5.2 关键区别：types 和 properties 求值时机不同
+
+这是踩了十几轮才确定的结论：
+
+- **`properties`（days / add_to_queue）**：可以在 `days_click_enabled` 里用 `set_temp_variable` 算 `dx/dy/qx/qy`，
+  然后 `x = dx` 直接生效，**按条目逐次求值**。
+- **`types`（active / progress）**：**不读**那些临时变量。写 `x = ax` 会拿到 0 或别的科技残留值，
+  表现为「气泡跑到页面左上角 / 左中，而且每个科技位置都不一样」。
+- `types` 的 x/y 是**窗口绝对坐标**（写 `0` = 整页左上角），所以必须给它**每个科技自己的绝对坐标**。
+
+#### 7.5.3 最终方案：数组里逐科技预存绝对坐标
+
+在 `history/units/ad_research_array_CHI.txt` 里，给 71 个科技各写 4 个变量：
+
+```chi
+	set_variable = { global.tech_ax@<科技> = <tech_x - 偏移> }   # active 高亮的 x
+	set_variable = { global.tech_ay@<科技> = <tech_y - 偏移> }   # active 高亮的 y
+	set_variable = { global.tech_py@<科技> = <tech_y - 偏移> }   # progress 进度条的 y
+	set_variable = { global.tech_engine@<科技> = 0/1 }           # 是否发动机（供 days 分支用）
+```
+
+`types` 里：
+
+```chi
+			active = {
+				image = "[GetResearchActiveOverlay]"
+				x = global.tech_ax@var:v
+				y = global.tech_ay@var:v
+			}
+			progress = {
+				image = "[GetResearchActiveProgress]"
+				frame = ROOT.research_progress@var:v
+				x = global.tech_ax@var:v
+				y = global.tech_py@var:v
+			}
+```
+
+`properties` 里（天数 / 箭头）走 `days_click_enabled` 的三段分支：
+
+```chi
+			days_click_enabled = {
+				if = {      # 发动机（靠 tech_engine 判定）
+					limit = { check_variable = { global.tech_engine@var:v > 0 } }
+					set_temp_variable = { dx = { value = global.tech_x@var:v  add = -108 } }
+					set_temp_variable = { dy = { value = global.tech_y@var:v  add = -2 } }
+					set_temp_variable = { qx = { value = global.tech_x@var:v  add = -75 } }
+					set_temp_variable = { qy = { value = global.tech_y@var:v  add = -4 } }
+				}
+				else_if = { # 其它配件小格
+					limit = { check_variable = { global.tech_small@var:v > 0 } }
+					... dx -108 / dy -2 / qx -70 / qy -4
+				}
+				else = {    # 飞机大卡
+					... dx -180 / dy +4 / qx -8 / qy 0
+				}
+			}
+```
+
+#### 7.5.4 最终数值（实测对齐，直接用）
+
+| 类别 | 数量 | active `ax` | active `ay` | progress `py` | 天数 `dx/dy` | 箭头 `qx/qy` |
+|---|---|---|---|---|---|---|
+| 发动机小格 | 27 | `tech_x − 113` | `tech_y − 71` | **`ay + 72`**（= `tech_y + 1`） | `-108 / -2` | `-75 / -4` |
+| 其它配件小格 | 16 | `tech_x − 105` | `tech_y − 71` | **`ay + 72`**（= `tech_y + 1`） | `-108 / -2` | `-70 / -4` |
+| 飞机大卡 | 28 | `tech_x − 180` | `tech_y − 80` | **`ay + 84`**（= `tech_y + 4`） | `-180 / +4` | `-8 / 0` |
+
+> **进度条用「吸附」而不是硬编码**：`py = ay + 图标高`（小格 72、大卡 84），
+> 这样进度条顶边永远贴着图标下沿；将来改 `ay` 或换图标尺寸，进度条会自动跟随，不用重调。
+> 实测效果：红色进度条正好压在图标的底边上。
+
+> 注意 `tech_x` 是图标/卡片的**右边缘**，`tech_y` 是**基线**，所以减去的是「宽度 + 少量内边距」，不是正好等于图标宽高。
+
+#### 7.5.5 8px 的坑：gridbox 的 `position.x`
+
+调节过程中发现「发动机小格的气泡比其它小格偏右 5~8px」，最后定位到 **gridbox 的 position.x**：
+
+| 类型 | gridbox `position.x` | 数量 |
+|---|---|---|
+| 飞机大卡 | **182** | 27 |
+| 发动机 / 枪炮 / 炸弹等小格 | **190** | 44 |
+
+- 两类天生差 **8px**，这就是「发动机比其它小格偏 8px」的根源（靠 anchor 多减 8 才对上）。
+- **CW-21「恶魔」和霍克 H-81A-2 曾经误写成 190**（它们是飞机，应当 182），
+  表现就是「这两个科技的气泡单独偏左 8px，像是没跟着一起调」——已修正。
+- **铁律**：新增飞机 → gridbox 用 `x = 182`；新增配件 → `x = 190`。
+
+#### 7.5.6 校验清单（改完这四类元素后必查）
+
+1. `ad_research_array_CHI.txt` 里 `tech_ax / tech_ay / tech_py` 各 71 条，`tech_engine` 71 条（其中 27 条 = 1）；
+2. `countrytechtreeview.gui` 的 chinaair_folder 内：x=182 的 gridbox 数量 = 飞机数，x=190 = 小格数；
+3. `days_click_enabled` 是 `if(tech_engine) → else_if(tech_small) → else` 三段；
+4. `types` 的 `active/progress` 只引用 `global.tech_ax/ay/py`，**不要**引用临时变量；
+5. 数组改动要**新开一局**才生效（scripted GUI 部分不用重启）。
+
+> 📄 本节的完整反思、五个误区、新增科技的操作清单与排查决策树，
+> 见 **`_DSH/覆盖层定位-反思与新增科技清单.md`**。
+> 新增科技后只需跑一次 **`python _DSH/gen_overlay_anchors.py`** 自动补齐 `tech_ax/ay/py/engine`。
+
+---
+
+
 ## 八、P-47D-23-RA 实例（速查）
 
 | 项目 | 值 |

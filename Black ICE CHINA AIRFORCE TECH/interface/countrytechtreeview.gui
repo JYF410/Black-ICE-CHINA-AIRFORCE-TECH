@@ -13796,7 +13796,7 @@ guiTypes = {
 			}
 			#20mm西斯帕诺HS.404机炮
 			gridboxtype = {
-				name = "ad_tech_chi_cannon_hispano_1_1x_tree"
+				name = "ad_tech_chi_cannon_hispano_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -13867,7 +13867,7 @@ guiTypes = {
 			#霍克H-81A-2多用途战斗机
 			gridboxtype = {
 				name = "ad_chi_tech_h81a2_tree"
-				position = { x = 190 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
@@ -13916,7 +13916,7 @@ guiTypes = {
 			#寇蒂斯CW-21“恶魔”战斗机
 			gridboxtype = {
 				name = "ad_chi_tech_cw21_tree"
-				position = { x = 190 y = 172 }
+				position = { x = 182 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}

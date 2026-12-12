@@ -529,7 +529,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#莱特旋风R-1820-G3发动机
 	ad_tech_chi_engine_r1820_g3 = {
 		enable_equipment_modules = {
@@ -603,7 +602,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#莱特旋风R-1820-G5发动机
 	ad_tech_chi_engine_r1820_g5 = {
 		enable_equipment_modules = {
@@ -681,7 +679,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#普惠R-1830-33双黄蜂发动机
 	ad_tech_chi_engine_r1830_s3c4g = {
 		enable_equipment_modules = {
@@ -762,7 +759,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#普惠R-1830-57双黄蜂发动机
 	ad_tech_chi_engine_r1830_57 = {
 		enable_equipment_modules = {
@@ -836,7 +832,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#帕卡德V-1650-7梅林发动机
 	ad_tech_chi_engine_v1650_7 = {
 		enable_equipment_modules = {
@@ -865,7 +860,6 @@ technologies = {
 	##########################################################################################################################
 	##  CAS机
 	##########################################################################################################################
-	#Hs123 A-1
 	#亨舍尔Hs123俯冲轰炸机
 	ad_chi_tech_hs123 = {
 		allow = {
@@ -889,7 +883,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		research_cost = 1.05
+		research_cost = 0.75
 		start_year = 1935
 		folder = {
 			name = chinaair_folder
@@ -907,7 +901,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#宝马132Dc发动机
 	ad_tech_chi_engine_bmw_132 = {
 		enable_equipment_modules = {
@@ -933,7 +926,6 @@ technologies = {
 		}
 	}
 
-	#A-19
 	#伏尔梯V-11攻击机
 	ad_chi_tech_v11 = {
 		allow = {
@@ -977,7 +969,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#莱特旋风R-1820-F53发动机
 	ad_tech_chi_engine_r1820_f53_v11 = {
 		enable_equipment_modules = {
@@ -1003,7 +994,6 @@ technologies = {
 		}
 	}
 
-	#A-31
 	#伏尔梯V-12D攻击机
 	ad_chi_tech_v12d = {
 		allow = {
@@ -1044,7 +1034,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#莱特旋风R-2600发动机
 	ad_tech_chi_engine_r2600 = {
 		enable_equipment_modules = {
@@ -1708,7 +1697,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#普惠R-1830-92发动机
 	ad_tech_chi_engine_r1830_92 = {
 		enable_equipment_modules = {
@@ -1775,7 +1763,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#三菱Ha-8发动机
 	ad_tech_chi_engine_ha_8 = {
 		enable_equipment_modules = {
@@ -1841,7 +1828,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#艾里逊V-1710-33发动机
 	ad_tech_chi_engine_v1710_33_b = {
 		enable_equipment_modules = {
@@ -1905,7 +1891,6 @@ technologies = {
 			air_equipment
 		}
 	}
-
 	#普惠R-2800-51发动机
 	ad_tech_chi_engine_r2800_51 = {
 		enable_equipment_modules = {
@@ -1941,7 +1926,7 @@ technologies = {
 		}
 		force_use_small_tech_layout = yes
 		path = {
-			leads_to_tech = ad_tech_chi_cannon_hispano_1_1x
+			leads_to_tech = ad_tech_chi_cannon_hispano
 			research_cost_coeff = 1
 		}
 		research_cost = 0.27
@@ -1963,9 +1948,11 @@ technologies = {
 		}
 	}
 	#20mm西斯帕诺HS.404机炮
-	ad_tech_chi_cannon_hispano_1_1x = {
+	ad_tech_chi_cannon_hispano = {
 		enable_equipment_modules = {
-			ad_chi_cannon_hispano_1_1x
+			ad_chi_cannon_hispano_1x
+			ad_chi_cannon_hispano_2x
+			ad_chi_cannon_hispano_4x
 		}
 		force_use_small_tech_layout = yes
 		dependencies = {
@@ -1985,7 +1972,7 @@ technologies = {
 			factor = 1
 		}
 		on_research_complete = {
-			set_temp_variable = { tech = token:ad_tech_chi_cannon_hispano_1_1x }
+			set_temp_variable = { tech = token:ad_tech_chi_cannon_hispano }
 			on_air_tech_research_complete = yes
 		}
 
@@ -2081,11 +2068,12 @@ technologies = {
 			ad_chi_cannon_30mm_2x
 		}
 		allow = {
-			is_special_project_completed = sp:sp_air_heavy_cannon
+			# 前置：重型航空机炮特殊工程完成（用国家标志判定，避免引擎把它当特殊工程卡渲染）
+			has_country_flag = chi_air_30mm_cannon_unlocked
 		}
 		is_special_project_tech = yes
 		dependencies = {
-			ad_tech_chi_cannon_hispano_1_1x = 1
+			ad_tech_chi_cannon_hispano = 1
 		}
 		force_use_small_tech_layout = yes
 		research_cost = 1.30

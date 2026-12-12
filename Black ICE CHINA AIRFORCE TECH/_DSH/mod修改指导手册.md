@@ -105,38 +105,218 @@ tech_y = 165 + 70 × 年份索引
 
 ---
 
-## 五、天数 / 箭头 / 连线（v1 手册写错的地方）
+## 五、研发耗时（`tech_cost`）
+
+黑冰用的是一套**自定义科研系统**，科技要研究多少天，由研究数组里的 `tech_cost` 决定，不是科技块里的 `research_cost`。
+
+### 5.1 改哪里
+
+文件：`history/units/ad_research_array_CHI.txt`
+
+```chi
+	set_variable = { global.tech_cost@ad_chi_tech_hawk3 = 105 }    ← 需要的“研究点”，越大越慢
+	set_variable = { global.tech_date@ad_chi_tech_hawk3 = 1935 }   ← 启用年份，决定提前研究惩罚
+```
+
+### 5.2 它是怎么算的
+
+| 环节 | 位置 | 作用 |
+|---|---|---|
+| 每日进度累加 | `common/scripted_effects/dedicated_research_effects.txt` | 把研究速度加到 `current_research_progress` |
+| 完成判定 | 同上 | `当前进度 > global.tech_cost@<科技>` 即完成 |
+| 天数显示 | `common/scripted_localisation/00_scripted_localisation.txt` 的 `GetResearchDaysRemaining` | `(tech_cost − 当前进度) ÷ 有效速度 × 提前研究倍率` |
+
+所以改 `tech_cost` 会**同时改变实际耗时和图标上天数气泡的数字**。
+
+### 5.3 当前数值参考
+
+| `tech_cost` | 大致对象 |
+|---|---|
+| 100 ~ 107 | 起始科技、大部分飞机（`1.05 → 105` 的换算） |
+| 109 / 110 / 120 / 125 / 130 | 后期机型（P-51D、CXP-1001 等） |
+| 27 ~ 54 | 枪炮 / 炸弹 / 火箭等配件（便宜） |
+
+### 5.4 三种调法
+
+| 目标 | 做法 | 影响范围 |
+|---|---|---|
+| 单个科技快/慢 | 改那一条 `tech_cost` | 只影响它 |
+| 某一类统一调 | 该类所有 `tech_cost` × 系数 | 该类全部 |
+| 全模组统一基准 | 不动 `tech_cost`，改黑冰 `common/defines/00_defines.lua` 的 `RESEARCH_BASE_DAYS`（黑冰设为 100） | **全模组**，慎改 |
+
+### 5.5 注意事项
+
+1. **`tech_cost` 与科技块的 `research_cost` 要一致**
+   科技块里 `research_cost = 1.05` ⇔ 数组里 `tech_cost = 105`。黑冰自研系统只读数组那个，
+   只改一边会出现“显示与实际不符”。建议以数组为准，改完把技术块的值 ×100 对齐。
+2. **`tech_date` 决定提前研究惩罚**
+   `1943` 的科技在 1939 年硬研究会被加惩罚，实际天数远大于 `tech_cost`。
+   想放宽除了降 `tech_cost`，也可以提前 `tech_date`（同时改科技块 `start_year`）。
+3. **改完要新开一局**：数组只在开局 `on_startup` 加载，读旧档不生效。
+
+### 5.6 校验
+
+| 检查 | 期望 |
+|---|---|
+| `tech_cost` 条数 | 等于科技数（当前 71） |
+| `tech_date` 条数 | 等于科技数 |
+| 与 `research_cost × 100` | 抽样一致 |
+| 数组括号 | 0 |
+
+---
+
+## 六、天数 / 箭头 / 研发中高亮 / 进度条 / 连线
 
 | 元素 | 是什么 | 位置 | 能不能调 |
 |---|---|---|---|
 | **天数** | `days` 按钮（`GFX_research_time_bg`） | 图标左下 | 能，`dx/dy` |
 | **箭头** | `add_to_queue` 按钮（`GFX_focus_queue_add`） | 图标右下 | 能，`qx/qy` |
+| **研发中高亮** | `active`（旋转光圈） | 盖在图标上 | 能，逐科技 `tech_ax / tech_ay` |
+| **进度条** | `progress`（红色进度条） | 图标下沿 | 能，逐科技 `tech_py` |
 | **连线** | 引擎按 `path`/`dependencies` 画的线 | 图标之间 | **不能**，只能跟着图标走 |
 
-全部在 `common/scripted_guis/BI_tech_queue_china_air.txt` 的 `days_click_enabled` 里：
+### 6.1 两套机制（最容易搞混）
+
+| 元素 | 写在脚本 GUI 的 | 坐标从哪来 |
+|---|---|---|
+| 高亮 `active`、进度条 `progress` | `types` 段 | **数组里逐科技的** `global.tech_ax / tech_ay / tech_py` |
+| 天数 `days`、箭头 `add_to_queue` | `properties` 段 | `days_click_enabled` 里的临时变量 `dx/dy/qx/qy` |
+
+> `types` **不读** `days_click_enabled` 里设的临时变量，而且用的是**窗口绝对坐标**
+> （写 `0` 会跑到科技树页面左上角）。所以高亮和进度条必须用数组里预存好的坐标。
+
+### 6.2 天数 / 箭头：三段分支
+
+文件 `common/scripted_guis/BI_tech_queue_china_air.txt`：
 
 ```chi
-				if = {
-					limit = { check_variable = { global.tech_small@var:v > 0 } }   # 小格（配件）
-					dx = tech_x - 110    dy = tech_y + 0
-					qx = tech_x - 71     qy = tech_y - 4
+			days_click_enabled = {
+				if = {                      # 发动机
+					limit = { check_variable = { global.tech_engine@var:v > 0 } }
+					dx = tech_x - 108   dy = tech_y - 2
+					qx = tech_x - 75    qy = tech_y - 4
 				}
-				else = {                                                          # 大卡（飞机）
-					dx = tech_x - 170    dy = tech_y + 4
-					qx = tech_x - 0      qy = tech_y + 0
+				else_if = {                 # 其它配件小格
+					limit = { check_variable = { global.tech_small@var:v > 0 } }
+					dx = tech_x - 108   dy = tech_y - 2
+					qx = tech_x - 70    qy = tech_y - 4
 				}
+				else = {                    # 飞机大卡
+					dx = tech_x - 180   dy = tech_y + 4
+					qx = tech_x - 8     qy = tech_y + 0
+				}
+			}
 ```
 
-**几何依据**：大卡模板 `position=(-66,-7)`、`size=203×84`，所以卡片右边缘 = `tech_x`、
-左边缘 = `tech_x−203`；小格模板 `position=(0,0)`、`size=72×72`，基准不同，两套数值不能通用。
+### 6.3 高亮 / 进度条：数组锚点
 
-> ⚠️ **不要用 `tech_unlocks` 做天数/箭头的判断**：虽然本模组的研究数组已在 2026-12-12 补齐
-> `global.tech_unlocks@<科技>`（28 个科技 / 30 条，格式照 BI），但**新增科技时很容易忘记补**，
-> 一旦漏掉，那个科技又会掉进小格分支。所以判定统一用数组里必然存在的 `tech_small`。
+`history/units/ad_research_array_CHI.txt` 里每个科技 4 行：
+
+```chi
+	set_variable = { global.tech_ax@<科技> = <tech_x − 偏移> }   # 高亮/进度条的 x
+	set_variable = { global.tech_ay@<科技> = <tech_y − 偏移> }   # 高亮 y
+	set_variable = { global.tech_py@<科技> = <ay + 图标高> }      # 进度条：吸附图标下沿
+	set_variable = { global.tech_engine@<科技> = 0/1 }           # 是否发动机
+```
+
+**不要手算**，新增或改完科技后跑一次：
+
+```bash
+python _DSH/gen_overlay_anchors.py
+```
+
+它会按类别自动重算全部锚点（幂等，重复跑不改内容）。
+
+### 6.4 最终数值（实测对齐，勿随意改）
+
+| 类别 | `ax` | `ay` | `py` | 天数 `dx/dy` | 箭头 `qx/qy` |
+|---|---|---|---|---|---|
+| 发动机小格 | `tech_x − 113` | `tech_y − 71` | `ay + 72` | `−108 / −2` | `−75 / −4` |
+| 其它配件小格 | `tech_x − 105` | `tech_y − 71` | `ay + 72` | `−108 / −2` | `−70 / −4` |
+| 飞机大卡 | `tech_x − 180` | `tech_y − 80` | `ay + 84` | `−180 / +4` | `−8 / 0` |
+
+**几何依据**：大卡模板 `position=(-66,-7)`、`size=203×84`，卡片右边缘 = `tech_x`；
+小格模板 `size=72×72`，基准不同，两套数值不能通用。
+
+### 6.5 8px 的坑（gridbox）
+
+`countrytechtreeview.gui` 里每个科技的 gridbox 有 `position.x`：
+
+| 类型 | `position.x` |
+|---|---|
+| 飞机大卡 | **182** |
+| 发动机 / 枪炮 / 炸弹等小格 | **190** |
+
+两类天生差 8px。写错的后果就是「气泡整体偏 8px」或「只有某个科技偏」（例如 CW-21 曾误写成 190）。
+**新增飞机用 182，新增配件用 190。**
+
+### 6.6 排查顺序
+
+| 现象 | 先查 |
+|---|---|
+| 所有科技统一偏几像素 | **gridbox 的 `position.x`** |
+| 全跑到页面左上角 | `types` 又被写成临时变量或 0 |
+| 越靠右下偏得越多 | 坐标里混进了绝对 `tech_x` |
+| 只有某个科技偏 | 它自己的 gridbox x / 数组坐标 |
+| 只有某一类偏（如发动机） | 该类需要单独偏移 |
+
+> ⚠️ **不要用 `tech_unlocks` 做判断**：新增科技时很容易忘记补，漏了就会掉进错误分支。
+> 判定统一用 `tech_small`（小格/大卡）和 `tech_engine`（发动机）。
+
+### 6.7 特殊工程解锁的科技（如 30mm 阿登机炮）
+
+这类科技不靠普通研究，而是**特殊工程完成后直接授予**，写法照《黑冰中国坦克科技》：
+
+```chi
+	# ① 特殊工程：完成即授予科技
+	project_output = {
+		country_effects = {
+			set_country_flag = chi_air_30mm_cannon_unlocked
+			custom_override_tooltip = {
+				tooltip = tech_effect|ad_tech_chi_cannon_30mm
+				set_technology = {
+					ad_tech_chi_cannon_30mm = 1
+					popup = yes
+				}
+			}
+		}
+	}
+
+	# ② 科技块：只做前置保险，不要写 is_special_project_completed
+	ad_tech_chi_cannon_30mm = {
+		force_use_small_tech_layout = yes
+		allow = {
+			has_country_flag = chi_air_30mm_cannon_unlocked
+		}
+		...
+	}
+```
+
+**两个坑：**
+
+1. **特殊工程边框要 6 个底色 sprite，缺一个就会回退成大卡片**
+   引擎按命名约定查找：`GFX_technology_<文件夹>_special_project_[small_]<状态>_item_bg`，
+   状态有 **available / unavailable / researched** 三种，小格和大卡各一套：
+
+   | sprite | 贴图 |
+   |---|---|
+   | `..._special_project_small_available_item_bg` | `technology_special_project_small_available_item_bg.dds` |
+   | `..._special_project_small_unavailable_item_bg` | `technology_special_project_small_unavailable_item_bg.dds` |
+   | `..._special_project_small_researched_item_bg` | `technology_special_project_small_researched_item_bg.dds` |
+   | `..._special_project_available_item_bg` | `technology_special_project_big_available_item_bg.dds` |
+   | `..._special_project_unavailable_item_bg` | `technology_special_project_big_unavailable_item_bg.dds` |
+   | `..._special_project_researched_item_bg` | `technology_special_project_big_researched_item_bg.dds` |
+
+   **只定义前两个**（我们原来的情况），研发完成后引擎找不到 `researched` 那一张，
+   就会**回退到大卡片模板**——表现就是「研发完成后图标突然变成一个奇怪的长方形」。
+
+2. **这种科技不要写 `allow = { is_special_project_completed = ... }`**
+   工程完成时用 `set_technology` 直接授予即可（照坦克模组），科技块里用国家标志做保险。
+   天数气泡与加队列箭头由 `global.tech_no_research_ui` 隐藏（生成器自动标记）。
 
 ---
 
-## 六、编码规则（血泪）
+## 七、编码规则（血泪）
 
 | 文件 | 编码 | BOM |
 |---|---|---|
@@ -149,7 +329,7 @@ tech_y = 165 + 70 × 年份索引
 
 ---
 
-## 七、症状 → 原因对照
+## 八、症状 → 原因对照
 
 | 症状 | 先查什么 |
 |---|---|
@@ -167,7 +347,7 @@ tech_y = 165 + 70 × 年份索引
 
 ---
 
-## 八、校验速查（改完必跑）
+## 九、校验速查（改完必跑）
 
 1. 所有 `.txt/.gfx/.gui` 括号配平为 0
 2. 每个科技：数组 + gridbox + `_medium` 图标 + 本地化，四项齐全
@@ -180,7 +360,7 @@ tech_y = 165 + 70 × 年份索引
 
 ---
 
-## 九、绝对不要碰
+## 十、绝对不要碰
 
 - `Documents/Paradox Interactive/Hearts of Iron IV/mod/*.mod`、`dlc_load.json`（发布/启用由用户手动做）
 - 坦克模组 `3463196432` 的任何文件（它只含黑冰 + AD + 坦克，永远不含空军内容）
@@ -189,7 +369,7 @@ tech_y = 165 + 70 × 年份索引
 
 ---
 
-## 十、与 v1（PDF）的差异摘要
+## 十一、与 v1（PDF）的差异摘要
 
 | v1 说法 | 现状 |
 |---|---|

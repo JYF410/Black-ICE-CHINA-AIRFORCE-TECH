@@ -234,7 +234,7 @@ equipments = {
 			ad_airforce_motorkanone = { #发动机轴与机头前射武器
 				required = no
 				allowed_module_categories = {
-					ad_chi_cannon_hispano_1_1x #20mm西斯帕诺HS.404机炮×1
+					ad_chi_cannon_hispano_1x #20mm西斯帕诺HS.404机炮×1
 				}
 			}
 			ad_airforce_hardpoints = { #挂架
@@ -1285,7 +1285,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#伏尔梯V-11攻击机
 	ad_chi_v11_cas_equipment = {
 		year = 1937
@@ -1387,7 +1386,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#伏尔梯V-12D攻击机
 	ad_chi_v12d_cas_equipment = {
 		year = 1938
@@ -1490,7 +1488,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#马丁139WC轰炸机
 	ad_chi_martin139_light_bomber_equipment = {
 		year = 1936
@@ -1588,7 +1585,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#北美B-25C米切尔轰炸机
 	ad_chi_b25c_light_bomber_equipment = {
 		year = 1942
@@ -1685,7 +1681,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#亨克尔He111A轰炸机
 	ad_chi_he111a_medium_bomber_equipment = {
 		year = 1936
@@ -1784,7 +1779,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#三菱G4M2一式陆攻
 	ad_chi_g4m2_medium_bomber_equipment = {
 		year = 1945
@@ -1882,7 +1876,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#联合B-24J解放者轰炸机
 	ad_chi_b24j_strategic_bomber_equipment = {
 		year = 1944
@@ -1980,7 +1973,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#三菱A5M九六式舰战
 	ad_chi_a5m_cv_fighter_equipment = {
 		year = 1937
@@ -2078,7 +2070,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#三菱A6M2零式舰战二一型
 	ad_chi_a6m2_cv_fighter_equipment = {
 		year = 1941
@@ -2177,7 +2168,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#三菱A6M3零式舰战三二型
 	ad_chi_a6m3_cv_fighter_equipment = {
 		year = 1945
@@ -2276,7 +2266,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#联合PBY-5卡特琳娜水上飞机
 	ad_chi_pby5_float_plane_equipment = {
 		year = 1942
@@ -2374,7 +2363,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#三菱Ki-15九七式司令部侦察机
 	ad_chi_ki15_scout_equipment = {
 		year = 1937
@@ -2469,7 +2457,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#洛克希德F-5闪电侦察机
 	ad_chi_f5_scout_equipment = {
 		year = 1943
@@ -2564,7 +2551,6 @@ equipments = {
 		module_count_limit = { module = ad_turbocharger count < 2 }
 		module_count_limit = { module = ad_baytank count < 1 }
 	}
-
 	#寇蒂斯C-46突击队员运输机
 	ad_chi_c46_transport_equipment = {
 		year = 1942
@@ -2691,38 +2677,30 @@ equipments = {
 			rubber = 2
 		}
 		module_slots = {
-			ad_airforce_body_weapon = { #机头武器：4×20mm 西斯帕诺 + 12.7mm
+			ad_airforce_body_weapon = {
 				required = no
 				allowed_module_categories = {
 					ad_chi_cannon_30mm_2x
-					ad_chi_cannon_hispano_4x
-					ad_chi_cannon_hispano_1_1x
-					ad_chi_mg_browning_127_1x
-					ad_chi_mg_browning_127_2x
+					ad_chi_cannon_hispano_2x
 				}
 			}
-			ad_airforce_wing_weapon = { #机翼武器：12.7mm
+			ad_airforce_wing_weapon = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_mg_browning_127_1x
-					ad_chi_mg_browning_127_2x
-					ad_chi_mg_browning_127_4x
+					ad_chi_cannon_hispano_2x
 				}
 			}
-			ad_airforce_motorkanone = { #发动机轴与机头前射武器
+			ad_airforce_motorkanone = {
 				required = no
 				allowed_module_categories = {
 					#
 				}
 			}
-			ad_airforce_hardpoints = { #挂架：炸弹与火箭
+			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_bomb_500lb_1x
 					ad_chi_bomb_1000lb_1x
-					ad_chi_bomb_1000lb_2x
-					ad_chi_rocket_m8_6x
-					ad_underwing_extra
+					ad_supercharger_none_type
 				}
 			}
 			ad_airforce_belt = inherit #弹链升级
@@ -2731,15 +2709,26 @@ equipments = {
 			ad_airforce_radio = inherit #无线电设备
 			ad_airforce_ergonomics = inherit #人机工效
 			ad_airforce_navigation = inherit #导航及测向
-			ad_airforce_propellers = inherit #螺旋桨
-			ad_airforce_powerplant = { #引擎：德温特5喷气发动机
+			ad_airforce_propellers = {
 				required = yes
 				allowed_module_categories = {
-					ad_chi_engine_cxp_jet
+					ad_air_air_radar_1
+					ad_air_air_radar_2
+				}
+			}
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_engine_cxp_jet #引擎：德温特5喷气发动机
 				}
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
-			ad_airforce_supercharger = inherit #增压器
+			ad_airforce_supercharger = {
+				required = no
+				allowed_module_categories = {
+					ad_supercharger_type
+				}
+			}
 			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
 			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
 			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
@@ -2752,9 +2741,9 @@ equipments = {
 				}
 			}
 		}
+		module_count_limit = { module = ad_chi_cannon_30mm_2x count < 2 }
+		module_count_limit = { module = ad_chi_cannon_hispano_2x count < 3 }
 		module_count_limit = { module = ad_chi_cannon_hispano_4x count < 2 }
-		module_count_limit = { module = ad_chi_mg_browning_127_4x count < 2 }
-		module_count_limit = { module = ad_chi_bomb_1000lb_2x count < 2 }
 		module_count_limit = { module = ad_armor_plate count < 2 }
 		module_count_limit = { module = ad_autopilot count < 2 }
 		module_count_limit = { module = ad_bombsight count < 2 }
@@ -2765,7 +2754,8 @@ equipments = {
 		module_count_limit = { module = ad_rato count < 2 }
 		module_count_limit = { module = ad_self_sealing_tank count < 2 }
 		module_count_limit = { module = ad_turbocharger count < 2 }
-		module_count_limit = { module = ad_baytank count < 1 }
+		module_count_limit = { module = ad_air_air_radar_1 count < 2 }
+		module_count_limit = { module = ad_air_air_radar_2 count < 2 }
 	}
 	#中岛B5N九七式爆击机
 	ad_chi_b5n_cas_equipment = {

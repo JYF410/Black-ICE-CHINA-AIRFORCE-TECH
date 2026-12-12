@@ -1,0 +1,1510 @@
+{
+"coords": {
+"tech_chi_aircraft": [
+2497,
+25,
+0
+],
+"ad_chi_tech_D510C": [
+1447,
+585,
+0
+],
+"ad_chi_tech_gladiator": [
+1447,
+725,
+0
+],
+"ad_chi_tech_hawk3": [
+1797,
+445,
+0
+],
+"ad_chi_tech_p47d": [
+1797,
+1425,
+0
+],
+"ad_chi_tech_CXP1001": [
+1797,
+1845,
+0
+],
+"ad_chi_tech_hawk75m": [
+2147,
+585,
+0
+],
+"ad_chi_tech_p66": [
+2147,
+1145,
+0
+],
+"ad_chi_tech_p43": [
+2147,
+1285,
+0
+],
+"ad_chi_tech_p51d": [
+2147,
+1565,
+0
+],
+"ad_chi_tech_a5m": [
+3897,
+585,
+0
+],
+"ad_chi_tech_a6m2": [
+3897,
+1145,
+0
+],
+"ad_chi_tech_a6m3": [
+3897,
+1705,
+0
+],
+"ad_chi_tech_hs123": [
+2497,
+305,
+0
+],
+"ad_chi_tech_v11": [
+2497,
+585,
+0
+],
+"ad_chi_tech_v12d": [
+2497,
+725,
+0
+],
+"ad_chi_tech_martin139": [
+2847,
+445,
+0
+],
+"ad_chi_tech_b25c": [
+2847,
+1285,
+0
+],
+"ad_chi_tech_he111a": [
+3197,
+445,
+0
+],
+"ad_chi_tech_g4m2": [
+3197,
+1705,
+0
+],
+"ad_chi_tech_b24j": [
+3547,
+1565,
+0
+],
+"ad_chi_tech_pby5": [
+4597,
+1285,
+0
+],
+"ad_chi_tech_ki15": [
+4947,
+585,
+0
+],
+"ad_chi_tech_f5": [
+4947,
+1425,
+0
+],
+"ad_chi_tech_c46": [
+5297,
+1285,
+0
+],
+"ad_tech_chi_engine_12Xbrs": [
+1307,
+585,
+1
+],
+"ad_tech_chi_mg_MAC31": [
+397,
+305,
+1
+],
+"ad_tech_chi_cannon_hispano": [
+397,
+585,
+1
+],
+"ad_tech_chi_engine_mercury_IX": [
+1307,
+725,
+1
+],
+"ad_tech_chi_engine_R1820_F53": [
+1657,
+445,
+1
+],
+"ad_tech_chi_mg_browning_77": [
+467,
+305,
+1
+],
+"ad_tech_chi_bomb_50lb": [
+747,
+305,
+1
+],
+"ad_tech_chi_bomb_100lb": [
+747,
+445,
+1
+],
+"ad_tech_chi_mg_browning_762": [
+537,
+305,
+1
+],
+"ad_chi_tech_h81a2": [
+1797,
+1005,
+0
+],
+"ad_tech_chi_engine_v1710_33": [
+1657,
+1005,
+1
+],
+"ad_tech_chi_mg_browning_127": [
+537,
+865,
+1
+],
+"ad_tech_chi_bomb_500lb": [
+747,
+865,
+1
+],
+"ad_tech_chi_engine_r2800_59": [
+1657,
+1425,
+1
+],
+"ad_tech_chi_bomb_1000lb": [
+747,
+1145,
+1
+],
+"ad_tech_chi_rocket_m8": [
+957,
+1145,
+1
+],
+"ad_tech_chi_rocket_ros82": [
+957,
+585,
+1
+],
+"ad_tech_chi_rocket_ros132": [
+957,
+725,
+1
+],
+"ad_chi_tech_cw21": [
+2147,
+865,
+0
+],
+"ad_tech_chi_engine_r1820_g5": [
+2007,
+865,
+1
+],
+"ad_tech_chi_engine_r1830_s3c4g": [
+2007,
+1145,
+1
+],
+"ad_tech_chi_engine_r1830_57": [
+2007,
+1285,
+1
+],
+"ad_tech_chi_engine_r1820_g3": [
+2007,
+585,
+1
+],
+"ad_tech_chi_engine_v1650_7": [
+2007,
+1565,
+1
+],
+"ad_tech_chi_engine_bmw_132": [
+2357,
+305,
+1
+],
+"ad_tech_chi_engine_r1820_f53_v11": [
+2357,
+585,
+1
+],
+"ad_tech_chi_engine_r2600": [
+2357,
+725,
+1
+],
+"ad_tech_chi_engine_r1820_g3_b": [
+2707,
+445,
+1
+],
+"ad_tech_chi_engine_r2600_13": [
+2707,
+1285,
+1
+],
+"ad_tech_chi_engine_bmw_vi": [
+3057,
+445,
+1
+],
+"ad_tech_chi_engine_kasei_25": [
+3057,
+1705,
+1
+],
+"ad_tech_chi_engine_r1830_65": [
+3407,
+1565,
+1
+],
+"ad_tech_chi_engine_kotobuki_2": [
+3757,
+585,
+1
+],
+"ad_tech_chi_engine_sakae_12": [
+3757,
+1145,
+1
+],
+"ad_tech_chi_engine_sakae_21": [
+3757,
+1705,
+1
+],
+"ad_tech_chi_engine_r1830_92": [
+4457,
+1285,
+1
+],
+"ad_tech_chi_engine_ha_8": [
+4807,
+585,
+1
+],
+"ad_tech_chi_engine_v1710_33_b": [
+4807,
+1425,
+1
+],
+"ad_tech_chi_engine_r2800_51": [
+5157,
+1285,
+1
+],
+"ad_tech_chi_engine_cxp_jet": [
+1657,
+1845,
+1
+],
+"ad_tech_chi_cannon_30mm": [
+397,
+1845,
+1
+],
+"ad_chi_tech_b5n": [
+4247,
+585,
+0
+],
+"ad_tech_chi_engine_hikari_3": [
+4107,
+585,
+1
+],
+"ad_tech_chi_bomb_250lb": [
+747,
+585,
+1
+],
+"ad_tech_chi_bomb_2000lb": [
+747,
+1425,
+1
+],
+"ad_tech_chi_depth_charge": [
+957,
+1285,
+1
+]
+},
+"anchors": {
+"tech_chi_aircraft": [
+2317,
+-55,
+29,
+0
+],
+"ad_chi_tech_D510C": [
+1267,
+505,
+589,
+0
+],
+"ad_chi_tech_gladiator": [
+1267,
+645,
+729,
+0
+],
+"ad_chi_tech_hawk3": [
+1617,
+365,
+449,
+0
+],
+"ad_chi_tech_p47d": [
+1617,
+1345,
+1429,
+0
+],
+"ad_chi_tech_CXP1001": [
+1617,
+1765,
+1849,
+0
+],
+"ad_chi_tech_hawk75m": [
+1967,
+505,
+589,
+0
+],
+"ad_chi_tech_p66": [
+1967,
+1065,
+1149,
+0
+],
+"ad_chi_tech_p43": [
+1967,
+1205,
+1289,
+0
+],
+"ad_chi_tech_p51d": [
+1967,
+1485,
+1569,
+0
+],
+"ad_chi_tech_a5m": [
+3717,
+505,
+589,
+0
+],
+"ad_chi_tech_a6m2": [
+3717,
+1065,
+1149,
+0
+],
+"ad_chi_tech_a6m3": [
+3717,
+1625,
+1709,
+0
+],
+"ad_chi_tech_hs123": [
+2317,
+225,
+309,
+0
+],
+"ad_chi_tech_v11": [
+2317,
+505,
+589,
+0
+],
+"ad_chi_tech_v12d": [
+2317,
+645,
+729,
+0
+],
+"ad_chi_tech_martin139": [
+2667,
+365,
+449,
+0
+],
+"ad_chi_tech_b25c": [
+2667,
+1205,
+1289,
+0
+],
+"ad_chi_tech_he111a": [
+3017,
+365,
+449,
+0
+],
+"ad_chi_tech_g4m2": [
+3017,
+1625,
+1709,
+0
+],
+"ad_chi_tech_b24j": [
+3367,
+1485,
+1569,
+0
+],
+"ad_chi_tech_pby5": [
+4417,
+1205,
+1289,
+0
+],
+"ad_chi_tech_ki15": [
+4767,
+505,
+589,
+0
+],
+"ad_chi_tech_f5": [
+4767,
+1345,
+1429,
+0
+],
+"ad_chi_tech_c46": [
+5117,
+1205,
+1289,
+0
+],
+"ad_tech_chi_engine_12Xbrs": [
+1194,
+514,
+586,
+1
+],
+"ad_tech_chi_mg_MAC31": [
+292,
+234,
+306,
+0
+],
+"ad_tech_chi_cannon_hispano": [
+292,
+514,
+586,
+0
+],
+"ad_tech_chi_engine_mercury_IX": [
+1194,
+654,
+726,
+1
+],
+"ad_tech_chi_engine_R1820_F53": [
+1544,
+374,
+446,
+1
+],
+"ad_tech_chi_mg_browning_77": [
+362,
+234,
+306,
+0
+],
+"ad_tech_chi_bomb_50lb": [
+642,
+234,
+306,
+0
+],
+"ad_tech_chi_bomb_100lb": [
+642,
+374,
+446,
+0
+],
+"ad_tech_chi_mg_browning_762": [
+432,
+234,
+306,
+0
+],
+"ad_chi_tech_h81a2": [
+1617,
+925,
+1009,
+0
+],
+"ad_tech_chi_engine_v1710_33": [
+1544,
+934,
+1006,
+1
+],
+"ad_tech_chi_mg_browning_127": [
+432,
+794,
+866,
+0
+],
+"ad_tech_chi_bomb_500lb": [
+642,
+794,
+866,
+0
+],
+"ad_tech_chi_engine_r2800_59": [
+1544,
+1354,
+1426,
+1
+],
+"ad_tech_chi_bomb_1000lb": [
+642,
+1074,
+1146,
+0
+],
+"ad_tech_chi_rocket_m8": [
+852,
+1074,
+1146,
+0
+],
+"ad_tech_chi_rocket_ros82": [
+852,
+514,
+586,
+0
+],
+"ad_tech_chi_rocket_ros132": [
+852,
+654,
+726,
+0
+],
+"ad_chi_tech_cw21": [
+1967,
+785,
+869,
+0
+],
+"ad_tech_chi_engine_r1820_g5": [
+1894,
+794,
+866,
+1
+],
+"ad_tech_chi_engine_r1830_s3c4g": [
+1894,
+1074,
+1146,
+1
+],
+"ad_tech_chi_engine_r1830_57": [
+1894,
+1214,
+1286,
+1
+],
+"ad_tech_chi_engine_r1820_g3": [
+1894,
+514,
+586,
+1
+],
+"ad_tech_chi_engine_v1650_7": [
+1894,
+1494,
+1566,
+1
+],
+"ad_tech_chi_engine_bmw_132": [
+2244,
+234,
+306,
+1
+],
+"ad_tech_chi_engine_r1820_f53_v11": [
+2244,
+514,
+586,
+1
+],
+"ad_tech_chi_engine_r2600": [
+2244,
+654,
+726,
+1
+],
+"ad_tech_chi_engine_r1820_g3_b": [
+2594,
+374,
+446,
+1
+],
+"ad_tech_chi_engine_r2600_13": [
+2594,
+1214,
+1286,
+1
+],
+"ad_tech_chi_engine_bmw_vi": [
+2944,
+374,
+446,
+1
+],
+"ad_tech_chi_engine_kasei_25": [
+2944,
+1634,
+1706,
+1
+],
+"ad_tech_chi_engine_r1830_65": [
+3294,
+1494,
+1566,
+1
+],
+"ad_tech_chi_engine_kotobuki_2": [
+3644,
+514,
+586,
+1
+],
+"ad_tech_chi_engine_sakae_12": [
+3644,
+1074,
+1146,
+1
+],
+"ad_tech_chi_engine_sakae_21": [
+3644,
+1634,
+1706,
+1
+],
+"ad_tech_chi_engine_r1830_92": [
+4344,
+1214,
+1286,
+1
+],
+"ad_tech_chi_engine_ha_8": [
+4694,
+514,
+586,
+1
+],
+"ad_tech_chi_engine_v1710_33_b": [
+4694,
+1354,
+1426,
+1
+],
+"ad_tech_chi_engine_r2800_51": [
+5044,
+1214,
+1286,
+1
+],
+"ad_tech_chi_engine_cxp_jet": [
+1544,
+1774,
+1846,
+1
+],
+"ad_tech_chi_cannon_30mm": [
+292,
+1774,
+1846,
+0
+],
+"ad_chi_tech_b5n": [
+4067,
+505,
+589,
+0
+],
+"ad_tech_chi_engine_hikari_3": [
+3994,
+514,
+586,
+1
+],
+"ad_tech_chi_bomb_250lb": [
+642,
+514,
+586,
+0
+],
+"ad_tech_chi_bomb_2000lb": [
+642,
+1354,
+1426,
+0
+],
+"ad_tech_chi_depth_charge": [
+852,
+1214,
+1286,
+0
+]
+},
+"gridbox": {
+"tech_chi_aircraft_tree": [
+190,
+172
+],
+"ad_chi_tech_D510C_tree": [
+182,
+172
+],
+"ad_chi_tech_gladiator_tree": [
+182,
+172
+],
+"ad_chi_tech_hawk3_tree": [
+182,
+172
+],
+"ad_chi_tech_hawk75m_tree": [
+182,
+172
+],
+"ad_chi_tech_p66_tree": [
+182,
+172
+],
+"ad_chi_tech_p43_tree": [
+182,
+172
+],
+"ad_chi_tech_p47d_tree": [
+182,
+172
+],
+"ad_chi_tech_p51d_tree": [
+182,
+172
+],
+"ad_chi_tech_CXP1001_tree": [
+182,
+172
+],
+"ad_chi_tech_a5m_tree": [
+182,
+172
+],
+"ad_chi_tech_a6m2_tree": [
+182,
+172
+],
+"ad_chi_tech_a6m3_tree": [
+182,
+172
+],
+"ad_chi_tech_b5n_tree": [
+182,
+172
+],
+"ad_chi_tech_hs123_tree": [
+182,
+172
+],
+"ad_chi_tech_v11_tree": [
+182,
+172
+],
+"ad_chi_tech_v12d_tree": [
+182,
+172
+],
+"ad_chi_tech_he111a_tree": [
+182,
+172
+],
+"ad_chi_tech_b25c_tree": [
+182,
+172
+],
+"ad_chi_tech_g4m2_tree": [
+182,
+172
+],
+"ad_chi_tech_martin139_tree": [
+182,
+172
+],
+"ad_chi_tech_b24j_tree": [
+182,
+172
+],
+"ad_chi_tech_pby5_tree": [
+182,
+172
+],
+"ad_chi_tech_ki15_tree": [
+182,
+172
+],
+"ad_chi_tech_f5_tree": [
+182,
+172
+],
+"ad_chi_tech_c46_tree": [
+182,
+172
+],
+"ad_tech_chi_engine_12Xbrs_tree": [
+190,
+172
+],
+"ad_tech_chi_cannon_hispano_tree": [
+190,
+172
+],
+"ad_tech_chi_mg_MAC31_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_mercury_IX_tree": [
+190,
+172
+],
+"ad_tech_chi_mg_browning_77_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_R1820_F53_tree": [
+190,
+172
+],
+"ad_tech_chi_mg_browning_762_tree": [
+190,
+172
+],
+"ad_tech_chi_mg_browning_127_tree": [
+190,
+172
+],
+"ad_tech_chi_bomb_50lb_tree": [
+190,
+172
+],
+"ad_tech_chi_bomb_100lb_tree": [
+190,
+172
+],
+"ad_tech_chi_bomb_500lb_tree": [
+190,
+172
+],
+"ad_chi_tech_h81a2_tree": [
+182,
+172
+],
+"ad_tech_chi_engine_v1710_33_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r2800_59_tree": [
+190,
+172
+],
+"ad_tech_chi_bomb_1000lb_tree": [
+190,
+172
+],
+"ad_tech_chi_rocket_m8_tree": [
+190,
+172
+],
+"ad_tech_chi_rocket_ros82_tree": [
+190,
+172
+],
+"ad_tech_chi_rocket_ros132_tree": [
+190,
+172
+],
+"ad_chi_tech_cw21_tree": [
+182,
+172
+],
+"ad_tech_chi_engine_r1820_g5_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1830_s3c4g_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1830_57_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1820_g3_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_v1650_7_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_bmw_132_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1820_f53_v11_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r2600_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1820_g3_b_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r2600_13_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_bmw_vi_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_kasei_25_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1830_65_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_kotobuki_2_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_sakae_12_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_sakae_21_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r1830_92_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_ha_8_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_v1710_33_b_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_r2800_51_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_cxp_jet_tree": [
+190,
+172
+],
+"ad_tech_chi_cannon_30mm_tree": [
+190,
+172
+],
+"ad_tech_chi_engine_hikari_3_tree": [
+190,
+172
+],
+"ad_tech_chi_bomb_250lb_tree": [
+190,
+172
+],
+"ad_tech_chi_bomb_2000lb_tree": [
+190,
+172
+],
+"ad_tech_chi_depth_charge_tree": [
+190,
+172
+]
+},
+"icons": [
+"GFX_ad_chi_cr_32_fighter_equipment_medium",
+"GFX_ad_chi_tech_CXP1001_medium",
+"GFX_ad_chi_tech_D510C_medium",
+"GFX_ad_chi_tech_a5m_medium",
+"GFX_ad_chi_tech_a6m2_medium",
+"GFX_ad_chi_tech_a6m3_medium",
+"GFX_ad_chi_tech_b24j_medium",
+"GFX_ad_chi_tech_b25c_medium",
+"GFX_ad_chi_tech_b5n_medium",
+"GFX_ad_chi_tech_c46_medium",
+"GFX_ad_chi_tech_cw21_medium",
+"GFX_ad_chi_tech_f5_medium",
+"GFX_ad_chi_tech_g4m2_medium",
+"GFX_ad_chi_tech_gladiator_medium",
+"GFX_ad_chi_tech_h81a2_medium",
+"GFX_ad_chi_tech_hawk3_medium",
+"GFX_ad_chi_tech_hawk75m_medium",
+"GFX_ad_chi_tech_he111a_medium",
+"GFX_ad_chi_tech_hs123_medium",
+"GFX_ad_chi_tech_ki15_medium",
+"GFX_ad_chi_tech_martin139_medium",
+"GFX_ad_chi_tech_p43_medium",
+"GFX_ad_chi_tech_p47d_medium",
+"GFX_ad_chi_tech_p51d_medium",
+"GFX_ad_chi_tech_p66_medium",
+"GFX_ad_chi_tech_pby5_medium",
+"GFX_ad_chi_tech_v11_medium",
+"GFX_ad_chi_tech_v12d_medium",
+"GFX_ad_chi_vought_o2u_export_equipment_medium",
+"GFX_ad_tech_chi_bomb_1000lb_medium",
+"GFX_ad_tech_chi_bomb_100lb_medium",
+"GFX_ad_tech_chi_bomb_2000lb_medium",
+"GFX_ad_tech_chi_bomb_250lb_medium",
+"GFX_ad_tech_chi_bomb_500lb_medium",
+"GFX_ad_tech_chi_bomb_50lb_medium",
+"GFX_ad_tech_chi_cannon_30mm_medium",
+"GFX_ad_tech_chi_cannon_hispano_medium",
+"GFX_ad_tech_chi_depth_charge_medium",
+"GFX_ad_tech_chi_engine_12Xbrs_medium",
+"GFX_ad_tech_chi_engine_R1820_F53_medium",
+"GFX_ad_tech_chi_engine_bmw_132_medium",
+"GFX_ad_tech_chi_engine_bmw_vi_medium",
+"GFX_ad_tech_chi_engine_cxp_jet_medium",
+"GFX_ad_tech_chi_engine_ha_8_medium",
+"GFX_ad_tech_chi_engine_hikari_3_medium",
+"GFX_ad_tech_chi_engine_kasei_25_medium",
+"GFX_ad_tech_chi_engine_kotobuki_2_medium",
+"GFX_ad_tech_chi_engine_mercury_IX_medium",
+"GFX_ad_tech_chi_engine_r1820_f53_v11_medium",
+"GFX_ad_tech_chi_engine_r1820_g3_b_medium",
+"GFX_ad_tech_chi_engine_r1820_g3_medium",
+"GFX_ad_tech_chi_engine_r1820_g5_medium",
+"GFX_ad_tech_chi_engine_r1830_57_medium",
+"GFX_ad_tech_chi_engine_r1830_65_medium",
+"GFX_ad_tech_chi_engine_r1830_92_medium",
+"GFX_ad_tech_chi_engine_r1830_s3c4g_medium",
+"GFX_ad_tech_chi_engine_r2600_13_medium",
+"GFX_ad_tech_chi_engine_r2600_medium",
+"GFX_ad_tech_chi_engine_r2800_51_medium",
+"GFX_ad_tech_chi_engine_r2800_59_medium",
+"GFX_ad_tech_chi_engine_sakae_12_medium",
+"GFX_ad_tech_chi_engine_sakae_21_medium",
+"GFX_ad_tech_chi_engine_v1650_7_medium",
+"GFX_ad_tech_chi_engine_v1710_33_b_medium",
+"GFX_ad_tech_chi_engine_v1710_33_medium",
+"GFX_ad_tech_chi_mg_MAC31_medium",
+"GFX_ad_tech_chi_mg_browning_127_medium",
+"GFX_ad_tech_chi_mg_browning_762_medium",
+"GFX_ad_tech_chi_mg_browning_77_medium",
+"GFX_ad_tech_chi_rocket_m8_medium",
+"GFX_ad_tech_chi_rocket_ros132_medium",
+"GFX_ad_tech_chi_rocket_ros82_medium",
+"GFX_tech_chi_aircraft_medium"
+],
+"loc": [
+"CHI_air_col_airgun",
+"CHI_air_col_bomb",
+"CHI_air_col_cas",
+"CHI_air_col_cv_cas",
+"CHI_air_col_cv_ftr",
+"CHI_air_col_fly_bts",
+"CHI_air_col_ftr",
+"CHI_air_col_l_bomber",
+"CHI_air_col_lit_ftr",
+"CHI_air_col_mr_ftr",
+"CHI_air_col_recon",
+"CHI_air_col_rokect",
+"CHI_air_col_strat_bomber",
+"CHI_air_col_tac_bomber",
+"CHI_air_col_trpt",
+"CHI_air_unlock.2.a",
+"CHI_air_unlock.2.d",
+"CHI_air_unlock.2.t",
+"ad_chi_D510C_fighter_equipment",
+"ad_chi_D510C_fighter_equipment_desc",
+"ad_chi_D510C_fighter_equipment_short",
+"ad_chi_a5m_cv_fighter_equipment",
+"ad_chi_a5m_cv_fighter_equipment_desc",
+"ad_chi_a5m_cv_fighter_equipment_short",
+"ad_chi_a6m2_cv_fighter_equipment",
+"ad_chi_a6m2_cv_fighter_equipment_desc",
+"ad_chi_a6m2_cv_fighter_equipment_short",
+"ad_chi_a6m3_cv_fighter_equipment",
+"ad_chi_a6m3_cv_fighter_equipment_desc",
+"ad_chi_a6m3_cv_fighter_equipment_short",
+"ad_chi_b24j_strategic_bomber_equipment",
+"ad_chi_b24j_strategic_bomber_equipment_desc",
+"ad_chi_b24j_strategic_bomber_equipment_short",
+"ad_chi_b25c_light_bomber_equipment",
+"ad_chi_b25c_light_bomber_equipment_desc",
+"ad_chi_b25c_light_bomber_equipment_short",
+"ad_chi_b5n_cas_equipment",
+"ad_chi_b5n_cas_equipment_desc",
+"ad_chi_b5n_cas_equipment_short",
+"ad_chi_b5n_torpedo_equipment",
+"ad_chi_b5n_torpedo_equipment_desc",
+"ad_chi_b5n_torpedo_equipment_short",
+"ad_chi_bomb_1000lb_1x",
+"ad_chi_bomb_1000lb_2x",
+"ad_chi_bomb_100lb_1x",
+"ad_chi_bomb_100lb_4x",
+"ad_chi_bomb_2000lb_1x",
+"ad_chi_bomb_250lb_1x",
+"ad_chi_bomb_250lb_2x",
+"ad_chi_bomb_250lb_4x",
+"ad_chi_bomb_500lb_1x",
+"ad_chi_bomb_500lb_2x",
+"ad_chi_bomb_50lb_1x",
+"ad_chi_bomb_50lb_2x",
+"ad_chi_bomb_50lb_4x",
+"ad_chi_c46_transport_equipment",
+"ad_chi_c46_transport_equipment_desc",
+"ad_chi_c46_transport_equipment_short",
+"ad_chi_cannon_30mm_2x",
+"ad_chi_cannon_hispano_1x",
+"ad_chi_cannon_hispano_2x",
+"ad_chi_cannon_hispano_4x",
+"ad_chi_cr_32_fighter_equipment",
+"ad_chi_cr_32_fighter_equipment_desc",
+"ad_chi_cr_32_fighter_equipment_short",
+"ad_chi_cw21_fighter_equipment",
+"ad_chi_cw21_fighter_equipment_desc",
+"ad_chi_cw21_fighter_equipment_short",
+"ad_chi_cxp1001_jet_fighter_equipment",
+"ad_chi_cxp1001_jet_fighter_equipment_desc",
+"ad_chi_cxp1001_jet_fighter_equipment_short",
+"ad_chi_depth_charge_1x",
+"ad_chi_depth_charge_2x",
+"ad_chi_engine_12Xbrs",
+"ad_chi_engine_R1820_F53",
+"ad_chi_engine_R1820_F53_desc",
+"ad_chi_engine_bmw_132",
+"ad_chi_engine_bmw_vi",
+"ad_chi_engine_cxp_jet",
+"ad_chi_engine_cxp_jet_desc",
+"ad_chi_engine_ha_8",
+"ad_chi_engine_hikari_3",
+"ad_chi_engine_hikari_3_desc",
+"ad_chi_engine_kasei_25",
+"ad_chi_engine_kotobuki_2",
+"ad_chi_engine_mercury_IX",
+"ad_chi_engine_mercury_IX_desc",
+"ad_chi_engine_r1820_f53_v11",
+"ad_chi_engine_r1820_g3",
+"ad_chi_engine_r1820_g3_b",
+"ad_chi_engine_r1820_g3_desc",
+"ad_chi_engine_r1820_g5",
+"ad_chi_engine_r1820_g5_desc",
+"ad_chi_engine_r1830_57",
+"ad_chi_engine_r1830_57_desc",
+"ad_chi_engine_r1830_65",
+"ad_chi_engine_r1830_92",
+"ad_chi_engine_r1830_s3c4g",
+"ad_chi_engine_r1830_s3c4g_desc",
+"ad_chi_engine_r2600",
+"ad_chi_engine_r2600_13",
+"ad_chi_engine_r2800_51",
+"ad_chi_engine_r2800_59",
+"ad_chi_engine_r2800_59_desc",
+"ad_chi_engine_sakae_12",
+"ad_chi_engine_sakae_21",
+"ad_chi_engine_v1650_7",
+"ad_chi_engine_v1650_7_desc",
+"ad_chi_engine_v1710_33",
+"ad_chi_engine_v1710_33_b",
+"ad_chi_engine_v1710_33_desc",
+"ad_chi_f5_scout_equipment",
+"ad_chi_f5_scout_equipment_desc",
+"ad_chi_f5_scout_equipment_short",
+"ad_chi_frame_config_CR32_fighter_equipment",
+"ad_chi_frame_config_D510C_fighter_equipment",
+"ad_chi_frame_config_a5m_cv_fighter_equipment",
+"ad_chi_frame_config_a6m2_cv_fighter_equipment",
+"ad_chi_frame_config_a6m3_cv_fighter_equipment",
+"ad_chi_frame_config_b24j_strategic_bomber_equipment",
+"ad_chi_frame_config_b25c_light_bomber_equipment",
+"ad_chi_frame_config_b5n_cas_equipment",
+"ad_chi_frame_config_b5n_torpedo_equipment",
+"ad_chi_frame_config_c46_transport_equipment",
+"ad_chi_frame_config_cw21_fighter_equipment",
+"ad_chi_frame_config_cxp1001_jet_fighter_equipment",
+"ad_chi_frame_config_f5_scout_equipment",
+"ad_chi_frame_config_g4m2_medium_bomber_equipment",
+"ad_chi_frame_config_gladiator_fighter_equipment",
+"ad_chi_frame_config_h81a2_mr_equipment",
+"ad_chi_frame_config_hawk3_mr_equipment",
+"ad_chi_frame_config_hawk75m_fighter_equipment",
+"ad_chi_frame_config_he111a_medium_bomber_equipment",
+"ad_chi_frame_config_hs123_cas_equipment",
+"ad_chi_frame_config_ki15_scout_equipment",
+"ad_chi_frame_config_martin139_light_bomber_equipment",
+"ad_chi_frame_config_p43_fighter_equipment",
+"ad_chi_frame_config_p47d23ra_mr_equipment",
+"ad_chi_frame_config_p51d_mustang_fighter_equipment",
+"ad_chi_frame_config_p66_fighter_equipment",
+"ad_chi_frame_config_pby5_float_plane_equipment",
+"ad_chi_frame_config_v11_cas_equipment",
+"ad_chi_frame_config_v12d_cas_equipment",
+"ad_chi_frame_config_vought_o2u_export_equipment",
+"ad_chi_g4m2_medium_bomber_equipment",
+"ad_chi_g4m2_medium_bomber_equipment_desc",
+"ad_chi_g4m2_medium_bomber_equipment_short",
+"ad_chi_gladiator_fighter_equipment",
+"ad_chi_gladiator_fighter_equipment_desc",
+"ad_chi_gladiator_fighter_equipment_short",
+"ad_chi_h81a2_mr_equipment",
+"ad_chi_h81a2_mr_equipment_desc",
+"ad_chi_h81a2_mr_equipment_short",
+"ad_chi_hawk3_mr_equipment",
+"ad_chi_hawk3_mr_equipment_desc",
+"ad_chi_hawk3_mr_equipment_short",
+"ad_chi_hawk75m_fighter_equipment",
+"ad_chi_hawk75m_fighter_equipment_desc",
+"ad_chi_hawk75m_fighter_equipment_short",
+"ad_chi_he111a_medium_bomber_equipment",
+"ad_chi_he111a_medium_bomber_equipment_desc",
+"ad_chi_he111a_medium_bomber_equipment_short",
+"ad_chi_hs123_cas_equipment",
+"ad_chi_hs123_cas_equipment_desc",
+"ad_chi_hs123_cas_equipment_short",
+"ad_chi_ki15_scout_equipment",
+"ad_chi_ki15_scout_equipment_desc",
+"ad_chi_ki15_scout_equipment_short",
+"ad_chi_martin139_light_bomber_equipment",
+"ad_chi_martin139_light_bomber_equipment_desc",
+"ad_chi_martin139_light_bomber_equipment_short",
+"ad_chi_mg_MAC31_2x",
+"ad_chi_mg_browning_127_1x",
+"ad_chi_mg_browning_127_2x",
+"ad_chi_mg_browning_127_4x",
+"ad_chi_mg_browning_762_1x",
+"ad_chi_mg_browning_762_2x",
+"ad_chi_mg_browning_762_4x",
+"ad_chi_mg_browning_77_1x",
+"ad_chi_mg_browning_77_2x",
+"ad_chi_p43_lancer_fighter_equipment",
+"ad_chi_p43_lancer_fighter_equipment_desc",
+"ad_chi_p43_lancer_fighter_equipment_short",
+"ad_chi_p47d23ra_mr_equipment",
+"ad_chi_p47d23ra_mr_equipment_desc",
+"ad_chi_p47d23ra_mr_equipment_short",
+"ad_chi_p51d_mustang_fighter_equipment",
+"ad_chi_p51d_mustang_fighter_equipment_desc",
+"ad_chi_p51d_mustang_fighter_equipment_short",
+"ad_chi_p66_vanguard_fighter_equipment",
+"ad_chi_p66_vanguard_fighter_equipment_desc",
+"ad_chi_p66_vanguard_fighter_equipment_short",
+"ad_chi_pby5_float_plane_equipment",
+"ad_chi_pby5_float_plane_equipment_desc",
+"ad_chi_pby5_float_plane_equipment_short",
+"ad_chi_rocket_m8_6x",
+"ad_chi_rocket_ros132_2x",
+"ad_chi_rocket_ros132_4x",
+"ad_chi_rocket_ros132_8x",
+"ad_chi_rocket_ros82_2x",
+"ad_chi_rocket_ros82_4x",
+"ad_chi_rocket_ros82_8x",
+"ad_chi_tech_CXP1001",
+"ad_chi_tech_CXP1001_desc",
+"ad_chi_tech_D510C",
+"ad_chi_tech_D510C_desc",
+"ad_chi_tech_a5m",
+"ad_chi_tech_a5m_desc",
+"ad_chi_tech_a6m2",
+"ad_chi_tech_a6m2_desc",
+"ad_chi_tech_a6m3",
+"ad_chi_tech_a6m3_desc",
+"ad_chi_tech_b24j",
+"ad_chi_tech_b24j_desc",
+"ad_chi_tech_b25c",
+"ad_chi_tech_b25c_desc",
+"ad_chi_tech_b5n",
+"ad_chi_tech_b5n_desc",
+"ad_chi_tech_c46",
+"ad_chi_tech_c46_desc",
+"ad_chi_tech_cw21",
+"ad_chi_tech_cw21_desc",
+"ad_chi_tech_f5",
+"ad_chi_tech_f5_desc",
+"ad_chi_tech_g4m2",
+"ad_chi_tech_g4m2_desc",
+"ad_chi_tech_gladiator",
+"ad_chi_tech_gladiator_desc",
+"ad_chi_tech_h81a2",
+"ad_chi_tech_h81a2_desc",
+"ad_chi_tech_hawk3",
+"ad_chi_tech_hawk3_desc",
+"ad_chi_tech_hawk75m",
+"ad_chi_tech_hawk75m_desc",
+"ad_chi_tech_he111a",
+"ad_chi_tech_he111a_desc",
+"ad_chi_tech_hs123",
+"ad_chi_tech_hs123_desc",
+"ad_chi_tech_ki15",
+"ad_chi_tech_ki15_desc",
+"ad_chi_tech_martin139",
+"ad_chi_tech_martin139_desc",
+"ad_chi_tech_p43",
+"ad_chi_tech_p43_desc",
+"ad_chi_tech_p47d",
+"ad_chi_tech_p47d_desc",
+"ad_chi_tech_p51d",
+"ad_chi_tech_p51d_desc",
+"ad_chi_tech_p66",
+"ad_chi_tech_p66_desc",
+"ad_chi_tech_pby5",
+"ad_chi_tech_pby5_desc",
+"ad_chi_tech_v11",
+"ad_chi_tech_v11_desc",
+"ad_chi_tech_v12d",
+"ad_chi_tech_v12d_desc",
+"ad_chi_torpedo_type91_1x",
+"ad_chi_v11_cas_equipment",
+"ad_chi_v11_cas_equipment_desc",
+"ad_chi_v11_cas_equipment_short",
+"ad_chi_v12d_cas_equipment",
+"ad_chi_v12d_cas_equipment_desc",
+"ad_chi_v12d_cas_equipment_short",
+"ad_chi_vought_o2u_export_equipment",
+"ad_chi_vought_o2u_export_equipment_desc",
+"ad_chi_vought_o2u_export_equipment_short",
+"ad_tech_chi_bomb_1000lb",
+"ad_tech_chi_bomb_1000lb_desc",
+"ad_tech_chi_bomb_100lb",
+"ad_tech_chi_bomb_100lb_desc",
+"ad_tech_chi_bomb_2000lb",
+"ad_tech_chi_bomb_2000lb_desc",
+"ad_tech_chi_bomb_250lb",
+"ad_tech_chi_bomb_250lb_desc",
+"ad_tech_chi_bomb_500lb",
+"ad_tech_chi_bomb_500lb_desc",
+"ad_tech_chi_bomb_50lb",
+"ad_tech_chi_bomb_50lb_desc",
+"ad_tech_chi_cannon_30mm",
+"ad_tech_chi_cannon_30mm_desc",
+"ad_tech_chi_cannon_hispano",
+"ad_tech_chi_cannon_hispano_desc",
+"ad_tech_chi_depth_charge",
+"ad_tech_chi_depth_charge_desc",
+"ad_tech_chi_engine_12Xbrs",
+"ad_tech_chi_engine_12Xbrs_desc",
+"ad_tech_chi_engine_R1820_F53",
+"ad_tech_chi_engine_R1820_F53_desc",
+"ad_tech_chi_engine_bmw_132",
+"ad_tech_chi_engine_bmw_132_desc",
+"ad_tech_chi_engine_bmw_vi",
+"ad_tech_chi_engine_bmw_vi_desc",
+"ad_tech_chi_engine_cxp_jet",
+"ad_tech_chi_engine_cxp_jet_desc",
+"ad_tech_chi_engine_ha_8",
+"ad_tech_chi_engine_ha_8_desc",
+"ad_tech_chi_engine_hikari_3",
+"ad_tech_chi_engine_hikari_3_desc",
+"ad_tech_chi_engine_kasei_25",
+"ad_tech_chi_engine_kasei_25_desc",
+"ad_tech_chi_engine_kotobuki_2",
+"ad_tech_chi_engine_kotobuki_2_desc",
+"ad_tech_chi_engine_mercury_IX",
+"ad_tech_chi_engine_mercury_IX_desc",
+"ad_tech_chi_engine_r1820_f53_v11",
+"ad_tech_chi_engine_r1820_f53_v11_desc",
+"ad_tech_chi_engine_r1820_g3",
+"ad_tech_chi_engine_r1820_g3_b",
+"ad_tech_chi_engine_r1820_g3_b_desc",
+"ad_tech_chi_engine_r1820_g3_desc",
+"ad_tech_chi_engine_r1820_g5",
+"ad_tech_chi_engine_r1820_g5_desc",
+"ad_tech_chi_engine_r1830_57",
+"ad_tech_chi_engine_r1830_57_desc",
+"ad_tech_chi_engine_r1830_65",
+"ad_tech_chi_engine_r1830_65_desc",
+"ad_tech_chi_engine_r1830_92",
+"ad_tech_chi_engine_r1830_92_desc",
+"ad_tech_chi_engine_r1830_s3c4g",
+"ad_tech_chi_engine_r1830_s3c4g_desc",
+"ad_tech_chi_engine_r2600",
+"ad_tech_chi_engine_r2600_13",
+"ad_tech_chi_engine_r2600_13_desc",
+"ad_tech_chi_engine_r2600_desc",
+"ad_tech_chi_engine_r2800_51",
+"ad_tech_chi_engine_r2800_51_desc",
+"ad_tech_chi_engine_r2800_59",
+"ad_tech_chi_engine_r2800_59_desc",
+"ad_tech_chi_engine_sakae_12",
+"ad_tech_chi_engine_sakae_12_desc",
+"ad_tech_chi_engine_sakae_21",
+"ad_tech_chi_engine_sakae_21_desc",
+"ad_tech_chi_engine_v1650_7",
+"ad_tech_chi_engine_v1650_7_desc",
+"ad_tech_chi_engine_v1710_33",
+"ad_tech_chi_engine_v1710_33_b",
+"ad_tech_chi_engine_v1710_33_b_desc",
+"ad_tech_chi_engine_v1710_33_desc",
+"ad_tech_chi_mg_MAC31",
+"ad_tech_chi_mg_MAC31_desc",
+"ad_tech_chi_mg_browning_127",
+"ad_tech_chi_mg_browning_127_desc",
+"ad_tech_chi_mg_browning_762",
+"ad_tech_chi_mg_browning_762_desc",
+"ad_tech_chi_mg_browning_77",
+"ad_tech_chi_mg_browning_77_desc",
+"ad_tech_chi_rocket_m8",
+"ad_tech_chi_rocket_m8_desc",
+"ad_tech_chi_rocket_ros132",
+"ad_tech_chi_rocket_ros132_desc",
+"ad_tech_chi_rocket_ros82",
+"ad_tech_chi_rocket_ros82_desc",
+"chinaair_folder",
+"chinaair_folder_desc",
+"chinaair_folder_tab",
+"sp_air_heavy_cannon",
+"sp_air_heavy_cannon_custom_tt",
+"sp_air_heavy_cannon_desc",
+"tech_chi_aircraft",
+"tech_chi_aircraft_desc"
+]
+}

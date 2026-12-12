@@ -285,15 +285,17 @@ spriteTypes = {
 
 	#20mm西斯帕诺HS.404机炮
 	spriteType = {
-		name = "GFX_ad_tech_chi_cannon_hispano_1_1x_medium"
+		name = "GFX_ad_tech_chi_cannon_hispano_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_mg.png"
 	}
 	spriteType = {
-		name = "GFX_EMI_ad_chi_cannon_hispano_1_1x"
+		name = "GFX_EMI_ad_chi_cannon_hispano_1x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
 	}
-
-	#20mm西斯帕诺HS.404机炮×4
+	spriteType = {
+		name = "GFX_EMI_ad_chi_cannon_hispano_2x"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"
+	}
 	spriteType = {
 		name = "GFX_EMI_ad_chi_cannon_hispano_4x"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/GER/cannon/ad_cannon_mg_ff.png"

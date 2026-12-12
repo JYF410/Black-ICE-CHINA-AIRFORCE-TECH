@@ -32,6 +32,7 @@
  sp_air_heavy_cannon_desc:0 "Development of a new large-calibre aircraft cannon able to destroy bombers in a single burst during high-speed jet combat."
  sp_air_heavy_cannon_custom_tt:0 "Unlocks research of the 30 mm ADEN cannon."
 
+ chi_air_30mm_cannon_unlocked:0 "Heavy Aircraft Cannon special project completed"
  # 五、起始科技
  tech_chi_aircraft:0 "Republic of China Air Force"
  tech_chi_aircraft_desc:0 "In November 1928, the Nanjing National Government's Ministry of Military and Political Affairs established the Aviation Department, which included the First and Second Aviation Squadrons, with a total of 24 aircraft and one Shanghai Aviation Factory. This marked the beginning of the unification and formalization of the Chinese Air Force. Subsequently, the National Government continuously expanded the Air Force, increasing its size in 1929 and 1930, and in 1931 it was reorganized into the Military and Political Affairs Aviation School. By the eve of full-scale war in 1937, the National Government's aviation forces had become independent from the Army General Headquarters, establishing themselves as a separate branch of the military. At this time, the main fighter aircraft models were the Curtiss Hawk-2 and Hawk-3 fighters, significantly enhancing the strength of the Chinese Air Force."
@@ -314,9 +315,10 @@
  ad_tech_chi_mg_MAC31:0 "7.5mm MAC 31 Machine Gun"
  ad_tech_chi_mg_MAC31_desc:0 "Can be fitted to the Dewoitine D.510C."
  ad_chi_mg_MAC31_2x:0 "7.5mm MAC 31 MG x2"
- ad_tech_chi_cannon_hispano_1_1x:0 "20mm Hispano HS.404 Cannon"
- ad_tech_chi_cannon_hispano_1_1x_desc:0 "Can be fitted to the Dewoitine D.510C."
- ad_chi_cannon_hispano_1_1x:0 "20mm Hispano HS.404 Cannon x1"
+ ad_tech_chi_cannon_hispano:0 "20mm Hispano HS.404 Cannon"
+ ad_tech_chi_cannon_hispano_desc:0 "Can be fitted to the Dewoitine D.510C."
+ ad_chi_cannon_hispano_1x:0 "20mm Hispano HS.404 Cannon x1"
+ ad_chi_cannon_hispano_2x:0 "20mm Hispano HS.404 Cannon x2"
  ad_tech_chi_mg_browning_77:0 "7.7mm Browning Machine Gun"
  ad_tech_chi_mg_browning_77_desc:0 "Can be fitted to the Fiat C.R.32 and Gladiator Mk I."
  ad_chi_mg_browning_77_1x:0 "7.7mm Browning MG x1"

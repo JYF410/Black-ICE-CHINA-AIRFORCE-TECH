@@ -1,23 +1,19 @@
 # 中华民国空军专属特殊工程
 sp_air_heavy_cannon = {
 	specialization = specialization_air
-	icon = GFX_sp_rockets_surface_to_air_missiles
-
+	icon = GFX_sp_air_heavy_cannon
 	project_tags = {
 		sp_tag_jet
 	}
-
 	available = {
 		FROM = {
-			has_tech = advanced_machine_tools
-			has_tech = jet_engines
+			has_tech = ad_tech_chi_cannon_hispano #20mm西斯帕诺HS.404机炮
+			has_tech = antiair5 #防空炮 III型
 		}
 	}
-
 	breakthrough_cost = {
 		specialization_air = 2
 	}
-
 	resource_cost = {
 		resources = {
 			steel = 6
@@ -25,18 +21,22 @@ sp_air_heavy_cannon = {
 			air_production = 4
 		}
 	}
-
 	prototype_time = sp_time.prototype.medium
-
 	complexity = sp_complexity.medium
-
 	project_output = {
 		country_effects = {
 			custom_effect_tooltip = sp_air_heavy_cannon_custom_tt
 			set_country_flag = chi_air_30mm_cannon_unlocked
+			# 照坦克模组写法：工程完成即授予该科技，弹出完成提示
+			custom_override_tooltip = {
+				tooltip = tech_effect|ad_tech_chi_cannon_30mm
+				set_technology = {
+					ad_tech_chi_cannon_30mm = 1
+					popup = yes
+				}
+			}
 		}
 	}
-
 	generic_prototype_rewards = {
 		sp_air_political_interference_generic_reward
 		sp_air_generic_aerodynamics_advancements_reward
