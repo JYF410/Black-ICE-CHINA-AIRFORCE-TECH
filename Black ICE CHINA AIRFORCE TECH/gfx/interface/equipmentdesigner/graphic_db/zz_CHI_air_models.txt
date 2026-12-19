@@ -4,7 +4,7 @@
 # 模型定义见 gfx/entities/zz_CHI_plane_models.gfx / .asset（实体名 ad_chi_biplane_entity）
 CHI = {
 
-	# 亨舍尔 Hs 123 俯冲轰炸机（双翼机）
+	#亨舍尔 Hs 123 俯冲轰炸机（双翼机）
 	ad_chi_hs123_cas_equipment = {
 		pool = {
 			weight = 5
@@ -12,7 +12,7 @@ CHI = {
 		}
 	}
 
-	# 霍克III 多用途战斗机（双翼机）
+	#霍克III 多用途战斗机（双翼机）
 	ad_chi_hawk3_mr_equipment = {
 		pool = {
 			weight = 5
@@ -20,7 +20,7 @@ CHI = {
 		}
 	}
 
-	# 角斗士 Mk.I 截击机（双翼机）
+	#角斗士 Mk.I 截击机（双翼机）
 	ad_chi_gladiator_fighter_equipment = {
 		pool = {
 			weight = 5
@@ -28,7 +28,7 @@ CHI = {
 		}
 	}
 
-	# 菲亚特 C.R.32 轻型战斗机（双翼机）
+	#菲亚特 C.R.32 轻型战斗机（双翼机）
 	ad_chi_cr_32_fighter_equipment = {
 		pool = {
 			weight = 5
@@ -36,11 +36,75 @@ CHI = {
 		}
 	}
 
-	# 沃特 O2U-1D 近距支援机（双翼机）
+	#沃特 O2U-1D 近距支援机（双翼机）
 	ad_chi_vought_o2u_export_equipment = {
 		pool = {
 			weight = 5
 			models = { ad_chi_biplane_entity }
+		}
+	}
+
+	#德瓦蒂纳D.510C截击机
+	ad_chi_D510C_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_D510C_entity }
+		}
+	}
+	
+	#霍克H-75M战斗机
+	ad_chi_hawk75m_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_H75M_CW21_entity }
+		}
+	}
+
+	#寇蒂斯CW-21“恶魔”
+	ad_chi_cw21_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_H75M_CW21_entity }
+		}
+	}
+
+	#霍克H-81A-2
+	ad_chi_h81a2_mr_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_p43_entity }
+		}
+	}
+
+	#共和P-43“枪骑兵”
+	ad_chi_p43_lancer_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_p43_entity }
+		}
+	}
+
+	#北美P-51D“野马”
+	ad_chi_p51d_mustang_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_p43_entity }
+		}
+	}
+
+	#格罗斯特CXP-1001
+	ad_chi_cxp1001_jet_fighter_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_cxp1001_entity }
+		}
+	}
+
+	#联合B-24J解放者轰炸机
+	ad_chi_b24j_strategic_bomber_equipment = {
+		pool = {
+			weight = 5
+			models = { ad_chi_B24J_entity }
 		}
 	}
 

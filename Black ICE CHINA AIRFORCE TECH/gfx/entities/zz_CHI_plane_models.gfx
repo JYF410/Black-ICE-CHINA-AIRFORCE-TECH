@@ -5,8 +5,68 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "ad_chi_biplane_mesh"
-		file = "gfx/models/units/planes/generic_plane_fighter_hawkerhart.mesh"
+		file = "gfx/models/units/planes/CHI/generic_plane_fighter_hawkerhart.mesh"
 		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+
+	#德瓦蒂纳D.510C截击机
+	pdxmesh = {
+		name = "ad_chi_D510C_mesh"
+		file = "gfx/models/units/planes/CHI/CHI_D510C.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+		meshsettings = {
+			name = "Mesh1Shape"
+			index = 0
+			texture_diffuse = "CHI_D510C_diffuse.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+
+	#霍克H-75M战斗机
+	#寇蒂斯CW-21“恶魔”
+	pdxmesh = {
+		name = "ad_chi_H75M_CW21_mesh"
+		file = "gfx/models/units/planes/CHI/CHI_plane_light_chu_x_p0.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+
+	#霍克H-81A-2
+	#共和P-43“枪骑兵”
+	#北美P-51D“野马”
+	pdxmesh = {
+		name = "ad_chi_p43_mesh"
+		file = "gfx/models/units/planes/CHI/CHI_fighter_p43_lancer.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+		meshsettings = {
+			name = "USA_light_plane_8_modelShape"
+			index = 0
+			texture_diffuse = "CHI_fighter_p43_lancer_diffuse.dds"
+			texture_normal = "CHI_fighter_p43_lancer_normal.dds"
+			texture_specular = "CHI_fighter_p43_lancer_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+
+	#格罗斯特CXP-1001
+	pdxmesh = {
+		name = "ad_chi_cxp1001_mesh"
+		file = "gfx/models/units/planes/CHI/CHI_cxp1001.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+		meshsettings = {
+			name = "USA_jet_plane_1_modelShape"
+			index = 0
+			texture_diffuse = "CHI_cxp1001_diffuse.dds"
+			texture_normal = "CHI_cxp1001_normal.dds"
+			texture_specular = "CHI_cxp1001_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+    }
+
+	#联合B-24J解放者轰炸机
+	pdxmesh = {
+		name = "ad_chi_B24J_mesh"
+		file = "gfx/models/units/planes/CHI/CHI_STRAT_BOMBER_B24.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
 	}
 
 }

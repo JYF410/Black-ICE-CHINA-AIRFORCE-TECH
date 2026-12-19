@@ -24680,7 +24680,7 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_subtitle_panzer"
+					name = "chi_subtitle_weapons"
 					position = { x = 0 y = -100 }
 					textureFile = "" 
 					font = "hoi_36header"
