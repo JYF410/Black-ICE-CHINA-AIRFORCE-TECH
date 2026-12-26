@@ -444,7 +444,7 @@ technologies = {
 			air_equipment
 		}
 	}
-	#德温特5喷气发动机
+	#劳斯莱斯RB.41‘尼恩’Mk.I燃气轮机发动机
 	ad_tech_chi_engine_cxp_jet = {
 		allow = {
 			if = {
@@ -492,9 +492,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_hawk75m_fighter_equipment #H-75M 机身构型
-			ad_chi_engine_r1820_g3 #莱特旋风 R-1820-G3
-			ad_chi_mg_browning_762_2x #7.62mm 勃朗宁机枪×2
-			ad_chi_mg_browning_127_2x #12.7mm M2 勃朗宁机枪×2
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_p66
@@ -566,9 +563,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_cw21_fighter_equipment #CW-21 机身构型
-			ad_chi_engine_r1820_g5 #莱特旋风 R-1820-G5
-			ad_chi_mg_browning_127_2x #12.7mm 勃朗宁机枪×2
-			ad_chi_mg_browning_762_2x #7.62mm 勃朗宁机枪×2
 		}
 		path = {
 			leads_to_tech = ad_tech_chi_engine_r1820_g5
@@ -639,9 +633,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_p66_fighter_equipment #P-66 机身构型
-			ad_chi_engine_r1830_s3c4g #普惠 R-1830-33
-			ad_chi_mg_browning_127_2x #12.7mm M2 勃朗宁机枪×2
-			ad_chi_mg_browning_762_4x #7.62mm 勃朗宁机枪×4
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_p43
@@ -716,8 +707,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_p43_fighter_equipment #P-43 机身构型
-			ad_chi_engine_r1830_57 #普惠 R-1830-57
-			ad_chi_mg_browning_127_4x #12.7mm M2 勃朗宁机枪×4
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_p47d
@@ -796,9 +785,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_p51d_mustang_fighter_equipment #P-51D 机身构型
-			ad_chi_engine_v1650_7 #帕卡德 V-1650-7 梅林
-			ad_chi_mg_browning_127_2x #12.7mm M2 勃朗宁机枪×2
-			ad_chi_mg_browning_127_4x #12.7mm M2 勃朗宁机枪×4
 		}
 		path = {
 			leads_to_tech = ad_tech_chi_engine_v1650_7
@@ -872,7 +858,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_hs123_cas_equipment
-			ad_chi_engine_bmw_132
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_v11
@@ -938,7 +923,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_v11_cas_equipment
-			ad_chi_engine_r1820_f53_v11
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_v12d
@@ -1006,7 +990,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_v12d_cas_equipment
-			ad_chi_engine_r2600
 		}
 
 		path = {
@@ -1074,7 +1057,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_martin139_light_bomber_equipment
-			ad_chi_engine_r1820_g3_b
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_b25c
@@ -1140,7 +1122,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_b25c_light_bomber_equipment
-			ad_chi_engine_r2600_13
 		}
 
 		path = {
@@ -1205,7 +1186,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_he111a_medium_bomber_equipment
-			ad_chi_engine_bmw_vi
 		}
 
 		path = {
@@ -1268,7 +1248,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_g4m2_medium_bomber_equipment
-			ad_chi_engine_kasei_25
 		}
 
 		path = {
@@ -1331,7 +1310,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_b24j_strategic_bomber_equipment
-			ad_chi_engine_r1830_65
 		}
 
 		path = {
@@ -1397,7 +1375,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_a5m_cv_fighter_equipment
-			ad_chi_engine_kotobuki_2
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_a6m2
@@ -1463,7 +1440,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_a6m2_cv_fighter_equipment
-			ad_chi_engine_sakae_12
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_a6m3
@@ -1529,7 +1505,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_a6m3_cv_fighter_equipment
-			ad_chi_engine_sakae_21
 		}
 
 		path = {
@@ -1599,7 +1574,6 @@ technologies = {
 		enable_equipment_modules = {
 			ad_chi_frame_config_b5n_cas_equipment
 			ad_chi_frame_config_b5n_torpedo_equipment
-			ad_chi_engine_hikari_3
 			ad_chi_torpedo_type91_1x
 		}
 		path = {
@@ -1671,7 +1645,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_pby5_float_plane_equipment
-			ad_chi_engine_r1830_92
 		}
 
 		path = {
@@ -1734,7 +1707,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_ki15_scout_equipment
-			ad_chi_engine_ha_8
 		}
 		path = {
 			leads_to_tech = ad_chi_tech_f5
@@ -1800,7 +1772,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_f5_scout_equipment
-			ad_chi_engine_v1710_33_b
 		}
 
 		path = {
@@ -1865,7 +1836,6 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			ad_chi_frame_config_c46_transport_equipment
-			ad_chi_engine_r2800_51
 		}
 
 		path = {
