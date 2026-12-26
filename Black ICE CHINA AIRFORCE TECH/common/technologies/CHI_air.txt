@@ -2099,7 +2099,7 @@ technologies = {
 	##########################################################################################################################
 	##  航空炸弹与火箭
 	##########################################################################################################################
-	#50磅航空炸弹
+	#50公斤航空炸弹
 	ad_tech_chi_bomb_50lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_50lb_1x
@@ -2131,7 +2131,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 	}
-	#100磅航空炸弹
+	#100公斤航空炸弹
 	ad_tech_chi_bomb_100lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_100lb_1x
@@ -2162,7 +2162,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 	}
-	#250磅航空炸弹
+	#250公斤航空炸弹
 	ad_tech_chi_bomb_250lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_250lb_1x
@@ -2194,7 +2194,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 	}
-	#500磅航空炸弹
+	#500公斤航空炸弹
 	ad_tech_chi_bomb_500lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_500lb_1x
@@ -2225,7 +2225,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 	}
-	#1000 磅航空炸弹
+	#1000 公斤航空炸弹
 	ad_tech_chi_bomb_1000lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_1000lb_1x
@@ -2256,7 +2256,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 	}
-	#2000磅航空炸弹
+	#2000公斤航空炸弹
 	ad_tech_chi_bomb_2000lb = {
 		enable_equipment_modules = {
 			ad_chi_bomb_2000lb_1x

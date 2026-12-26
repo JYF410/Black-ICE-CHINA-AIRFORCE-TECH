@@ -69,11 +69,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -126,56 +126,56 @@ equipments = {
 		}
 
 		module_slots = {
-		ad_airforce_body_weapon = {
-			required = no
-			allowed_module_categories = {
-				ad_chi_mg_browning_762_1x
+			ad_airforce_body_weapon = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_mg_browning_762_1x
+				}
+			}
+			ad_airforce_wing_weapon = {
+				required = no
+				allowed_module_categories = {
+				}
+			}
+			ad_airforce_motorkanone = {
+				required = no
+				allowed_module_categories = {
+				}
+			}
+			ad_airforce_hardpoints = {
+				required = no
+				allowed_module_categories = {
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_100lb_1x
+				}
+			}
+			ad_airforce_belt = inherit
+			ad_airforce_cockpit_armor = inherit
+			ad_airforce_oil_tank = inherit
+			ad_airforce_radio = inherit
+			ad_airforce_ergonomics = inherit
+			ad_airforce_navigation = inherit
+			ad_airforce_propellers = inherit
+			ad_airforce_powerplant = {
+				required = yes
+				allowed_module_categories = {
+					ad_engine_usa_type
+				}
+			}
+			ad_airforce_fuel_system = inherit
+			ad_airforce_supercharger = inherit
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
+			ad_airforce_frame_config = {
+				required = yes
+				allowed_module_categories = {
+					ad_chi_frame_config_vought_o2u_export_equipment #沃特O2U-1D近距支援机机身
+				}
 			}
 		}
-		ad_airforce_wing_weapon = {
-			required = no
-			allowed_module_categories = {
-			}
-		}
-		ad_airforce_motorkanone = {
-			required = no
-			allowed_module_categories = {
-			}
-		}
-		ad_airforce_hardpoints = {
-			required = no
-			allowed_module_categories = {
-				ad_chi_bomb_50lb_1x
-				ad_chi_bomb_100lb_1x
-			}
-		}
-		ad_airforce_belt = inherit
-		ad_airforce_cockpit_armor = inherit
-		ad_airforce_oil_tank = inherit
-		ad_airforce_radio = inherit
-		ad_airforce_ergonomics = inherit
-		ad_airforce_navigation = inherit
-		ad_airforce_propellers = inherit
-		ad_airforce_powerplant = {
-			required = yes
-			allowed_module_categories = {
-				ad_engine_usa_type
-			}
-		}
-		ad_airforce_fuel_system = inherit
-		ad_airforce_supercharger = inherit
-		special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-		special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-		special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-		special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-		special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-		ad_airforce_frame_config = {
-			required = yes
-			allowed_module_categories = {
-				ad_chi_frame_config_vought_o2u_export_equipment #沃特O2U-1D近距支援机机身
-			}
-		}
-	}
 		module_count_limit = { module = ad_chi_mg_browning_762_1x count < 2 }
 		module_count_limit = { module = ad_armor_plate count < 2 }
 		module_count_limit = { module = ad_autopilot count < 2 }
@@ -258,11 +258,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -354,11 +354,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = { #机身框架配置
 				required = yes
 				allowed_module_categories = {
@@ -451,11 +451,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -535,7 +535,7 @@ equipments = {
 					ad_chi_mg_browning_127_2x
 				}
 			}
-			ad_airforce_hardpoints = { #挂架：500 磅 AN-M64A1 炸弹 ×1
+			ad_airforce_hardpoints = { #挂架：500 公斤 AN-M64A1 炸弹 ×1
 				required = no
 				allowed_module_categories = {
 					ad_chi_bomb_500lb_1x
@@ -556,11 +556,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -635,7 +635,7 @@ equipments = {
 					#
 				}
 			}
-			ad_airforce_hardpoints = { #挂架：500/1000 磅炸弹、6×M8 火箭
+			ad_airforce_hardpoints = { #挂架：500/1000 公斤炸弹、6×M8 火箭
 				required = no
 				allowed_module_categories = {
 					ad_chi_bomb_500lb_1x
@@ -659,11 +659,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -758,11 +758,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -856,11 +856,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -932,7 +932,7 @@ equipments = {
 					#
 				}
 			}
-			ad_airforce_hardpoints = { #挂架：机腹挂点，可挂副油箱或 200 磅以内炸弹
+			ad_airforce_hardpoints = { #挂架：机腹挂点，可挂副油箱或 200 公斤以内炸弹
 				required = no
 				allowed_module_categories = {
 					ad_chi_bomb_50lb_1x
@@ -955,11 +955,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1054,11 +1054,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1156,11 +1156,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
 			ad_airforce_supercharger = inherit #增压器
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1261,11 +1261,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1362,11 +1362,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1464,11 +1464,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1561,11 +1561,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1657,11 +1657,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1733,11 +1733,11 @@ equipments = {
 			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_bomb_500lb_1x
-					ad_chi_bomb_1000lb_1x
-					ad_chi_bomb_1000lb_2x
-					ad_chi_bomb_100lb_1x
+					ad_chi_bomb_250lb_1x
+					ad_chi_bomb_250lb_2x
 					ad_chi_bomb_250lb_4x
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_500lb_2x
 				}
 			}
 			ad_airforce_belt = inherit
@@ -1755,11 +1755,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1833,7 +1833,8 @@ equipments = {
 				allowed_module_categories = {
 					ad_chi_bomb_500lb_1x
 					ad_chi_bomb_500lb_2x
-					ad_chi_bomb_2000lb_1x
+					ad_chi_bomb_1000lb_1x
+					ad_chi_bomb_1000lb_2x
 					ad_chi_torpedo_type91_1x
 				}
 			}
@@ -1852,11 +1853,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -1929,6 +1930,7 @@ equipments = {
 				required = no
 				allowed_module_categories = {
 					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_500lb_2x
 					ad_chi_bomb_1000lb_1x
 					ad_chi_bomb_1000lb_2x
 					ad_chi_bomb_2000lb_1x
@@ -1949,11 +1951,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2028,7 +2030,7 @@ equipments = {
 			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_bomb_50lb_2x
+					ad_chi_bomb_50lb_1x
 				}
 			}
 			ad_airforce_belt = inherit
@@ -2046,11 +2048,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2125,7 +2127,8 @@ equipments = {
 			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_2x
 					ad_chi_bomb_100lb_1x
 				}
 			}
@@ -2144,11 +2147,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2223,7 +2226,8 @@ equipments = {
 			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_50lb_1x
+					ad_chi_bomb_50lb_2x
 					ad_chi_bomb_100lb_1x
 				}
 			}
@@ -2242,11 +2246,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2318,8 +2322,11 @@ equipments = {
 			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_bomb_100lb_1x
+					ad_chi_bomb_250lb_1x
+					ad_chi_bomb_250lb_2x
+					ad_chi_bomb_250lb_4x
 					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_500lb_2x
 					ad_chi_depth_charge_1x
 					ad_chi_depth_charge_2x
 				}
@@ -2339,11 +2346,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2433,11 +2440,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2527,11 +2534,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2622,11 +2629,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2680,8 +2687,8 @@ equipments = {
 			ad_airforce_body_weapon = {
 				required = no
 				allowed_module_categories = {
-					ad_chi_cannon_30mm_2x
 					ad_chi_cannon_hispano_2x
+					ad_chi_cannon_30mm_2x
 				}
 			}
 			ad_airforce_wing_weapon = {
@@ -2699,6 +2706,8 @@ equipments = {
 			ad_airforce_hardpoints = {
 				required = no
 				allowed_module_categories = {
+					ad_chi_bomb_500lb_1x
+					ad_chi_bomb_500lb_2x
 					ad_chi_bomb_1000lb_1x
 					ad_supercharger_none_type
 				}
@@ -2719,7 +2728,7 @@ equipments = {
 			ad_airforce_powerplant = {
 				required = yes
 				allowed_module_categories = {
-					ad_chi_engine_cxp_jet #引擎：德温特5喷气发动机
+					ad_chi_engine_cxp_jet
 				}
 			}
 			ad_airforce_fuel_system = inherit #燃油系统
@@ -2729,11 +2738,11 @@ equipments = {
 					ad_supercharger_type
 				}
 			}
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2813,7 +2822,6 @@ equipments = {
 					ad_chi_bomb_50lb_4x
 					ad_chi_bomb_100lb_4x
 					ad_chi_bomb_500lb_2x
-					ad_chi_bomb_2000lb_1x
 				}
 			}
 			ad_airforce_belt = inherit
@@ -2831,11 +2839,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {
@@ -2926,11 +2934,11 @@ equipments = {
 			}
 			ad_airforce_fuel_system = inherit
 			ad_airforce_supercharger = inherit
-			special_type_slot_1 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_2 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_3 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_4 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
-			special_type_slot_5 = { allowed_module_categories = { ad_special_module ad_underwing_extra } }
+			special_type_slot_1 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_2 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_3 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_4 = { allowed_module_categories = { ad_special_module } }
+			special_type_slot_5 = { allowed_module_categories = { ad_special_module } }
 			ad_airforce_frame_config = {
 				required = yes
 				allowed_module_categories = {

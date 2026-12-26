@@ -13843,21 +13843,21 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#50磅航空炸弹
+			#50公斤航空炸弹
 			gridboxtype = {
 				name = "ad_tech_chi_bomb_50lb_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#100磅航空炸弹
+			#100公斤航空炸弹
 			gridboxtype = {
 				name = "ad_tech_chi_bomb_100lb_tree"
 				position = { x = 190 y = 172 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#500磅航空炸弹
+			#500公斤航空炸弹
 			gridboxtype = {
 				name = "ad_tech_chi_bomb_500lb_tree"
 				position = { x = 190 y = 172 }
@@ -13885,7 +13885,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#1000 磅航空炸弹
+			#1000 公斤航空炸弹
 			gridboxtype = {
 				name = "ad_tech_chi_bomb_1000lb_tree"
 				position = { x = 190 y = 172 }
@@ -14088,7 +14088,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			#2000磅航空炸弹
+			#2000公斤航空炸弹
 			gridboxtype = {
 				name = "ad_tech_chi_bomb_2000lb_tree"
 				position = { x = 190 y = 172 }

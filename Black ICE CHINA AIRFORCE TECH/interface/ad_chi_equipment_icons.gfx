@@ -364,7 +364,7 @@ spriteTypes = {
 	}
 
 	##航空炸弹########################################################################################################
-	#50磅航空炸弹
+	#50公斤航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_50lb_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
@@ -383,7 +383,7 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/baybombs/USA/ad_baybomb_anm65_2x.png"
 	}
 
-	#100磅航空炸弹
+	#100公斤航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_100lb_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
@@ -397,7 +397,7 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
 	}
 
-	#250磅航空炸弹
+	#250公斤航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_250lb_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
@@ -415,7 +415,7 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
 	}
 
-	#500磅航空炸弹
+	#500公斤航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_500lb_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
@@ -429,7 +429,7 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_lock_icon.dds"
 	}
 
-	#1000磅航空炸弹
+	#1000公斤航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_1000lb_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"
@@ -443,7 +443,7 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/hardpoints/USA/ad_bomb_anm65_1x.png"
 	}
 
-	#2000磅航空炸弹
+	#2000公斤航空炸弹
 	spriteType = {
 		name = "GFX_ad_tech_chi_bomb_2000lb_medium"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/weapons/CHI/chi_tech_bomb.png"

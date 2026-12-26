@@ -367,7 +367,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_hs123_cas_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_CAS.png"
 		legacy_lazy_load = no
 	}
 
@@ -390,7 +390,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_v11_cas_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_CAS.png"
 		legacy_lazy_load = no
 	}
 
@@ -413,7 +413,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_v12d_cas_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_CAS.png"
 		legacy_lazy_load = no
 	}
 
@@ -436,7 +436,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_martin139_light_bomber_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_HB.png"
 		legacy_lazy_load = no
 	}
 
@@ -459,7 +459,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_b25c_light_bomber_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_HB.png"
 		legacy_lazy_load = no
 	}
 
@@ -482,7 +482,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_he111a_medium_bomber_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MB.png"
 		legacy_lazy_load = no
 	}
 
@@ -505,7 +505,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_g4m2_medium_bomber_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_MB.png"
 		legacy_lazy_load = no
 	}
 
@@ -528,7 +528,7 @@ spriteTypes = {
 	# 机身构型图标
 	spriteType = {
 		name = "GFX_EMI_ad_chi_frame_config_b24j_strategic_bomber_equipment"
-		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_F.png"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/frame_config/CHI/ad_frame_config_HB.png"
 		legacy_lazy_load = no
 	}
 

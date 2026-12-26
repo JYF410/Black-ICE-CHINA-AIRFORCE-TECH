@@ -15,6 +15,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#沃特O2U-1D近距支援机机身
 	ad_chi_frame_config_vought_o2u_export_equipment = {
 		category = ad_chi_frame_config_vought_o2u_export_equipment
@@ -31,6 +32,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#德瓦蒂纳D.510C截击机机身
 	ad_chi_frame_config_D510C_fighter_equipment = {
 		category = ad_chi_frame_config_D510C_fighter_equipment
@@ -46,7 +48,8 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
-    #角斗士Mk.I截击机机身
+
+	#角斗士Mk.I截击机机身
 	ad_chi_frame_config_gladiator_fighter_equipment = {
 		category = ad_chi_frame_config_gladiator_fighter_equipment
 		sfx = sfx_ui_sd_module_engine
@@ -60,6 +63,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#霍克III多用途战斗机机身
 	ad_chi_frame_config_hawk3_mr_equipment = {
 		category = ad_chi_frame_config_hawk3_mr_equipment
@@ -76,7 +80,8 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
-	#霍克H-81A-2多用途战斗机机身（照 BIAD ad_frame_config_curtiss_p40_equipment_1）
+
+	#霍克H-81A-2多用途战斗机机身
 	ad_chi_frame_config_h81a2_mr_equipment = {
 		category = ad_chi_frame_config_h81a2_mr_equipment
 		gui_category = ad_frame_config
@@ -92,7 +97,8 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
-	#P-47D-23-RA多用途战斗机机身构型（照 BIAD ad_frame_config_republic_p47d_equipment_1）
+
+	#P-47D-23-RA多用途战斗机机身构型
 	ad_chi_frame_config_p47d23ra_mr_equipment = {
 		category = ad_chi_frame_config_p47d23ra_mr_equipment
 		gui_category = ad_frame_config
@@ -107,6 +113,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#寇蒂斯CW-21“恶魔”战斗机机身构型
 	ad_chi_frame_config_cw21_fighter_equipment = {
 		category = ad_chi_frame_config_cw21_fighter_equipment
@@ -123,6 +130,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#伏尔提P-66“先锋”战斗机机身构型
 	ad_chi_frame_config_p66_fighter_equipment = {
 		category = ad_chi_frame_config_p66_fighter_equipment
@@ -139,6 +147,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#共和P-43“枪骑兵”战斗机机身构型
 	ad_chi_frame_config_p43_fighter_equipment = {
 		category = ad_chi_frame_config_p43_fighter_equipment
@@ -155,6 +164,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#霍克H-75M战斗机机身构型
 	ad_chi_frame_config_hawk75m_fighter_equipment = {
 		category = ad_chi_frame_config_hawk75m_fighter_equipment
@@ -171,6 +181,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#北美P-51D“野马”战斗机机身构型
 	ad_chi_frame_config_p51d_mustang_fighter_equipment = {
 		category = ad_chi_frame_config_p51d_mustang_fighter_equipment
@@ -187,6 +198,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#亨舍尔Hs123俯冲轰炸机机身构型
 	ad_chi_frame_config_hs123_cas_equipment = {
 		category = ad_chi_frame_config_hs123_cas_equipment
@@ -448,6 +460,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#CXP-1001喷气式战斗机机身构型
 	ad_chi_frame_config_cxp1001_jet_fighter_equipment = {
 		category = ad_chi_frame_config_cxp1001_jet_fighter_equipment
@@ -462,6 +475,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#中岛B5N九七式爆击机机身构型
 	ad_chi_frame_config_b5n_cas_equipment = {
 		category = ad_chi_frame_config_b5n_cas_equipment
@@ -477,6 +491,7 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+
 	#九七式舰攻机身构型
 	ad_chi_frame_config_b5n_torpedo_equipment = {
 		category = ad_chi_frame_config_b5n_torpedo_equipment
