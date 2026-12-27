@@ -105,7 +105,7 @@ equipment_modules = {
 			build_cost_ic = 3.42323
 			maximum_speed = 595
 			supply_consumption = 0.24
-			thrust = 128
+			thrust = 92
 			weight = 0
 		}
 		multiply_stats = {
@@ -249,7 +249,7 @@ equipment_modules = {
 			build_cost_ic = 2.624
 			maximum_speed = 416.6
 			supply_consumption = 0.111
-			thrust = 61.4
+			thrust = 74.0
 			weight = 0
 		}
 		multiply_stats = {
@@ -324,7 +324,7 @@ equipment_modules = {
 			build_cost_ic = 2.54
 			maximum_speed = 393.5
 			supply_consumption = 0.107
-			thrust = 56.6
+			thrust = 104.5
 			weight = 0
 		}
 		multiply_stats = {
@@ -349,7 +349,7 @@ equipment_modules = {
 			build_cost_ic = 3.28
 			maximum_speed = 597.0
 			supply_consumption = 0.144
-			thrust = 98.2
+			thrust = 167.2
 			weight = 0
 		}
 		multiply_stats = {
@@ -424,7 +424,7 @@ equipment_modules = {
 			build_cost_ic = 2.88
 			maximum_speed = 487.0
 			supply_consumption = 0.124
-			thrust = 75.8
+			thrust = 165.8
 			weight = 0
 		}
 		multiply_stats = {
@@ -524,7 +524,7 @@ equipment_modules = {
 			build_cost_ic = 2.88
 			maximum_speed = 487.0
 			supply_consumption = 0.124
-			thrust = 75.8
+			thrust = 105.8
 			weight = 0
 		}
 		multiply_stats = {
@@ -574,7 +574,7 @@ equipment_modules = {
 			build_cost_ic = 2.752
 			maximum_speed = 451.8
 			supply_consumption = 0.118
-			thrust = 68.5
+			thrust = 156.5
 			weight = 0
 		}
 		multiply_stats = {
@@ -623,7 +623,7 @@ equipment_modules = {
 			build_cost_ic = 2.82852
 			maximum_speed = 795
 			supply_consumption = 0.1588
-			thrust = 90
+			thrust = 120.0
 			weight = 0
 		}
 		multiply_stats = {
